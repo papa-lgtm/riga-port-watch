@@ -1,12 +1,12 @@
-# Berth codes seen — 2026-11-28 18:56
+# Berth codes seen — 2026-11-29 00:49
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
 | Berth | Treated as repair | Vessels seen there |
 |---|---|---|
 | DG-20 |  | HAVBRIS |
-| DG-55 |  | BALTIC AMELIE, CELTIC PIONEER |
-| DG-56 |  | GREETJE, GRIFTBOR |
+| DG-55 |  | CELTIC PIONEER |
+| DG-56 |  | GRIFTBOR |
 | EO-07 |  | PARKGRACHT |
 | EO-12 |  | HEBO-P101 |
 | EO-14 |  | ATLANTIC VISION |
@@ -32,6 +32,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | PD-K4 | YES | ASTRA |
 | PD-MTW | YES | ARENT |
 | PM-17 |  | LONGPOWER, PRIMA QUEEN |
+| PM-19 |  | STELLAMAR |
 | RD-3 |  | JSP MOEN, KETTER |
 | RKR-4 | YES | ASTRA, POSEIDON I |
 | RKR-6 | YES | FEGULUS, HEBO-P101 |
@@ -40,7 +41,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | RKR-9 | YES | ASTRA, POSEIDON I |
 | SD-3 |  | STELLAMAR |
 | SD-4 |  | HUMBER SPRINTER, MARJATTA |
-| VM-4 | YES | TIANA |
+| VM-4 | YES | IMAVERE, TIANA |
 | ZO-01 |  | CMA CGM MERMAID, ECO GHIBLI, ENCOUNTER |
 | ZO-02 |  | INTEGRITY MAKOTO |
 | ZO-12 |  | EASTERN HAWK |

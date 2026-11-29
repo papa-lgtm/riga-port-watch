@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-11-29 15:29
+# Berth codes seen — 2026-11-29 23:48
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -14,8 +14,6 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | EO-14 |  | ATLANTIC VISION |
 | EO-15 |  | EASTERN HAWK, ECO GHIBLI, X-PRESS GODAVARI |
 | JM-22 |  | WECO HOLLI |
-| KR-25 |  | SOLE |
-| KRS-01 | YES | HUMBER SPRINTER |
 | KRS-02 | YES | HAVBRIS |
 | KRS-03 | YES | GUADALUPE EXPLORER |
 | KRS-04 | YES | TIANA |
@@ -39,10 +37,10 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | RKR-4 | YES | ASTRA, POSEIDON I |
 | RKR-6 | YES | FEGULUS, HEBO-P101 |
 | RKR-7 | YES | ASTRA, VASTERBOTTEN |
-| RKR-8 | YES | CELTIC PIONEER, HUMBER SPRINTER |
+| RKR-8 | YES | CELTIC PIONEER |
 | RKR-9 | YES | ASTRA, POSEIDON I |
 | SD-3 |  | STELLAMAR |
-| SD-4 |  | HUMBER SPRINTER, MARJATTA |
+| SD-4 |  | MARJATTA |
 | VM-4 | YES | IMAVERE, TIANA |
 | ZO-01 |  | ECO GHIBLI, ENCOUNTER |
 | ZO-12 |  | EASTERN HAWK |

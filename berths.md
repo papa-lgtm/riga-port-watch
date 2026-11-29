@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-11-29 00:49
+# Berth codes seen — 2026-11-29 05:46
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -42,6 +42,5 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | SD-3 |  | STELLAMAR |
 | SD-4 |  | HUMBER SPRINTER, MARJATTA |
 | VM-4 | YES | IMAVERE, TIANA |
-| ZO-01 |  | CMA CGM MERMAID, ECO GHIBLI, ENCOUNTER |
-| ZO-02 |  | INTEGRITY MAKOTO |
+| ZO-01 |  | ECO GHIBLI, ENCOUNTER |
 | ZO-12 |  | EASTERN HAWK |

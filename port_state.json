@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-11-29 00:49",
+  "last_seen": "2026-11-29 05:46",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-11-29 00:49",
+  "last_seen": "2026-11-29 05:46",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-11-29 00:49",
+  "last_seen": "2026-11-29 05:46",
   "status": "BERTHED"
  },
  "3046630": {
@@ -49,7 +49,7 @@
    "MKR-4",
    "PD-MTW"
   ],
-  "last_seen": "2026-11-29 00:49",
+  "last_seen": "2026-11-29 05:46",
   "status": "BERTHED"
  },
  "3046659": {
@@ -87,7 +87,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-11-29 00:49",
+  "last_seen": "2026-11-29 05:46",
   "status": "BERTHED"
  },
  "3046779": {
@@ -195,50 +195,6 @@
   "last_seen": "2026-11-15 19:48",
   "status": "BERTHED"
  },
- "3046871": {
-  "name": "KAMILLA",
-  "imo": "9427081",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "RKR-7"
-  ],
-  "last_seen": "2026-11-15 01:07",
-  "status": "BERTHED"
- },
- "3046869": {
-  "name": "HALLAND",
-  "imo": "9436238",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "PM-16"
-  ],
-  "last_seen": "2026-11-15 04:46",
-  "status": "BERTHED"
- },
- "3046879": {
-  "name": "AMADEUS",
-  "imo": "9232498",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "ZO-10"
-  ],
-  "last_seen": "2026-11-15 01:07",
-  "status": "BERTHED"
- },
- "3046870": {
-  "name": "NORDSTRAUM",
-  "imo": "9523548",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "JM-15"
-  ],
-  "last_seen": "2026-11-15 01:07",
-  "status": "BERTHED"
- },
  "3046862": {
   "name": "LADY ANNE-LYNN",
   "imo": "9760392",
@@ -250,17 +206,6 @@
    "MKR-2"
   ],
   "last_seen": "2026-11-16 04:48",
-  "status": "BERTHED"
- },
- "3046875": {
-  "name": "OSTERBOTTEN",
-  "imo": "9247120",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "ZO-07"
-  ],
-  "last_seen": "2026-11-15 04:46",
   "status": "BERTHED"
  },
  "3046866": {
@@ -599,7 +544,7 @@
    "KRS-02",
    "PD-75"
   ],
-  "last_seen": "2026-11-29 00:49",
+  "last_seen": "2026-11-29 05:46",
   "status": "BERTHED"
  },
  "3046901": {
@@ -918,7 +863,7 @@
   "berths_seen": [
    "KR-25"
   ],
-  "last_seen": "2026-11-29 00:49",
+  "last_seen": "2026-11-29 05:46",
   "status": "BERTHED"
  },
  "3046895": {
@@ -1044,7 +989,7 @@
    "MS-2",
    "VM-4"
   ],
-  "last_seen": "2026-11-29 00:49",
+  "last_seen": "2026-11-29 05:46",
   "status": "BERTHED"
  },
  "3046951": {
@@ -1066,7 +1011,7 @@
   "berths_seen": [
    "EO-14"
   ],
-  "last_seen": "2026-11-29 00:49",
+  "last_seen": "2026-11-29 05:46",
   "status": "BERTHED"
  },
  "3046953": {
@@ -1110,7 +1055,7 @@
   "berths_seen": [
    "RKR-7"
   ],
-  "last_seen": "2026-11-29 00:49",
+  "last_seen": "2026-11-29 05:46",
   "status": "BERTHED"
  },
  "3046945": {
@@ -1191,7 +1136,7 @@
    "KRS-01",
    "KRS-02"
   ],
-  "last_seen": "2026-11-29 00:49",
+  "last_seen": "2026-11-29 05:46",
   "status": "BERTHED"
  },
  "3046942": {
@@ -1204,7 +1149,7 @@
    "RKR-8",
    "SD-4"
   ],
-  "last_seen": "2026-11-29 00:49",
+  "last_seen": "2026-11-29 05:46",
   "status": "BERTHED"
  },
  "3046962": {
@@ -1216,7 +1161,7 @@
    "PM-19",
    "SD-3"
   ],
-  "last_seen": "2026-11-29 00:49",
+  "last_seen": "2026-11-29 05:46",
   "status": "BERTHED"
  },
  "3046959": {
@@ -1260,7 +1205,7 @@
   "berths_seen": [
    "KRS-03"
   ],
-  "last_seen": "2026-11-29 00:49",
+  "last_seen": "2026-11-29 05:46",
   "status": "BERTHED"
  },
  "3046974": {
@@ -1282,7 +1227,7 @@
   "berths_seen": [
    "EO-07"
   ],
-  "last_seen": "2026-11-29 00:49",
+  "last_seen": "2026-11-29 05:46",
   "status": "BERTHED"
  },
  "3046963": {
@@ -1293,7 +1238,7 @@
   "berths_seen": [
    "RD-3"
   ],
-  "last_seen": "2026-11-29 00:49",
+  "last_seen": "2026-11-29 05:46",
   "status": "BERTHED"
  }
 }

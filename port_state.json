@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-11-30 05:29",
+  "last_seen": "2026-11-30 17:39",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-11-30 05:29",
+  "last_seen": "2026-11-30 17:39",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-11-30 05:29",
+  "last_seen": "2026-11-30 17:39",
   "status": "BERTHED"
  },
  "3046630": {
@@ -49,7 +49,7 @@
    "MKR-4",
    "PD-MTW"
   ],
-  "last_seen": "2026-11-30 05:29",
+  "last_seen": "2026-11-30 17:39",
   "status": "BERTHED"
  },
  "3046659": {
@@ -87,7 +87,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-11-30 05:29",
+  "last_seen": "2026-11-30 17:39",
   "status": "BERTHED"
  },
  "3046779": {
@@ -124,17 +124,6 @@
    "PD-419"
   ],
   "last_seen": "2026-11-24 04:17",
-  "status": "BERTHED"
- },
- "3046821": {
-  "name": "SEA DAWN",
-  "imo": "9711937",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KRS-04"
-  ],
-  "last_seen": "2026-11-16 13:38",
   "status": "BERTHED"
  },
  "3046831": {
@@ -251,39 +240,6 @@
   ],
   "last_seen": "2026-11-18 00:57",
   "status": "BERTHED"
- },
- "3046874": {
-  "name": "RIX SAIL",
-  "imo": "9114713",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "RD-3"
-  ],
-  "last_seen": "2026-11-16 13:38",
-  "status": "BERTHED"
- },
- "3046887": {
-  "name": "KERSTI",
-  "imo": "9342138",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "DG-56"
-  ],
-  "last_seen": "2026-11-16 13:38",
-  "status": "BERTHED"
- },
- "3046857": {
-  "name": "SVENDBORG",
-  "imo": "9454230",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "ZO-01"
-  ],
-  "last_seen": "2026-11-16 13:38",
-  "status": "MOVING"
  },
  "3046876": {
   "name": "KEIT",
@@ -440,7 +396,7 @@
    "KRS-02",
    "PD-75"
   ],
-  "last_seen": "2026-11-30 05:29",
+  "last_seen": "2026-11-30 17:39",
   "status": "BERTHED"
  },
  "3046901": {
@@ -885,7 +841,7 @@
    "MS-2",
    "VM-4"
   ],
-  "last_seen": "2026-11-30 05:29",
+  "last_seen": "2026-11-30 17:39",
   "status": "BERTHED"
  },
  "3046951": {
@@ -1057,7 +1013,7 @@
    "PM-19",
    "SD-3"
   ],
-  "last_seen": "2026-11-30 05:29",
+  "last_seen": "2026-11-30 17:39",
   "status": "BERTHED"
  },
  "3046959": {
@@ -1101,7 +1057,7 @@
   "berths_seen": [
    "KRS-03"
   ],
-  "last_seen": "2026-11-30 05:29",
+  "last_seen": "2026-11-30 17:39",
   "status": "BERTHED"
  },
  "3046974": {
@@ -1123,7 +1079,7 @@
   "berths_seen": [
    "EO-07"
   ],
-  "last_seen": "2026-11-30 05:29",
+  "last_seen": "2026-11-30 17:39",
   "status": "BERTHED"
  },
  "3046963": {
@@ -1156,7 +1112,7 @@
   "berths_seen": [
    "RKR-7"
   ],
-  "last_seen": "2026-11-30 05:29",
+  "last_seen": "2026-11-30 17:39",
   "status": "BERTHED"
  },
  "3046981": {
@@ -1167,7 +1123,7 @@
   "berths_seen": [
    "MKR-1"
   ],
-  "last_seen": "2026-11-30 05:29",
+  "last_seen": "2026-11-30 17:39",
   "status": "BERTHED"
  },
  "3046969": {
@@ -1179,7 +1135,7 @@
    "DG-55",
    "RKR-8"
   ],
-  "last_seen": "2026-11-30 05:29",
+  "last_seen": "2026-11-30 17:39",
   "status": "BERTHED"
  },
  "3046971": {
@@ -1201,7 +1157,7 @@
   "berths_seen": [
    "MKR-2"
   ],
-  "last_seen": "2026-11-30 05:29",
+  "last_seen": "2026-11-30 17:39",
   "status": "BERTHED"
  },
  "3046948": {
@@ -1212,7 +1168,7 @@
   "berths_seen": [
    "EO-15"
   ],
-  "last_seen": "2026-11-30 05:29",
+  "last_seen": "2026-11-30 17:39",
   "status": "BERTHED"
  },
  "3046939": {
@@ -1235,7 +1191,96 @@
   "berths_seen": [
    "JM-22"
   ],
-  "last_seen": "2026-11-30 05:29",
+  "last_seen": "2026-11-30 17:39",
+  "status": "BERTHED"
+ },
+ "3046952": {
+  "name": "ANNABA",
+  "imo": "9306201",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KS-32"
+  ],
+  "last_seen": "2026-11-30 17:39",
+  "status": "BERTHED"
+ },
+ "3046984": {
+  "name": "DREAMLAND",
+  "imo": "9155872",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "PM-19",
+   "PM-21"
+  ],
+  "last_seen": "2026-11-30 17:39",
+  "status": "BERTHED"
+ },
+ "3046976": {
+  "name": "LONGPOWER",
+  "imo": "1081025",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "PM-17"
+  ],
+  "last_seen": "2026-11-30 17:39",
+  "status": "BERTHED"
+ },
+ "3046972": {
+  "name": "MSC KAYLA",
+  "imo": "9242637",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KS-34"
+  ],
+  "last_seen": "2026-11-30 17:39",
+  "status": "BERTHED"
+ },
+ "3046965": {
+  "name": "MARJATTA",
+  "imo": "9345374",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "SD-4"
+  ],
+  "last_seen": "2026-11-30 17:39",
+  "status": "BERTHED"
+ },
+ "3046977": {
+  "name": "LE COMMANDANT CHARCOT",
+  "imo": "9846249",
+  "flagged_repair": true,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KRS-06"
+  ],
+  "last_seen": "2026-11-30 17:39",
+  "status": "BERTHED"
+ },
+ "3046982": {
+  "name": "IMAVERE",
+  "imo": "9612325",
+  "flagged_repair": true,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "VM-4"
+  ],
+  "last_seen": "2026-11-30 17:39",
+  "status": "BERTHED"
+ },
+ "3046978": {
+  "name": "KETTER",
+  "imo": "9195860",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "RD-3"
+  ],
+  "last_seen": "2026-11-30 17:39",
   "status": "BERTHED"
  }
 }

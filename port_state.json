@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-11-29 23:48",
+  "last_seen": "2026-11-30 05:29",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-11-29 23:48",
+  "last_seen": "2026-11-30 05:29",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-11-29 23:48",
+  "last_seen": "2026-11-30 05:29",
   "status": "BERTHED"
  },
  "3046630": {
@@ -49,7 +49,7 @@
    "MKR-4",
    "PD-MTW"
   ],
-  "last_seen": "2026-11-29 23:48",
+  "last_seen": "2026-11-30 05:29",
   "status": "BERTHED"
  },
  "3046659": {
@@ -87,7 +87,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-11-29 23:48",
+  "last_seen": "2026-11-30 05:29",
   "status": "BERTHED"
  },
  "3046779": {
@@ -124,17 +124,6 @@
    "PD-419"
   ],
   "last_seen": "2026-11-24 04:17",
-  "status": "BERTHED"
- },
- "3046834": {
-  "name": "DENIZ M",
-  "imo": "9450703",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "MS-2"
-  ],
-  "last_seen": "2026-11-16 04:48",
   "status": "BERTHED"
  },
  "3046821": {
@@ -180,19 +169,6 @@
    "KR-25"
   ],
   "last_seen": "2026-11-18 00:57",
-  "status": "BERTHED"
- },
- "3046862": {
-  "name": "LADY ANNE-LYNN",
-  "imo": "9760392",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KRS-02",
-   "MKR-1",
-   "MKR-2"
-  ],
-  "last_seen": "2026-11-16 04:48",
   "status": "BERTHED"
  },
  "3046884": {
@@ -254,17 +230,6 @@
   "last_seen": "2026-11-20 00:14",
   "status": "BERTHED"
  },
- "3046886": {
-  "name": "ARKLOW VALLEY",
-  "imo": "9772553",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KRS-01"
-  ],
-  "last_seen": "2026-11-16 04:48",
-  "status": "BERTHED"
- },
  "3046877": {
   "name": "ORAMALIA",
   "imo": "9392640",
@@ -296,17 +261,6 @@
    "RD-3"
   ],
   "last_seen": "2026-11-16 13:38",
-  "status": "BERTHED"
- },
- "3046880": {
-  "name": "RIX VOYAGER",
-  "imo": "9125671",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "VM-4"
-  ],
-  "last_seen": "2026-11-16 04:48",
   "status": "BERTHED"
  },
  "3046887": {
@@ -486,7 +440,7 @@
    "KRS-02",
    "PD-75"
   ],
-  "last_seen": "2026-11-29 23:48",
+  "last_seen": "2026-11-30 05:29",
   "status": "BERTHED"
  },
  "3046901": {
@@ -931,7 +885,7 @@
    "MS-2",
    "VM-4"
   ],
-  "last_seen": "2026-11-29 23:48",
+  "last_seen": "2026-11-30 05:29",
   "status": "BERTHED"
  },
  "3046951": {
@@ -953,7 +907,7 @@
   "berths_seen": [
    "EO-14"
   ],
-  "last_seen": "2026-11-29 23:48",
+  "last_seen": "2026-11-30 05:29",
   "status": "BERTHED"
  },
  "3046953": {
@@ -1103,7 +1057,7 @@
    "PM-19",
    "SD-3"
   ],
-  "last_seen": "2026-11-29 23:48",
+  "last_seen": "2026-11-30 05:29",
   "status": "BERTHED"
  },
  "3046959": {
@@ -1147,7 +1101,7 @@
   "berths_seen": [
    "KRS-03"
   ],
-  "last_seen": "2026-11-29 23:48",
+  "last_seen": "2026-11-30 05:29",
   "status": "BERTHED"
  },
  "3046974": {
@@ -1169,7 +1123,7 @@
   "berths_seen": [
    "EO-07"
   ],
-  "last_seen": "2026-11-29 23:48",
+  "last_seen": "2026-11-30 05:29",
   "status": "BERTHED"
  },
  "3046963": {
@@ -1180,7 +1134,7 @@
   "berths_seen": [
    "RD-3"
   ],
-  "last_seen": "2026-11-29 23:48",
+  "last_seen": "2026-11-30 05:29",
   "status": "BERTHED"
  },
  "3046979": {
@@ -1191,7 +1145,7 @@
   "berths_seen": [
    "PM-17"
   ],
-  "last_seen": "2026-11-29 23:48",
+  "last_seen": "2026-11-30 05:29",
   "status": "BERTHED"
  },
  "3046975": {
@@ -1202,7 +1156,7 @@
   "berths_seen": [
    "RKR-7"
   ],
-  "last_seen": "2026-11-29 23:48",
+  "last_seen": "2026-11-30 05:29",
   "status": "BERTHED"
  },
  "3046981": {
@@ -1213,7 +1167,7 @@
   "berths_seen": [
    "MKR-1"
   ],
-  "last_seen": "2026-11-29 23:48",
+  "last_seen": "2026-11-30 05:29",
   "status": "BERTHED"
  },
  "3046969": {
@@ -1225,7 +1179,7 @@
    "DG-55",
    "RKR-8"
   ],
-  "last_seen": "2026-11-29 23:48",
+  "last_seen": "2026-11-30 05:29",
   "status": "BERTHED"
  },
  "3046971": {
@@ -1236,7 +1190,7 @@
   "berths_seen": [
    "DG-56"
   ],
-  "last_seen": "2026-11-29 23:48",
+  "last_seen": "2026-11-30 05:29",
   "status": "BERTHED"
  },
  "3046983": {
@@ -1247,7 +1201,41 @@
   "berths_seen": [
    "MKR-2"
   ],
-  "last_seen": "2026-11-29 23:48",
+  "last_seen": "2026-11-30 05:29",
+  "status": "BERTHED"
+ },
+ "3046948": {
+  "name": "X-PRESS GODAVARI",
+  "imo": "9353735",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "EO-15"
+  ],
+  "last_seen": "2026-11-30 05:29",
+  "status": "BERTHED"
+ },
+ "3046939": {
+  "name": "ENCOUNTER",
+  "imo": "9255775",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KS-32",
+   "ZO-01"
+  ],
+  "last_seen": "2026-11-30 05:29",
+  "status": "BERTHED"
+ },
+ "3046980": {
+  "name": "WECO HOLLI",
+  "imo": "9929699",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "JM-22"
+  ],
+  "last_seen": "2026-11-30 05:29",
   "status": "BERTHED"
  }
 }

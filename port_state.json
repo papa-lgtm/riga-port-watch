@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-01 08:58",
+  "last_seen": "2026-12-02 06:36",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-12-01 08:58",
+  "last_seen": "2026-12-02 06:36",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-01 08:58",
+  "last_seen": "2026-12-02 06:36",
   "status": "BERTHED"
  },
  "3046630": {
@@ -49,33 +49,7 @@
    "MKR-4",
    "PD-MTW"
   ],
-  "last_seen": "2026-12-01 08:58",
-  "status": "BERTHED"
- },
- "3046659": {
-  "name": "RIX DELTA",
-  "imo": "9195767",
-  "flagged_repair": true,
-  "flagged_long_stay": true,
-  "berths_seen": [
-   "EO-06",
-   "MKR-5",
-   "MKR-7",
-   "PD-419"
-  ],
-  "last_seen": "2026-11-17 16:35",
-  "status": "BERTHED"
- },
- "3046685": {
-  "name": "BALTIC ERICA",
-  "imo": "9194476",
-  "flagged_repair": true,
-  "flagged_long_stay": true,
-  "berths_seen": [
-   "PD-791",
-   "RKR-6"
-  ],
-  "last_seen": "2026-11-17 16:35",
+  "last_seen": "2026-12-02 06:36",
   "status": "BERTHED"
  },
  "3046742": {
@@ -87,7 +61,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-01 08:58",
+  "last_seen": "2026-12-02 06:36",
   "status": "BERTHED"
  },
  "3046779": {
@@ -149,31 +123,6 @@
   "last_seen": "2026-11-24 15:53",
   "status": "BERTHED"
  },
- "3046852": {
-  "name": "NORSE OMISHIMA",
-  "imo": "9990674",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KR-25"
-  ],
-  "last_seen": "2026-11-18 00:57",
-  "status": "BERTHED"
- },
- "3046882": {
-  "name": "SCOT ISLES",
-  "imo": "9728758",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "JM-22",
-   "JM-23",
-   "KRS-01",
-   "KRS-02"
-  ],
-  "last_seen": "2026-11-17 16:35",
-  "status": "BERTHED"
- },
  "3046872": {
   "name": "EQUINOX AGNANDOUSSA",
   "imo": "9503988",
@@ -196,17 +145,6 @@
   "last_seen": "2026-11-18 16:11",
   "status": "BERTHED"
  },
- "3046889": {
-  "name": "SPANACO LOYALTY",
-  "imo": "9373503",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KRS-02"
-  ],
-  "last_seen": "2026-11-18 00:57",
-  "status": "BERTHED"
- },
  "3046876": {
   "name": "KEIT",
   "imo": "9333450",
@@ -219,50 +157,6 @@
   "last_seen": "2026-11-20 23:14",
   "status": "BERTHED"
  },
- "3046883": {
-  "name": "LONGVIKING",
-  "imo": "9547324",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "DG-56"
-  ],
-  "last_seen": "2026-11-18 00:57",
-  "status": "BERTHED"
- },
- "3046891": {
-  "name": "BALTICMAR",
-  "imo": "1095375",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "JM-23"
-  ],
-  "last_seen": "2026-11-17 16:35",
-  "status": "BERTHED"
- },
- "3046850": {
-  "name": "SONDERBORG",
-  "imo": "9454242",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KS-32"
-  ],
-  "last_seen": "2026-11-17 16:35",
-  "status": "BERTHED"
- },
- "3046888": {
-  "name": "MSC MANDY III",
-  "imo": "8918966",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KS-34"
-  ],
-  "last_seen": "2026-11-18 00:57",
-  "status": "BERTHED"
- },
  "3046899": {
   "name": "LNS SKALVIS/M53",
   "imo": "",
@@ -272,39 +166,6 @@
    "MK-3"
   ],
   "last_seen": "2026-11-19 05:37",
-  "status": "BERTHED"
- },
- "3046859": {
-  "name": "ELBOCEAN",
-  "imo": "9387425",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "ZO-01"
-  ],
-  "last_seen": "2026-11-17 16:35",
-  "status": "BERTHED"
- },
- "3046885": {
-  "name": "SONGA AURORA",
-  "imo": "9373632",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "ZO-18"
-  ],
-  "last_seen": "2026-11-18 00:57",
-  "status": "BERTHED"
- },
- "3046881": {
-  "name": "HAV SNAPPER",
-  "imo": "9001813",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "EO-15"
-  ],
-  "last_seen": "2026-11-18 00:57",
   "status": "BERTHED"
  },
  "3046896": {
@@ -362,7 +223,7 @@
    "KRS-02",
    "PD-75"
   ],
-  "last_seen": "2026-12-01 08:58",
+  "last_seen": "2026-12-02 06:36",
   "status": "BERTHED"
  },
  "3046901": {
@@ -807,7 +668,7 @@
    "MS-2",
    "VM-4"
   ],
-  "last_seen": "2026-12-01 08:58",
+  "last_seen": "2026-12-02 06:36",
   "status": "BERTHED"
  },
  "3046951": {
@@ -979,7 +840,7 @@
    "PM-19",
    "SD-3"
   ],
-  "last_seen": "2026-12-01 08:58",
+  "last_seen": "2026-12-02 06:36",
   "status": "BERTHED"
  },
  "3046959": {
@@ -1023,7 +884,7 @@
   "berths_seen": [
    "KRS-03"
   ],
-  "last_seen": "2026-12-01 08:58",
+  "last_seen": "2026-12-02 06:36",
   "status": "BERTHED"
  },
  "3046974": {
@@ -1045,7 +906,7 @@
   "berths_seen": [
    "EO-07"
   ],
-  "last_seen": "2026-12-01 08:58",
+  "last_seen": "2026-12-02 06:36",
   "status": "BERTHED"
  },
  "3046963": {
@@ -1101,7 +962,7 @@
    "DG-55",
    "RKR-8"
   ],
-  "last_seen": "2026-12-01 08:58",
+  "last_seen": "2026-12-02 06:36",
   "status": "BERTHED"
  },
  "3046971": {
@@ -1157,7 +1018,7 @@
   "berths_seen": [
    "JM-22"
   ],
-  "last_seen": "2026-12-01 08:58",
+  "last_seen": "2026-12-02 06:36",
   "status": "BERTHED"
  },
  "3046952": {
@@ -1168,7 +1029,7 @@
   "berths_seen": [
    "KS-32"
   ],
-  "last_seen": "2026-12-01 08:58",
+  "last_seen": "2026-12-02 06:36",
   "status": "BERTHED"
  },
  "3046984": {
@@ -1213,7 +1074,7 @@
   "berths_seen": [
    "SD-4"
   ],
-  "last_seen": "2026-12-01 08:58",
+  "last_seen": "2026-12-02 06:36",
   "status": "BERTHED"
  },
  "3046977": {
@@ -1235,7 +1096,7 @@
   "berths_seen": [
    "VM-4"
   ],
-  "last_seen": "2026-12-01 08:58",
+  "last_seen": "2026-12-02 06:36",
   "status": "BERTHED"
  },
  "3046978": {
@@ -1259,7 +1120,7 @@
    "EO-15",
    "ZO-12"
   ],
-  "last_seen": "2026-12-01 08:58",
+  "last_seen": "2026-12-02 06:36",
   "status": "BERTHED"
  },
  "3046985": {
@@ -1270,7 +1131,52 @@
   "berths_seen": [
    "EO-10"
   ],
-  "last_seen": "2026-12-01 08:58",
+  "last_seen": "2026-12-02 06:36",
+  "status": "BERTHED"
+ },
+ "3046967": {
+  "name": "ECO GHIBLI",
+  "imo": "1020655",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "EO-15",
+   "ZO-01"
+  ],
+  "last_seen": "2026-12-02 06:36",
+  "status": "MOVING"
+ },
+ "3046990": {
+  "name": "SPANACO RELIABILITY",
+  "imo": "9373515",
+  "flagged_repair": true,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KRS-02"
+  ],
+  "last_seen": "2026-12-02 06:36",
+  "status": "BERTHED"
+ },
+ "3046992": {
+  "name": "ICE",
+  "imo": "8412699",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "JM-25A"
+  ],
+  "last_seen": "2026-12-02 06:36",
+  "status": "BERTHED"
+ },
+ "3046986": {
+  "name": "FRISIAN SEA",
+  "imo": "9534547",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "DG-01"
+  ],
+  "last_seen": "2026-12-02 06:36",
   "status": "BERTHED"
  }
 }

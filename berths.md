@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-01 08:58
+# Berth codes seen — 2026-12-02 06:36
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -11,17 +11,17 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | EO-10 |  | RIX EIRA |
 | EO-12 |  | HEBO-P101 |
 | EO-14 |  | EASTERN HAWK |
-| EO-15 |  | EASTERN HAWK, ECO GHIBLI |
+| EO-15 |  | EASTERN HAWK, ECO GHIBLI, SAMSKIP EXPRESS |
 | JM-22 |  | WECO HOLLI |
 | JM-25A |  | ICE |
+| KR-25 |  | CUMBRIA |
 | KRS-01 | YES | UNDEN |
 | KRS-02 | YES | HAVBRIS, SPANACO RELIABILITY |
 | KRS-03 | YES | GUADALUPE EXPLORER |
 | KRS-04 | YES | TIANA |
 | KS-30 |  | TIANA |
-| KS-32 |  | ANNABA, ELBTEAM, SONDERBORG |
-| KS-34 |  | MSC KAYLA |
-| MKR-1 | YES | KAIRIT |
+| KS-32 |  | ANNABA, ELBTEAM, HEEMSKERKGRACHT, SONDERBORG |
+| KS-34 |  | MSC MASHA 3 |
 | MKR-4 | YES | ARENT |
 | MKR-5 | YES | ASTRA |
 | MS-2 |  | TIANA |
@@ -30,16 +30,18 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | PD-791 | YES | FEGULUS, HEBO-P101 |
 | PD-K4 | YES | ASTRA |
 | PD-MTW | YES | ARENT |
-| PM-17 |  | LONGPOWER, MBC DAISY |
-| PM-19 |  | DREAMLAND, STELLAMAR |
-| PM-21 |  | DREAMLAND |
+| PM-17 |  | MBC DAISY |
+| PM-19 |  | STELLAMAR |
+| RD-3 |  | LADY AMI |
 | RKR-4 | YES | ASTRA, POSEIDON I |
 | RKR-6 | YES | FEGULUS, HEBO-P101 |
-| RKR-7 | YES | ASTRA, VASTERBOTTEN |
-| RKR-8 | YES | CELTIC PIONEER |
+| RKR-7 | YES | ASTRA, GERMANICA HAV |
+| RKR-8 | YES | CELTIC PIONEER, LADY AMI |
 | RKR-9 | YES | ASTRA, POSEIDON I |
 | SD-3 |  | STELLAMAR |
 | SD-4 |  | MARJATTA |
 | VM-4 | YES | IMAVERE, TIANA |
-| ZO-01 |  | CMA CGM RUNDALE, ECO GHIBLI, ELBOCEAN, ELBTEAM |
-| ZO-12 |  | EASTERN HAWK |
+| ZO-01 |  | CMA CGM RUNDALE, ECO GHIBLI, ELBTEAM |
+| ZO-03 |  | MERITA |
+| ZO-05 |  | LONGEON |
+| ZO-12 |  | CUMBRIA, EASTERN HAWK |

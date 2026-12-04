@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-04 16:59",
+  "last_seen": "2026-12-05 00:34",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-12-04 16:59",
+  "last_seen": "2026-12-05 00:34",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-04 16:59",
+  "last_seen": "2026-12-05 00:34",
   "status": "BERTHED"
  },
  "3046630": {
@@ -47,9 +47,10 @@
   "flagged_long_stay": true,
   "berths_seen": [
    "MKR-4",
+   "MKR-5",
    "PD-MTW"
   ],
-  "last_seen": "2026-12-04 16:59",
+  "last_seen": "2026-12-05 00:34",
   "status": "BERTHED"
  },
  "3046742": {
@@ -61,7 +62,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-04 16:59",
+  "last_seen": "2026-12-05 00:34",
   "status": "BERTHED"
  },
  "3046840": {
@@ -88,18 +89,6 @@
   "last_seen": "2026-11-24 15:53",
   "status": "BERTHED"
  },
- "3046876": {
-  "name": "KEIT",
-  "imo": "9333450",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KRS-01",
-   "MKR-1"
-  ],
-  "last_seen": "2026-11-20 23:14",
-  "status": "BERTHED"
- },
  "3046898": {
   "name": "HAVBRIS",
   "imo": "8800157",
@@ -110,18 +99,7 @@
    "KRS-02",
    "PD-75"
   ],
-  "last_seen": "2026-12-04 16:59",
-  "status": "BERTHED"
- },
- "3046900": {
-  "name": "KESSU",
-  "imo": "9519808",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "RKR-7"
-  ],
-  "last_seen": "2026-11-20 23:14",
+  "last_seen": "2026-12-05 00:34",
   "status": "BERTHED"
  },
  "3046906": {
@@ -477,7 +455,7 @@
    "MS-2",
    "VM-4"
   ],
-  "last_seen": "2026-12-04 16:59",
+  "last_seen": "2026-12-05 00:34",
   "status": "BERTHED"
  },
  "3046951": {
@@ -693,7 +671,7 @@
   "berths_seen": [
    "KRS-03"
   ],
-  "last_seen": "2026-12-04 16:59",
+  "last_seen": "2026-12-05 00:34",
   "status": "BERTHED"
  },
  "3046974": {
@@ -827,7 +805,7 @@
   "berths_seen": [
    "JM-22"
   ],
-  "last_seen": "2026-12-04 16:59",
+  "last_seen": "2026-12-05 00:34",
   "status": "BERTHED"
  },
  "3046952": {
@@ -929,7 +907,7 @@
    "EO-15",
    "ZO-12"
   ],
-  "last_seen": "2026-12-04 16:59",
+  "last_seen": "2026-12-05 00:34",
   "status": "BERTHED"
  },
  "3046985": {
@@ -997,7 +975,7 @@
    "RD-3",
    "RKR-8"
   ],
-  "last_seen": "2026-12-04 16:59",
+  "last_seen": "2026-12-05 00:34",
   "status": "BERTHED"
  },
  "3046996": {
@@ -1075,7 +1053,7 @@
   "berths_seen": [
    "PM-17"
   ],
-  "last_seen": "2026-12-04 16:59",
+  "last_seen": "2026-12-05 00:34",
   "status": "BERTHED"
  },
  "3047008": {
@@ -1132,7 +1110,7 @@
    "KR-25",
    "ZO-12"
   ],
-  "last_seen": "2026-12-04 16:59",
+  "last_seen": "2026-12-05 00:34",
   "status": "BERTHED"
  },
  "3047005": {
@@ -1155,7 +1133,7 @@
   "berths_seen": [
    "ZO-02"
   ],
-  "last_seen": "2026-12-04 16:59",
+  "last_seen": "2026-12-05 00:34",
   "status": "BERTHED"
  },
  "3047002": {
@@ -1166,7 +1144,7 @@
   "berths_seen": [
    "RKR-7"
   ],
-  "last_seen": "2026-12-04 16:59",
+  "last_seen": "2026-12-05 00:34",
   "status": "BERTHED"
  },
  "3046987": {
@@ -1178,7 +1156,74 @@
    "KS-34",
    "ZO-01"
   ],
-  "last_seen": "2026-12-04 16:59",
+  "last_seen": "2026-12-05 00:34",
+  "status": "BERTHED"
+ },
+ "3047012": {
+  "name": "MARIANNE K.",
+  "imo": "1112472",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "DG-56"
+  ],
+  "last_seen": "2026-12-05 00:34",
+  "status": "BERTHED"
+ },
+ "3047016": {
+  "name": "ICELAND",
+  "imo": "9341782",
+  "flagged_repair": true,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KRS-01"
+  ],
+  "last_seen": "2026-12-05 00:34",
+  "status": "BERTHED"
+ },
+ "3047019": {
+  "name": "BREB TIMBER",
+  "imo": "9319430",
+  "flagged_repair": true,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KRS-02"
+  ],
+  "last_seen": "2026-12-05 00:34",
+  "status": "BERTHED"
+ },
+ "3047013": {
+  "name": "OSTELAND",
+  "imo": "1097476",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "ZO-03"
+  ],
+  "last_seen": "2026-12-05 00:34",
+  "status": "BERTHED"
+ },
+ "3047014": {
+  "name": "KAARI",
+  "imo": "9434761",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "ZO-05"
+  ],
+  "last_seen": "2026-12-05 00:34",
+  "status": "BERTHED"
+ },
+ "3046989": {
+  "name": "ELBTEAM",
+  "imo": "9429273",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KS-32",
+   "ZO-01"
+  ],
+  "last_seen": "2026-12-05 00:34",
   "status": "BERTHED"
  }
 }

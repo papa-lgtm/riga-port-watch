@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-04 08:01",
+  "last_seen": "2026-12-04 16:59",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-12-04 08:01",
+  "last_seen": "2026-12-04 16:59",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-04 08:01",
+  "last_seen": "2026-12-04 16:59",
   "status": "BERTHED"
  },
  "3046630": {
@@ -49,7 +49,7 @@
    "MKR-4",
    "PD-MTW"
   ],
-  "last_seen": "2026-12-04 08:01",
+  "last_seen": "2026-12-04 16:59",
   "status": "BERTHED"
  },
  "3046742": {
@@ -61,7 +61,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-04 08:01",
+  "last_seen": "2026-12-04 16:59",
   "status": "BERTHED"
  },
  "3046840": {
@@ -110,7 +110,7 @@
    "KRS-02",
    "PD-75"
   ],
-  "last_seen": "2026-12-04 08:01",
+  "last_seen": "2026-12-04 16:59",
   "status": "BERTHED"
  },
  "3046900": {
@@ -149,17 +149,6 @@
   ],
   "last_seen": "2026-11-21 04:30",
   "status": "MOVING"
- },
- "3046911": {
-  "name": "TORNEDALEN",
-  "imo": "9190808",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "DG-56"
-  ],
-  "last_seen": "2026-11-20 15:05",
-  "status": "BERTHED"
  },
  "3046913": {
   "name": "LNS JOTVINGIS N42",
@@ -488,7 +477,7 @@
    "MS-2",
    "VM-4"
   ],
-  "last_seen": "2026-12-04 08:01",
+  "last_seen": "2026-12-04 16:59",
   "status": "BERTHED"
  },
  "3046951": {
@@ -704,7 +693,7 @@
   "berths_seen": [
    "KRS-03"
   ],
-  "last_seen": "2026-12-04 08:01",
+  "last_seen": "2026-12-04 16:59",
   "status": "BERTHED"
  },
  "3046974": {
@@ -838,7 +827,7 @@
   "berths_seen": [
    "JM-22"
   ],
-  "last_seen": "2026-12-04 08:01",
+  "last_seen": "2026-12-04 16:59",
   "status": "BERTHED"
  },
  "3046952": {
@@ -940,7 +929,7 @@
    "EO-15",
    "ZO-12"
   ],
-  "last_seen": "2026-12-04 08:01",
+  "last_seen": "2026-12-04 16:59",
   "status": "BERTHED"
  },
  "3046985": {
@@ -1008,7 +997,7 @@
    "RD-3",
    "RKR-8"
   ],
-  "last_seen": "2026-12-04 08:01",
+  "last_seen": "2026-12-04 16:59",
   "status": "BERTHED"
  },
  "3046996": {
@@ -1086,7 +1075,7 @@
   "berths_seen": [
    "PM-17"
   ],
-  "last_seen": "2026-12-04 08:01",
+  "last_seen": "2026-12-04 16:59",
   "status": "BERTHED"
  },
  "3047008": {
@@ -1097,8 +1086,8 @@
   "berths_seen": [
    "RKR-7"
   ],
-  "last_seen": "2026-12-04 08:01",
-  "status": "BERTHED"
+  "last_seen": "2026-12-04 16:59",
+  "status": "MOVING"
  },
  "3046988": {
   "name": "CMA CGM RUNDALE",
@@ -1143,7 +1132,7 @@
    "KR-25",
    "ZO-12"
   ],
-  "last_seen": "2026-12-04 08:01",
+  "last_seen": "2026-12-04 16:59",
   "status": "BERTHED"
  },
  "3047005": {
@@ -1155,7 +1144,41 @@
    "ZO-02",
    "ZO-06"
   ],
-  "last_seen": "2026-12-04 08:01",
+  "last_seen": "2026-12-04 16:59",
+  "status": "BERTHED"
+ },
+ "3047009": {
+  "name": "FEDERAL MAYUMI",
+  "imo": "9529578",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "ZO-02"
+  ],
+  "last_seen": "2026-12-04 16:59",
+  "status": "BERTHED"
+ },
+ "3047002": {
+  "name": "GERMANICA HAV",
+  "imo": "8324672",
+  "flagged_repair": true,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "RKR-7"
+  ],
+  "last_seen": "2026-12-04 16:59",
+  "status": "BERTHED"
+ },
+ "3046987": {
+  "name": "KILIA",
+  "imo": "9412517",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KS-34",
+   "ZO-01"
+  ],
+  "last_seen": "2026-12-04 16:59",
   "status": "BERTHED"
  }
 }

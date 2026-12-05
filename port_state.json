@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-05 16:27",
+  "last_seen": "2026-12-06 00:20",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-12-05 16:27",
+  "last_seen": "2026-12-06 00:20",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-05 16:27",
+  "last_seen": "2026-12-06 00:20",
   "status": "BERTHED"
  },
  "3046630": {
@@ -62,7 +62,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-05 16:27",
+  "last_seen": "2026-12-06 00:20",
   "status": "BERTHED"
  },
  "3046840": {
@@ -99,7 +99,7 @@
    "KRS-02",
    "PD-75"
   ],
-  "last_seen": "2026-12-05 16:27",
+  "last_seen": "2026-12-06 00:20",
   "status": "BERTHED"
  },
  "3046906": {
@@ -399,7 +399,7 @@
    "MS-2",
    "VM-4"
   ],
-  "last_seen": "2026-12-05 16:27",
+  "last_seen": "2026-12-06 00:20",
   "status": "BERTHED"
  },
  "3046951": {
@@ -615,7 +615,7 @@
   "berths_seen": [
    "KRS-03"
   ],
-  "last_seen": "2026-12-05 16:27",
+  "last_seen": "2026-12-06 00:20",
   "status": "BERTHED"
  },
  "3046974": {
@@ -749,7 +749,7 @@
   "berths_seen": [
    "JM-22"
   ],
-  "last_seen": "2026-12-05 16:27",
+  "last_seen": "2026-12-06 00:20",
   "status": "BERTHED"
  },
  "3046952": {
@@ -851,7 +851,7 @@
    "EO-15",
    "ZO-12"
   ],
-  "last_seen": "2026-12-05 16:27",
+  "last_seen": "2026-12-06 00:20",
   "status": "BERTHED"
  },
  "3046985": {
@@ -997,7 +997,7 @@
   "berths_seen": [
    "PM-17"
   ],
-  "last_seen": "2026-12-05 16:27",
+  "last_seen": "2026-12-06 00:20",
   "status": "BERTHED"
  },
  "3047008": {
@@ -1054,7 +1054,7 @@
    "KR-25",
    "ZO-12"
   ],
-  "last_seen": "2026-12-05 16:27",
+  "last_seen": "2026-12-06 00:20",
   "status": "BERTHED"
  },
  "3047005": {
@@ -1077,7 +1077,7 @@
   "berths_seen": [
    "ZO-02"
   ],
-  "last_seen": "2026-12-05 16:27",
+  "last_seen": "2026-12-06 00:20",
   "status": "BERTHED"
  },
  "3047002": {
@@ -1111,7 +1111,7 @@
   "berths_seen": [
    "DG-56"
   ],
-  "last_seen": "2026-12-05 16:27",
+  "last_seen": "2026-12-06 00:20",
   "status": "BERTHED"
  },
  "3047016": {
@@ -1131,9 +1131,10 @@
   "flagged_repair": true,
   "flagged_long_stay": false,
   "berths_seen": [
+   "DG-55",
    "KRS-02"
   ],
-  "last_seen": "2026-12-05 16:27",
+  "last_seen": "2026-12-06 00:20",
   "status": "BERTHED"
  },
  "3047013": {
@@ -1155,7 +1156,7 @@
   "berths_seen": [
    "ZO-05"
   ],
-  "last_seen": "2026-12-05 16:27",
+  "last_seen": "2026-12-06 00:20",
   "status": "BERTHED"
  },
  "3046989": {
@@ -1179,7 +1180,18 @@
   "berths_seen": [
    "KS-32"
   ],
-  "last_seen": "2026-12-05 16:27",
+  "last_seen": "2026-12-06 00:20",
+  "status": "BERTHED"
+ },
+ "3047010": {
+  "name": "LANGENESS",
+  "imo": "9944778",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "ZO-01"
+  ],
+  "last_seen": "2026-12-06 00:20",
   "status": "BERTHED"
  }
 }

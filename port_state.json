@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-05 00:34",
+  "last_seen": "2026-12-05 06:26",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-12-05 00:34",
+  "last_seen": "2026-12-05 06:26",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-05 00:34",
+  "last_seen": "2026-12-05 06:26",
   "status": "BERTHED"
  },
  "3046630": {
@@ -50,7 +50,7 @@
    "MKR-5",
    "PD-MTW"
   ],
-  "last_seen": "2026-12-05 00:34",
+  "last_seen": "2026-12-05 06:26",
   "status": "BERTHED"
  },
  "3046742": {
@@ -62,7 +62,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-05 00:34",
+  "last_seen": "2026-12-05 06:26",
   "status": "BERTHED"
  },
  "3046840": {
@@ -99,7 +99,7 @@
    "KRS-02",
    "PD-75"
   ],
-  "last_seen": "2026-12-05 00:34",
+  "last_seen": "2026-12-05 06:26",
   "status": "BERTHED"
  },
  "3046906": {
@@ -116,17 +116,6 @@
   ],
   "last_seen": "2026-11-22 02:23",
   "status": "BERTHED"
- },
- "3046912": {
-  "name": "LADY MONIQUE",
-  "imo": "9904352",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "PM-16"
-  ],
-  "last_seen": "2026-11-21 04:30",
-  "status": "MOVING"
  },
  "3046913": {
   "name": "LNS JOTVINGIS N42",
@@ -171,17 +160,6 @@
    "VM-4"
   ],
   "last_seen": "2026-11-22 02:23",
-  "status": "BERTHED"
- },
- "3046928": {
-  "name": "CAROLIN G",
-  "imo": "9462500",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "MS-10"
-  ],
-  "last_seen": "2026-11-21 04:30",
   "status": "BERTHED"
  },
  "3046918": {
@@ -455,7 +433,7 @@
    "MS-2",
    "VM-4"
   ],
-  "last_seen": "2026-12-05 00:34",
+  "last_seen": "2026-12-05 06:26",
   "status": "BERTHED"
  },
  "3046951": {
@@ -671,7 +649,7 @@
   "berths_seen": [
    "KRS-03"
   ],
-  "last_seen": "2026-12-05 00:34",
+  "last_seen": "2026-12-05 06:26",
   "status": "BERTHED"
  },
  "3046974": {
@@ -805,7 +783,7 @@
   "berths_seen": [
    "JM-22"
   ],
-  "last_seen": "2026-12-05 00:34",
+  "last_seen": "2026-12-05 06:26",
   "status": "BERTHED"
  },
  "3046952": {
@@ -907,7 +885,7 @@
    "EO-15",
    "ZO-12"
   ],
-  "last_seen": "2026-12-05 00:34",
+  "last_seen": "2026-12-05 06:26",
   "status": "BERTHED"
  },
  "3046985": {
@@ -975,7 +953,7 @@
    "RD-3",
    "RKR-8"
   ],
-  "last_seen": "2026-12-05 00:34",
+  "last_seen": "2026-12-05 06:26",
   "status": "BERTHED"
  },
  "3046996": {
@@ -1053,7 +1031,7 @@
   "berths_seen": [
    "PM-17"
   ],
-  "last_seen": "2026-12-05 00:34",
+  "last_seen": "2026-12-05 06:26",
   "status": "BERTHED"
  },
  "3047008": {
@@ -1110,7 +1088,7 @@
    "KR-25",
    "ZO-12"
   ],
-  "last_seen": "2026-12-05 00:34",
+  "last_seen": "2026-12-05 06:26",
   "status": "BERTHED"
  },
  "3047005": {
@@ -1133,7 +1111,7 @@
   "berths_seen": [
    "ZO-02"
   ],
-  "last_seen": "2026-12-05 00:34",
+  "last_seen": "2026-12-05 06:26",
   "status": "BERTHED"
  },
  "3047002": {
@@ -1156,7 +1134,7 @@
    "KS-34",
    "ZO-01"
   ],
-  "last_seen": "2026-12-05 00:34",
+  "last_seen": "2026-12-05 06:26",
   "status": "BERTHED"
  },
  "3047012": {
@@ -1167,7 +1145,7 @@
   "berths_seen": [
    "DG-56"
   ],
-  "last_seen": "2026-12-05 00:34",
+  "last_seen": "2026-12-05 06:26",
   "status": "BERTHED"
  },
  "3047016": {
@@ -1178,7 +1156,7 @@
   "berths_seen": [
    "KRS-01"
   ],
-  "last_seen": "2026-12-05 00:34",
+  "last_seen": "2026-12-05 06:26",
   "status": "BERTHED"
  },
  "3047019": {
@@ -1189,7 +1167,7 @@
   "berths_seen": [
    "KRS-02"
   ],
-  "last_seen": "2026-12-05 00:34",
+  "last_seen": "2026-12-05 06:26",
   "status": "BERTHED"
  },
  "3047013": {
@@ -1200,7 +1178,7 @@
   "berths_seen": [
    "ZO-03"
   ],
-  "last_seen": "2026-12-05 00:34",
+  "last_seen": "2026-12-05 06:26",
   "status": "BERTHED"
  },
  "3047014": {
@@ -1211,7 +1189,7 @@
   "berths_seen": [
    "ZO-05"
   ],
-  "last_seen": "2026-12-05 00:34",
+  "last_seen": "2026-12-05 06:26",
   "status": "BERTHED"
  },
  "3046989": {
@@ -1223,7 +1201,18 @@
    "KS-32",
    "ZO-01"
   ],
-  "last_seen": "2026-12-05 00:34",
+  "last_seen": "2026-12-05 06:26",
+  "status": "BERTHED"
+ },
+ "3047003": {
+  "name": "DP WORLD LIMASSOL",
+  "imo": "9432232",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KS-32"
+  ],
+  "last_seen": "2026-12-05 06:26",
   "status": "BERTHED"
  }
 }

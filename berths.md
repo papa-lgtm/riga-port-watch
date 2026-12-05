@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-05 00:34
+# Berth codes seen — 2026-12-05 06:26
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -32,7 +32,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | RD-3 |  | LADY AMI |
 | RKR-4 | YES | ASTRA, POSEIDON I |
 | RKR-6 | YES | FEGULUS, HEBO-P101 |
-| RKR-7 | YES | ASTRA, GERMANICA HAV |
+| RKR-7 | YES | ASTRA |
 | RKR-8 | YES | LADY AMI |
 | RKR-9 | YES | ASTRA, POSEIDON I |
 | SD-3 |  | KLEER |

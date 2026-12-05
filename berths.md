@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-05 06:26
+# Berth codes seen — 2026-12-05 16:27
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -6,10 +6,12 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 |---|---|---|
 | DG-20 |  | HAVBRIS |
 | DG-56 |  | MARIANNE K. |
+| EO-10 |  | VALDAY |
 | EO-12 |  | HEBO-P101 |
 | EO-14 |  | EASTERN HAWK |
 | EO-15 |  | EASTERN HAWK |
-| JM-22 |  | WECO HOLLI |
+| JM-22 |  | LONGEON, WECO HOLLI |
+| JM-29 |  | VALDAY |
 | KR-25 |  | CUMBRIA, KAATA |
 | KRS-01 | YES | ICELAND |
 | KRS-02 | YES | BREB TIMBER, HAVBRIS, NORSE ALTAMIRA |
@@ -17,7 +19,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | KRS-04 | YES | TIANA |
 | KS-30 |  | TIANA |
 | KS-32 |  | DP WORLD LIMASSOL, ELBTEAM, SONDERBORG |
-| KS-34 |  | KILIA |
+| KS-34 |  | ELBTEAM, KILIA, MSC MANDY III |
 | MKR-4 | YES | ARENT |
 | MKR-5 | YES | ARENT, ASTRA |
 | MS-2 |  | TIANA |
@@ -36,9 +38,11 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | RKR-8 | YES | LADY AMI |
 | RKR-9 | YES | ASTRA, POSEIDON I |
 | SD-3 |  | KLEER |
+| SD-4 |  | EEVA VG |
 | VM-4 | YES | HANSA CHRISTIANSOE, TIANA |
 | ZO-01 |  | ELBTEAM, KILIA, LANGENESS |
 | ZO-02 |  | FEDERAL MAYUMI, NORSE ALTAMIRA |
 | ZO-03 |  | OSTELAND |
 | ZO-05 |  | KAARI |
 | ZO-12 |  | CUMBRIA, EASTERN HAWK |
+| ZO-18 |  | KATTEGAT |

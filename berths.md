@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-06 05:59
+# Berth codes seen — 2026-12-06 15:38
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -15,7 +15,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | KR-25 |  | CUMBRIA, KAATA |
 | KRS-02 | YES | BREB TIMBER, HAVBRIS, NORSE ALTAMIRA |
 | KRS-03 | YES | GUADALUPE EXPLORER |
-| KS-32 |  | DP WORLD LIMASSOL, SONDERBORG |
+| KS-32 |  | SONDERBORG |
 | KS-34 |  | MSC MANDY III |
 | MKR-5 | YES | ASTRA |
 | PD-419 | YES | ASTRA |
@@ -27,13 +27,11 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | RD-2 |  | KAILI |
 | RKR-4 | YES | ASTRA, POSEIDON I |
 | RKR-6 | YES | FEGULUS, HEBO-P101 |
-| RKR-7 | YES | ASTRA |
+| RKR-7 | YES | ASTRA, MARIE |
 | RKR-9 | YES | ASTRA, POSEIDON I |
 | SD-3 |  | KLEER |
 | SD-4 |  | EEVA VG |
-| VM-4 | YES | HANSA CHRISTIANSOE |
-| ZO-01 |  | LANGENESS |
+| VM-4 | YES | HANSA CHRISTIANSOE, TARZAN |
 | ZO-02 |  | FEDERAL MAYUMI, NORSE ALTAMIRA |
-| ZO-05 |  | KAARI |
 | ZO-12 |  | CUMBRIA, EASTERN HAWK |
 | ZO-18 |  | KATTEGAT |

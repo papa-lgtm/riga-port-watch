@@ -1,11 +1,10 @@
-# Berth codes seen — 2026-12-06 15:38
+# Berth codes seen — 2026-12-06 23:55
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
 | Berth | Treated as repair | Vessels seen there |
 |---|---|---|
 | DG-20 |  | HAVBRIS |
-| DG-55 |  | BREB TIMBER |
 | EO-10 |  | VALDAY |
 | EO-12 |  | HEBO-P101 |
 | EO-14 |  | EASTERN HAWK |
@@ -13,7 +12,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | JM-22 |  | LONGEON, WECO HOLLI |
 | JM-29 |  | VALDAY |
 | KR-25 |  | CUMBRIA, KAATA |
-| KRS-02 | YES | BREB TIMBER, HAVBRIS, NORSE ALTAMIRA |
+| KRS-02 | YES | HAVBRIS, NORSE ALTAMIRA |
 | KRS-03 | YES | GUADALUPE EXPLORER |
 | KS-32 |  | SONDERBORG |
 | KS-34 |  | MSC MANDY III |
@@ -24,7 +23,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | PD-K4 | YES | ASTRA |
 | PM-17 |  | MBC DAISY |
 | PM-21 |  | CS HAMBURG, NM COPENHAGEN |
-| RD-2 |  | KAILI |
+| RD-1 |  | KAILI |
 | RKR-4 | YES | ASTRA, POSEIDON I |
 | RKR-6 | YES | FEGULUS, HEBO-P101 |
 | RKR-7 | YES | ASTRA, MARIE |
@@ -32,6 +31,6 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | SD-3 |  | KLEER |
 | SD-4 |  | EEVA VG |
 | VM-4 | YES | HANSA CHRISTIANSOE, TARZAN |
+| ZO-01 |  | ELBMOON |
 | ZO-02 |  | FEDERAL MAYUMI, NORSE ALTAMIRA |
 | ZO-12 |  | CUMBRIA, EASTERN HAWK |
-| ZO-18 |  | KATTEGAT |

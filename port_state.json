@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-06 15:38",
+  "last_seen": "2026-12-06 23:55",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-12-06 15:38",
+  "last_seen": "2026-12-06 23:55",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-06 15:38",
+  "last_seen": "2026-12-06 23:55",
   "status": "BERTHED"
  },
  "3046630": {
@@ -62,7 +62,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-06 15:38",
+  "last_seen": "2026-12-06 23:55",
   "status": "BERTHED"
  },
  "3046840": {
@@ -99,7 +99,7 @@
    "KRS-02",
    "PD-75"
   ],
-  "last_seen": "2026-12-06 15:38",
+  "last_seen": "2026-12-06 23:55",
   "status": "BERTHED"
  },
  "3046913": {
@@ -111,19 +111,6 @@
    "MK-3"
   ],
   "last_seen": "2026-11-23 05:44",
-  "status": "BERTHED"
- },
- "3046919": {
-  "name": "BEATA",
-  "imo": "9053828",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "PM-16",
-   "PM-19",
-   "ZO-04"
-  ],
-  "last_seen": "2026-11-22 18:21",
   "status": "BERTHED"
  },
  "3046929": {
@@ -566,7 +553,7 @@
   "berths_seen": [
    "KRS-03"
   ],
-  "last_seen": "2026-12-06 15:38",
+  "last_seen": "2026-12-06 23:55",
   "status": "BERTHED"
  },
  "3046974": {
@@ -700,7 +687,7 @@
   "berths_seen": [
    "JM-22"
   ],
-  "last_seen": "2026-12-06 15:38",
+  "last_seen": "2026-12-06 23:55",
   "status": "BERTHED"
  },
  "3046952": {
@@ -802,7 +789,7 @@
    "EO-15",
    "ZO-12"
   ],
-  "last_seen": "2026-12-06 15:38",
+  "last_seen": "2026-12-06 23:55",
   "status": "BERTHED"
  },
  "3046985": {
@@ -948,7 +935,7 @@
   "berths_seen": [
    "PM-17"
   ],
-  "last_seen": "2026-12-06 15:38",
+  "last_seen": "2026-12-06 23:55",
   "status": "BERTHED"
  },
  "3047008": {
@@ -1005,7 +992,7 @@
    "KR-25",
    "ZO-12"
   ],
-  "last_seen": "2026-12-06 15:38",
+  "last_seen": "2026-12-06 23:55",
   "status": "BERTHED"
  },
  "3047005": {
@@ -1028,7 +1015,7 @@
   "berths_seen": [
    "ZO-02"
   ],
-  "last_seen": "2026-12-06 15:38",
+  "last_seen": "2026-12-06 23:55",
   "status": "BERTHED"
  },
  "3047002": {
@@ -1164,7 +1151,7 @@
   "berths_seen": [
    "VM-4"
   ],
-  "last_seen": "2026-12-06 15:38",
+  "last_seen": "2026-12-06 23:55",
   "status": "BERTHED"
  },
  "3047026": {
@@ -1175,7 +1162,29 @@
   "berths_seen": [
    "SD-4"
   ],
-  "last_seen": "2026-12-06 15:38",
+  "last_seen": "2026-12-06 23:55",
+  "status": "BERTHED"
+ },
+ "3047021": {
+  "name": "KLEER",
+  "imo": "9393840",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "SD-3"
+  ],
+  "last_seen": "2026-12-06 23:55",
+  "status": "BERTHED"
+ },
+ "3047011": {
+  "name": "NM COPENHAGEN",
+  "imo": "9534274",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "PM-21"
+  ],
+  "last_seen": "2026-12-06 23:55",
   "status": "BERTHED"
  }
 }

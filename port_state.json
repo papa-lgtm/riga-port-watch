@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-07 05:33",
+  "last_seen": "2026-12-07 17:37",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-12-07 05:33",
+  "last_seen": "2026-12-07 17:37",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-07 05:33",
+  "last_seen": "2026-12-07 17:37",
   "status": "BERTHED"
  },
  "3046630": {
@@ -62,7 +62,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-07 05:33",
+  "last_seen": "2026-12-07 17:37",
   "status": "BERTHED"
  },
  "3046840": {
@@ -99,74 +99,7 @@
    "KRS-02",
    "PD-75"
   ],
-  "last_seen": "2026-12-07 05:33",
-  "status": "BERTHED"
- },
- "3046913": {
-  "name": "LNS JOTVINGIS N42",
-  "imo": "",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "MK-3"
-  ],
-  "last_seen": "2026-11-23 05:44",
-  "status": "BERTHED"
- },
- "3046929": {
-  "name": "LONGPEARL",
-  "imo": "1080992",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "RKR-7"
-  ],
-  "last_seen": "2026-11-23 05:44",
-  "status": "BERTHED"
- },
- "3046927": {
-  "name": "LONGERA",
-  "imo": "9988097",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "DG-56"
-  ],
-  "last_seen": "2026-11-23 05:44",
-  "status": "BERTHED"
- },
- "3046934": {
-  "name": "KAISA",
-  "imo": "9333462",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "VM-4"
-  ],
-  "last_seen": "2026-11-23 05:44",
-  "status": "MOVING"
- },
- "3046905": {
-  "name": "WOLFGANG K.",
-  "imo": "1112460",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KRS-01",
-   "KRS-02"
-  ],
-  "last_seen": "2026-11-23 05:44",
-  "status": "BERTHED"
- },
- "3046922": {
-  "name": "JUDITH",
-  "imo": "9359260",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KS-34"
-  ],
-  "last_seen": "2026-11-23 05:44",
+  "last_seen": "2026-12-07 17:37",
   "status": "BERTHED"
  },
  "3046930": {
@@ -180,18 +113,6 @@
   "last_seen": "2026-11-25 21:23",
   "status": "BERTHED"
  },
- "3046893": {
-  "name": "AILA",
-  "imo": "9354337",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KS-32",
-   "ZO-01"
-  ],
-  "last_seen": "2026-11-23 05:44",
-  "status": "BERTHED"
- },
  "3046921": {
   "name": "SOLE",
   "imo": "9650145",
@@ -202,17 +123,6 @@
   ],
   "last_seen": "2026-11-29 15:29",
   "status": "MOVING"
- },
- "3046895": {
-  "name": "X-PRESS GODAVARI",
-  "imo": "9353735",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "EO-15"
-  ],
-  "last_seen": "2026-11-23 05:44",
-  "status": "BERTHED"
  },
  "3046920": {
   "name": "KATJA",
@@ -542,7 +452,7 @@
   "berths_seen": [
    "KRS-03"
   ],
-  "last_seen": "2026-12-07 05:33",
+  "last_seen": "2026-12-07 17:37",
   "status": "BERTHED"
  },
  "3046974": {
@@ -778,8 +688,8 @@
    "EO-15",
    "ZO-12"
   ],
-  "last_seen": "2026-12-07 05:33",
-  "status": "BERTHED"
+  "last_seen": "2026-12-07 17:37",
+  "status": "MOVING"
  },
  "3046985": {
   "name": "RIX EIRA",
@@ -924,8 +834,8 @@
   "berths_seen": [
    "PM-17"
   ],
-  "last_seen": "2026-12-07 05:33",
-  "status": "BERTHED"
+  "last_seen": "2026-12-07 17:37",
+  "status": "MOVING"
  },
  "3047008": {
   "name": "BALTIC GERMANY",
@@ -981,7 +891,7 @@
    "KR-25",
    "ZO-12"
   ],
-  "last_seen": "2026-12-07 05:33",
+  "last_seen": "2026-12-07 17:37",
   "status": "BERTHED"
  },
  "3047005": {
@@ -1151,7 +1061,7 @@
   "berths_seen": [
    "SD-4"
   ],
-  "last_seen": "2026-12-07 05:33",
+  "last_seen": "2026-12-07 17:37",
   "status": "BERTHED"
  },
  "3047021": {
@@ -1162,7 +1072,7 @@
   "berths_seen": [
    "SD-3"
   ],
-  "last_seen": "2026-12-07 05:33",
+  "last_seen": "2026-12-07 17:37",
   "status": "BERTHED"
  },
  "3047011": {
@@ -1173,7 +1083,98 @@
   "berths_seen": [
    "PM-21"
   ],
-  "last_seen": "2026-12-07 05:33",
+  "last_seen": "2026-12-07 17:37",
+  "status": "BERTHED"
+ },
+ "3047029": {
+  "name": "MARIE",
+  "imo": "9252929",
+  "flagged_repair": true,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "RKR-7"
+  ],
+  "last_seen": "2026-12-07 17:37",
+  "status": "BERTHED"
+ },
+ "3047004": {
+  "name": "ELBMOON",
+  "imo": "9359258",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "ZO-01"
+  ],
+  "last_seen": "2026-12-07 17:37",
+  "status": "BERTHED"
+ },
+ "3047017": {
+  "name": "KAILI",
+  "imo": "9114737",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "RD-1",
+   "RD-2"
+  ],
+  "last_seen": "2026-12-07 17:37",
+  "status": "BERTHED"
+ },
+ "3047020": {
+  "name": "SONDERBORG",
+  "imo": "9454242",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KS-32"
+  ],
+  "last_seen": "2026-12-07 17:37",
+  "status": "BERTHED"
+ },
+ "3047025": {
+  "name": "LONGEON",
+  "imo": "9988102",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "JM-22"
+  ],
+  "last_seen": "2026-12-07 17:37",
+  "status": "BERTHED"
+ },
+ "3047027": {
+  "name": "VALDAY",
+  "imo": "9142576",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "EO-10",
+   "JM-29"
+  ],
+  "last_seen": "2026-12-07 17:37",
+  "status": "BERTHED"
+ },
+ "3047022": {
+  "name": "NORSE ALTAMIRA",
+  "imo": "9943566",
+  "flagged_repair": true,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KRS-02",
+   "ZO-02"
+  ],
+  "last_seen": "2026-12-07 17:37",
+  "status": "BERTHED"
+ },
+ "3047018": {
+  "name": "KAATA",
+  "imo": "9184823",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KR-25"
+  ],
+  "last_seen": "2026-12-07 17:37",
   "status": "BERTHED"
  }
 }

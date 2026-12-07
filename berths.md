@@ -1,15 +1,16 @@
-# Berth codes seen — 2026-12-06 23:55
+# Berth codes seen — 2026-12-07 05:33
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
 | Berth | Treated as repair | Vessels seen there |
 |---|---|---|
 | DG-20 |  | HAVBRIS |
+| DG-56 |  | SAAREMAA |
 | EO-10 |  | VALDAY |
 | EO-12 |  | HEBO-P101 |
 | EO-14 |  | EASTERN HAWK |
 | EO-15 |  | EASTERN HAWK |
-| JM-22 |  | LONGEON, WECO HOLLI |
+| JM-22 |  | LONGEON |
 | JM-29 |  | VALDAY |
 | KR-25 |  | CUMBRIA, KAATA |
 | KRS-02 | YES | HAVBRIS, NORSE ALTAMIRA |

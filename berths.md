@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-08 18:50
+# Berth codes seen — 2026-12-09 04:42
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -8,7 +8,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | DG-56 |  | SAAREMAA |
 | EO-10 |  | VALDAY |
 | EO-12 |  | HEBO-P101 |
-| EO-15 |  | NOVA |
+| EO-15 |  | ELBSTROM, NOVA |
 | JM-23 |  | BALTIC ARROW |
 | JM-29 |  | BALTIC ARROW, VALDAY |
 | KR-21 |  | LADY HESTIA |
@@ -18,7 +18,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | KRS-04 | YES | FRANCISCA |
 | KRS-06 | YES | LE COMMANDANT CHARCOT |
 | KS-32 |  | AILA, ELBWAVE, SONDERBORG, TEOS |
-| KS-34 |  | MSC MANDY III, MSC MASHA 3 |
+| KS-34 |  | MSC MASHA 3 |
 | MKR-5 | YES | ASTRA |
 | MS-10 |  | LONGEARTH |
 | PD-419 | YES | ASTRA |
@@ -33,7 +33,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | RKR-9 | YES | ASTRA, POSEIDON I |
 | SD-3 |  | KLEER |
 | SD-4 |  | BALTIC ARROW |
-| VM-4 | YES | LADY ASTRID, TARZAN |
+| VM-4 | YES | LADY ASTRID |
 | ZO-01 |  | AILA, ELBWAVE |
 | ZO-02 |  | CMA CGM VISBY, NORSE ALTAMIRA |
-| ZO-12 |  | CUMBRIA |
+| ZO-12 |  | CUMBRIA, JOHANNA G |

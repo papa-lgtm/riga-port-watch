@@ -1,24 +1,24 @@
-# Berth codes seen — 2026-12-09 04:42
+# Berth codes seen — 2026-12-09 18:56
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
 | Berth | Treated as repair | Vessels seen there |
 |---|---|---|
+| DG-19 |  | RIX SAIL |
 | DG-20 |  | HAVBRIS, RIX WARRIOR |
-| DG-56 |  | SAAREMAA |
 | EO-10 |  | VALDAY |
 | EO-12 |  | HEBO-P101 |
 | EO-15 |  | ELBSTROM, NOVA |
-| JM-23 |  | BALTIC ARROW |
+| JM-23 |  | BALTIC ARROW, ELECTRAMAR |
 | JM-29 |  | BALTIC ARROW, VALDAY |
-| KR-21 |  | LADY HESTIA |
 | KR-25 |  | CUMBRIA, VANCOUVERBORG |
+| KRS-01 | YES | BENABELL G |
 | KRS-02 | YES | HAVBRIS, NORSE ALTAMIRA |
 | KRS-03 | YES | GUADALUPE EXPLORER |
 | KRS-04 | YES | FRANCISCA |
 | KRS-06 | YES | LE COMMANDANT CHARCOT |
 | KS-32 |  | AILA, ELBWAVE, SONDERBORG, TEOS |
-| KS-34 |  | MSC MASHA 3 |
+| KS-34 |  | AILA, MSC MASHA 3 |
 | MKR-5 | YES | ASTRA |
 | MS-10 |  | LONGEARTH |
 | PD-419 | YES | ASTRA |
@@ -26,14 +26,16 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | PD-791 | YES | FEGULUS, HEBO-P101 |
 | PD-K4 | YES | ASTRA |
 | PM-16 |  | LADY MENNA |
-| PM-21 |  | CS HAMBURG |
+| PM-19 |  | POLAR ROCK |
+| RD-3 |  | KLEER, NOREN |
 | RKR-4 | YES | ASTRA, POSEIDON I |
 | RKR-6 | YES | FEGULUS, HEBO-P101 |
-| RKR-7 | YES | ASTRA, MARIE |
+| RKR-7 | YES | ASTRA, BALTIC GERMANY, MARIE |
 | RKR-9 | YES | ASTRA, POSEIDON I |
 | SD-3 |  | KLEER |
 | SD-4 |  | BALTIC ARROW |
-| VM-4 | YES | LADY ASTRID |
+| VM-4 | YES | BENABELL G, LADY ASTRID |
 | ZO-01 |  | AILA, ELBWAVE |
 | ZO-02 |  | CMA CGM VISBY, NORSE ALTAMIRA |
+| ZO-07 |  | LONGPEACE |
 | ZO-12 |  | CUMBRIA, JOHANNA G |

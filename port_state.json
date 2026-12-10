@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-09 18:56",
+  "last_seen": "2026-12-10 08:54",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-12-09 18:56",
+  "last_seen": "2026-12-10 08:54",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-09 18:56",
+  "last_seen": "2026-12-10 08:54",
   "status": "BERTHED"
  },
  "3046630": {
@@ -62,7 +62,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-09 18:56",
+  "last_seen": "2026-12-10 08:54",
   "status": "BERTHED"
  },
  "3046898": {
@@ -75,18 +75,7 @@
    "KRS-02",
    "PD-75"
   ],
-  "last_seen": "2026-12-09 18:56",
-  "status": "BERTHED"
- },
- "3046930": {
-  "name": "MERAIO",
-  "imo": "9502817",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "ZO-12"
-  ],
-  "last_seen": "2026-11-25 21:23",
+  "last_seen": "2026-12-10 08:54",
   "status": "BERTHED"
  },
  "3046921": {
@@ -98,41 +87,6 @@
    "KR-25"
   ],
   "last_seen": "2026-11-29 15:29",
-  "status": "MOVING"
- },
- "3046936": {
-  "name": "ARMIA KRAJOWA",
-  "imo": "9708033",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "MKR-1"
-  ],
-  "last_seen": "2026-11-26 04:53",
-  "status": "MOVING"
- },
- "3046917": {
-  "name": "RIX TANGO",
-  "imo": "9156113",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "DG-56",
-   "EO-10",
-   "SD-3"
-  ],
-  "last_seen": "2026-11-26 04:53",
-  "status": "BERTHED"
- },
- "3046946": {
-  "name": "BALTIC GERMANY",
-  "imo": "1112329",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "RKR-7"
-  ],
-  "last_seen": "2026-11-25 21:23",
   "status": "MOVING"
  },
  "3046950": {
@@ -147,17 +101,6 @@
    "VM-4"
   ],
   "last_seen": "2026-12-06 00:20",
-  "status": "BERTHED"
- },
- "3046951": {
-  "name": "GOLDEN BANYAN",
-  "imo": "1055844",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "SD-5"
-  ],
-  "last_seen": "2026-11-25 21:23",
   "status": "BERTHED"
  },
  "3046940": {
@@ -983,7 +926,7 @@
    "RD-3",
    "SD-3"
   ],
-  "last_seen": "2026-12-09 18:56",
+  "last_seen": "2026-12-10 08:54",
   "status": "BERTHED"
  },
  "3047011": {
@@ -1062,7 +1005,7 @@
    "EO-10",
    "JM-29"
   ],
-  "last_seen": "2026-12-09 18:56",
+  "last_seen": "2026-12-10 08:54",
   "status": "BERTHED"
  },
  "3047022": {
@@ -1074,7 +1017,7 @@
    "KRS-02",
    "ZO-02"
   ],
-  "last_seen": "2026-12-09 18:56",
+  "last_seen": "2026-12-10 08:54",
   "status": "BERTHED"
  },
  "3047018": {
@@ -1140,7 +1083,7 @@
   "berths_seen": [
    "DG-20"
   ],
-  "last_seen": "2026-12-09 18:56",
+  "last_seen": "2026-12-10 08:54",
   "status": "BERTHED"
  },
  "3047051": {
@@ -1162,7 +1105,7 @@
   "berths_seen": [
    "VM-4"
   ],
-  "last_seen": "2026-12-09 18:56",
+  "last_seen": "2026-12-10 08:54",
   "status": "BERTHED"
  },
  "3047050": {
@@ -1173,7 +1116,7 @@
   "berths_seen": [
    "KS-34"
   ],
-  "last_seen": "2026-12-09 18:56",
+  "last_seen": "2026-12-10 08:54",
   "status": "BERTHED"
  },
  "3047044": {
@@ -1184,7 +1127,7 @@
   "berths_seen": [
    "MS-10"
   ],
-  "last_seen": "2026-12-09 18:56",
+  "last_seen": "2026-12-10 08:54",
   "status": "BERTHED"
  },
  "3047043": {
@@ -1195,7 +1138,7 @@
   "berths_seen": [
    "PM-16"
   ],
-  "last_seen": "2026-12-09 18:56",
+  "last_seen": "2026-12-10 08:54",
   "status": "BERTHED"
  },
  "3047034": {
@@ -1207,6 +1150,53 @@
    "KRS-06"
   ],
   "last_seen": "2026-12-09 18:56",
+  "status": "BERTHED"
+ },
+ "3047032": {
+  "name": "ELBWAVE",
+  "imo": "9504035",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KS-32",
+   "ZO-01"
+  ],
+  "last_seen": "2026-12-10 08:54",
+  "status": "BERTHED"
+ },
+ "3047055": {
+  "name": "POLAR ROCK",
+  "imo": "9985344",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "PM-19"
+  ],
+  "last_seen": "2026-12-10 08:54",
+  "status": "BERTHED"
+ },
+ "3047049": {
+  "name": "BALTIC ARROW",
+  "imo": "9243863",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "JM-23",
+   "JM-29",
+   "SD-4"
+  ],
+  "last_seen": "2026-12-10 08:54",
+  "status": "BERTHED"
+ },
+ "3047053": {
+  "name": "ELBSTROM",
+  "imo": "9369007",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "EO-15"
+  ],
+  "last_seen": "2026-12-10 08:54",
   "status": "BERTHED"
  }
 }

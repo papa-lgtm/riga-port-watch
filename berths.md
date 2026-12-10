@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-09 18:56
+# Berth codes seen — 2026-12-10 08:54
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -11,12 +11,10 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | EO-15 |  | ELBSTROM, NOVA |
 | JM-23 |  | BALTIC ARROW, ELECTRAMAR |
 | JM-29 |  | BALTIC ARROW, VALDAY |
-| KR-25 |  | CUMBRIA, VANCOUVERBORG |
+| KR-25 |  | VANCOUVERBORG |
 | KRS-01 | YES | BENABELL G |
 | KRS-02 | YES | HAVBRIS, NORSE ALTAMIRA |
-| KRS-03 | YES | GUADALUPE EXPLORER |
 | KRS-04 | YES | FRANCISCA |
-| KRS-06 | YES | LE COMMANDANT CHARCOT |
 | KS-32 |  | AILA, ELBWAVE, SONDERBORG, TEOS |
 | KS-34 |  | AILA, MSC MASHA 3 |
 | MKR-5 | YES | ASTRA |
@@ -30,7 +28,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | RD-3 |  | KLEER, NOREN |
 | RKR-4 | YES | ASTRA, POSEIDON I |
 | RKR-6 | YES | FEGULUS, HEBO-P101 |
-| RKR-7 | YES | ASTRA, BALTIC GERMANY, MARIE |
+| RKR-7 | YES | ASTRA, BALTIC GERMANY, LISTER |
 | RKR-9 | YES | ASTRA, POSEIDON I |
 | SD-3 |  | KLEER |
 | SD-4 |  | BALTIC ARROW |
@@ -38,4 +36,4 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | ZO-01 |  | AILA, ELBWAVE |
 | ZO-02 |  | CMA CGM VISBY, NORSE ALTAMIRA |
 | ZO-07 |  | LONGPEACE |
-| ZO-12 |  | CUMBRIA, JOHANNA G |
+| ZO-12 |  | JOHANNA G |

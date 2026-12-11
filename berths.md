@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-11 02:18
+# Berth codes seen — 2026-12-11 18:29
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -6,20 +6,21 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 |---|---|---|
 | DG-19 |  | RIX SAIL |
 | DG-20 |  | HAVBRIS, RIX WARRIOR |
-| DG-55 |  | HILDA B |
+| DG-55 |  | BALTIC AMELIE, HILDA B |
 | EO-10 |  | VALDAY |
 | EO-12 |  | HEBO-P101 |
-| EO-15 |  | NOVA |
-| JM-22 |  | BALTIC ARROW |
-| JM-23 |  | BALTIC ARROW, ELECTRAMAR |
-| JM-29 |  | BALTIC ARROW, VALDAY |
+| EO-15 |  | X-PRESS GODAVARI |
+| JM-22 |  | JAMTLAND |
+| JM-23 |  | ELECTRAMAR |
+| JM-29 |  | VALDAY |
 | KR-25 |  | CELINA, VANCOUVERBORG |
 | KRS-01 | YES | BENABELL G |
 | KRS-02 | YES | HAVBRIS, NORSE ALTAMIRA |
 | KRS-04 | YES | FRANCISCA |
-| KS-32 |  | ELBWAVE, SONDERBORG |
-| KS-34 |  | AILA, MSC MASHA 3 |
-| MKR-1 | YES | HILDA B |
+| KS-32 |  | ELBWAVE, ENCOUNTER, SONDERBORG, X-PRESS GODAVARI |
+| KS-34 |  | AILA, MSC ASLI II, MSC MASHA 3 |
+| MKR-1 | YES | HILDA B, KEIT |
+| MKR-2 | YES | HILDA B |
 | MKR-5 | YES | ASTRA |
 | PD-419 | YES | ASTRA |
 | PD-75 | YES | HAVBRIS |
@@ -31,9 +32,10 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | RKR-6 | YES | FEGULUS, HEBO-P101 |
 | RKR-7 | YES | ASTRA, BALTIC GERMANY, LISTER |
 | RKR-9 | YES | ASTRA, POSEIDON I |
-| SD-4 |  | BALTIC ARROW |
-| VM-4 | YES | BENABELL G, LADY ASTRID |
-| ZO-01 |  | AILA, ELBWAVE |
+| VM-4 | YES | BENABELL G |
+| ZO-01 |  | AILA, CONTAINERSHIPS BOREALIS, ELBWAVE, ENCOUNTER |
 | ZO-02 |  | CMA CGM VISBY, NORSE ALTAMIRA |
+| ZO-05 |  | HELME, ROSEBURG |
 | ZO-07 |  | LONGPEACE |
 | ZO-12 |  | JOHANNA G |
+| ZO-18 |  | AMULETH |

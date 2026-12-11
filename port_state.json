@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-10 08:54",
+  "last_seen": "2026-12-11 02:18",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-12-10 08:54",
+  "last_seen": "2026-12-11 02:18",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-10 08:54",
+  "last_seen": "2026-12-11 02:18",
   "status": "BERTHED"
  },
  "3046630": {
@@ -62,7 +62,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-10 08:54",
+  "last_seen": "2026-12-11 02:18",
   "status": "BERTHED"
  },
  "3046898": {
@@ -75,7 +75,7 @@
    "KRS-02",
    "PD-75"
   ],
-  "last_seen": "2026-12-10 08:54",
+  "last_seen": "2026-12-11 02:18",
   "status": "BERTHED"
  },
  "3046921": {
@@ -112,28 +112,6 @@
    "EO-14"
   ],
   "last_seen": "2026-11-30 05:29",
-  "status": "BERTHED"
- },
- "3046953": {
-  "name": "ELBSTROM",
-  "imo": "9369007",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "EO-15"
-  ],
-  "last_seen": "2026-11-26 14:47",
-  "status": "BERTHED"
- },
- "3046932": {
-  "name": "ANTONIA B",
-  "imo": "8919221",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "DG-55"
-  ],
-  "last_seen": "2026-11-26 14:47",
   "status": "BERTHED"
  },
  "3046954": {
@@ -1005,7 +983,7 @@
    "EO-10",
    "JM-29"
   ],
-  "last_seen": "2026-12-10 08:54",
+  "last_seen": "2026-12-11 02:18",
   "status": "BERTHED"
  },
  "3047022": {
@@ -1017,7 +995,7 @@
    "KRS-02",
    "ZO-02"
   ],
-  "last_seen": "2026-12-10 08:54",
+  "last_seen": "2026-12-11 02:18",
   "status": "BERTHED"
  },
  "3047018": {
@@ -1083,7 +1061,7 @@
   "berths_seen": [
    "DG-20"
   ],
-  "last_seen": "2026-12-10 08:54",
+  "last_seen": "2026-12-11 02:18",
   "status": "BERTHED"
  },
  "3047051": {
@@ -1105,7 +1083,7 @@
   "berths_seen": [
    "VM-4"
   ],
-  "last_seen": "2026-12-10 08:54",
+  "last_seen": "2026-12-11 02:18",
   "status": "BERTHED"
  },
  "3047050": {
@@ -1116,7 +1094,7 @@
   "berths_seen": [
    "KS-34"
   ],
-  "last_seen": "2026-12-10 08:54",
+  "last_seen": "2026-12-11 02:18",
   "status": "BERTHED"
  },
  "3047044": {
@@ -1161,7 +1139,7 @@
    "KS-32",
    "ZO-01"
   ],
-  "last_seen": "2026-12-10 08:54",
+  "last_seen": "2026-12-11 02:18",
   "status": "BERTHED"
  },
  "3047055": {
@@ -1181,11 +1159,12 @@
   "flagged_repair": false,
   "flagged_long_stay": false,
   "berths_seen": [
+   "JM-22",
    "JM-23",
    "JM-29",
    "SD-4"
   ],
-  "last_seen": "2026-12-10 08:54",
+  "last_seen": "2026-12-11 02:18",
   "status": "BERTHED"
  },
  "3047053": {
@@ -1197,6 +1176,73 @@
    "EO-15"
   ],
   "last_seen": "2026-12-10 08:54",
+  "status": "BERTHED"
+ },
+ "3047059": {
+  "name": "ELECTRAMAR",
+  "imo": "9951824",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "JM-23"
+  ],
+  "last_seen": "2026-12-11 02:18",
+  "status": "BERTHED"
+ },
+ "3047054": {
+  "name": "BALTIC GERMANY",
+  "imo": "1112329",
+  "flagged_repair": true,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "RKR-7"
+  ],
+  "last_seen": "2026-12-11 02:18",
+  "status": "BERTHED"
+ },
+ "3047056": {
+  "name": "RIX SAIL",
+  "imo": "9114713",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "DG-19"
+  ],
+  "last_seen": "2026-12-11 02:18",
+  "status": "BERTHED"
+ },
+ "3047058": {
+  "name": "NOREN",
+  "imo": "9968255",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "PM-16",
+   "RD-3"
+  ],
+  "last_seen": "2026-12-11 02:18",
+  "status": "BERTHED"
+ },
+ "3047038": {
+  "name": "VANCOUVERBORG",
+  "imo": "9213741",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KR-25"
+  ],
+  "last_seen": "2026-12-11 02:18",
+  "status": "BERTHED"
+ },
+ "3047047": {
+  "name": "NOVA",
+  "imo": "9250098",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "EO-15"
+  ],
+  "last_seen": "2026-12-11 02:18",
   "status": "BERTHED"
  }
 }

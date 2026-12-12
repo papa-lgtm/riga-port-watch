@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-11 18:29",
+  "last_seen": "2026-12-12 10:48",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-12-11 18:29",
+  "last_seen": "2026-12-12 10:48",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-11 18:29",
+  "last_seen": "2026-12-12 10:48",
   "status": "BERTHED"
  },
  "3046630": {
@@ -62,7 +62,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-11 18:29",
+  "last_seen": "2026-12-12 10:48",
   "status": "BERTHED"
  },
  "3046898": {
@@ -75,7 +75,7 @@
    "KRS-02",
    "PD-75"
   ],
-  "last_seen": "2026-12-11 18:29",
+  "last_seen": "2026-12-12 10:48",
   "status": "BERTHED"
  },
  "3046921": {
@@ -172,17 +172,6 @@
    "SD-3"
   ],
   "last_seen": "2026-12-02 06:36",
-  "status": "BERTHED"
- },
- "3046959": {
-  "name": "MSC ASLI II",
-  "imo": "9162631",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KS-34"
-  ],
-  "last_seen": "2026-11-28 01:31",
   "status": "BERTHED"
  },
  "3046966": {
@@ -915,7 +904,7 @@
    "EO-10",
    "JM-29"
   ],
-  "last_seen": "2026-12-11 18:29",
+  "last_seen": "2026-12-12 10:48",
   "status": "BERTHED"
  },
  "3047022": {
@@ -927,7 +916,7 @@
    "KRS-02",
    "ZO-02"
   ],
-  "last_seen": "2026-12-11 18:29",
+  "last_seen": "2026-12-12 10:48",
   "status": "BERTHED"
  },
  "3047018": {
@@ -988,12 +977,13 @@
  "3047035": {
   "name": "RIX WARRIOR",
   "imo": "9129134",
-  "flagged_repair": false,
+  "flagged_repair": true,
   "flagged_long_stay": false,
   "berths_seen": [
-   "DG-20"
+   "DG-20",
+   "PD-75"
   ],
-  "last_seen": "2026-12-11 18:29",
+  "last_seen": "2026-12-12 10:48",
   "status": "BERTHED"
  },
  "3047051": {
@@ -1140,7 +1130,7 @@
   "berths_seen": [
    "DG-19"
   ],
-  "last_seen": "2026-12-11 18:29",
+  "last_seen": "2026-12-12 10:48",
   "status": "BERTHED"
  },
  "3047058": {
@@ -1152,7 +1142,7 @@
    "PM-16",
    "RD-3"
   ],
-  "last_seen": "2026-12-11 18:29",
+  "last_seen": "2026-12-12 10:48",
   "status": "BERTHED"
  },
  "3047038": {
@@ -1185,7 +1175,7 @@
   "berths_seen": [
    "ZO-07"
   ],
-  "last_seen": "2026-12-11 18:29",
+  "last_seen": "2026-12-12 10:48",
   "status": "BERTHED"
  },
  "3047061": {
@@ -1208,7 +1198,7 @@
    "KRS-01",
    "VM-4"
   ],
-  "last_seen": "2026-12-11 18:29",
+  "last_seen": "2026-12-12 10:48",
   "status": "BERTHED"
  },
  "3047052": {
@@ -1219,7 +1209,42 @@
   "berths_seen": [
    "ZO-12"
   ],
-  "last_seen": "2026-12-11 18:29",
+  "last_seen": "2026-12-12 10:48",
   "status": "BERTHED"
+ },
+ "3047067": {
+  "name": "JAMTLAND",
+  "imo": "9277319",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "JM-22"
+  ],
+  "last_seen": "2026-12-12 10:48",
+  "status": "BERTHED"
+ },
+ "3047064": {
+  "name": "HILDA B",
+  "imo": "9466233",
+  "flagged_repair": true,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "DG-55",
+   "MKR-2"
+  ],
+  "last_seen": "2026-12-12 10:48",
+  "status": "BERTHED"
+ },
+ "3047045": {
+  "name": "AILA",
+  "imo": "9354337",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KS-34",
+   "ZO-01"
+  ],
+  "last_seen": "2026-12-12 10:48",
+  "status": "MOVING"
  }
 }

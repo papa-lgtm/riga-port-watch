@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-13 03:15",
+  "last_seen": "2026-12-13 16:32",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-12-13 03:15",
+  "last_seen": "2026-12-13 16:32",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-13 03:15",
+  "last_seen": "2026-12-13 16:32",
   "status": "BERTHED"
  },
  "3046630": {
@@ -62,7 +62,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-13 03:15",
+  "last_seen": "2026-12-13 16:32",
   "status": "BERTHED"
  },
  "3046898": {
@@ -75,19 +75,8 @@
    "KRS-02",
    "PD-75"
   ],
-  "last_seen": "2026-12-13 03:15",
+  "last_seen": "2026-12-13 16:32",
   "status": "BERTHED"
- },
- "3046921": {
-  "name": "SOLE",
-  "imo": "9650145",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KR-25"
-  ],
-  "last_seen": "2026-11-29 15:29",
-  "status": "MOVING"
  },
  "3046950": {
   "name": "TIANA",
@@ -112,43 +101,6 @@
    "EO-14"
   ],
   "last_seen": "2026-11-30 05:29",
-  "status": "BERTHED"
- },
- "3046947": {
-  "name": "NM COPENHAGEN",
-  "imo": "9534274",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "RKR-7"
-  ],
-  "last_seen": "2026-11-29 05:46",
-  "status": "BERTHED"
- },
- "3046960": {
-  "name": "SOFIA VG",
-  "imo": "1074034",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KR-21",
-   "KRS-01",
-   "KRS-02"
-  ],
-  "last_seen": "2026-11-29 05:46",
-  "status": "BERTHED"
- },
- "3046942": {
-  "name": "HUMBER SPRINTER",
-  "imo": "9467172",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KRS-01",
-   "RKR-8",
-   "SD-4"
-  ],
-  "last_seen": "2026-11-29 15:29",
   "status": "BERTHED"
  },
  "3046962": {
@@ -872,7 +824,7 @@
    "KRS-02",
    "ZO-02"
   ],
-  "last_seen": "2026-12-13 03:15",
+  "last_seen": "2026-12-13 16:32",
   "status": "BERTHED"
  },
  "3047018": {
@@ -939,7 +891,7 @@
    "DG-20",
    "PD-75"
   ],
-  "last_seen": "2026-12-13 03:15",
+  "last_seen": "2026-12-13 16:32",
   "status": "BERTHED"
  },
  "3047051": {
@@ -1086,7 +1038,7 @@
   "berths_seen": [
    "DG-19"
   ],
-  "last_seen": "2026-12-13 03:15",
+  "last_seen": "2026-12-13 16:32",
   "status": "BERTHED"
  },
  "3047058": {
@@ -1132,7 +1084,7 @@
    "JM-29",
    "ZO-07"
   ],
-  "last_seen": "2026-12-13 03:15",
+  "last_seen": "2026-12-13 16:32",
   "status": "BERTHED"
  },
  "3047061": {
@@ -1166,7 +1118,7 @@
   "berths_seen": [
    "ZO-12"
   ],
-  "last_seen": "2026-12-13 03:15",
+  "last_seen": "2026-12-13 16:32",
   "status": "BERTHED"
  },
  "3047067": {
@@ -1189,7 +1141,7 @@
    "DG-55",
    "MKR-2"
   ],
-  "last_seen": "2026-12-13 03:15",
+  "last_seen": "2026-12-13 16:32",
   "status": "BERTHED"
  },
  "3047045": {
@@ -1223,7 +1175,40 @@
   "berths_seen": [
    "KRS-04"
   ],
-  "last_seen": "2026-12-13 03:15",
+  "last_seen": "2026-12-13 16:32",
+  "status": "BERTHED"
+ },
+ "3047083": {
+  "name": "LONGEDEN",
+  "imo": "9988126",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "DG-56"
+  ],
+  "last_seen": "2026-12-13 16:32",
+  "status": "BERTHED"
+ },
+ "3047065": {
+  "name": "HELME",
+  "imo": "9504140",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "ZO-05"
+  ],
+  "last_seen": "2026-12-13 16:32",
+  "status": "BERTHED"
+ },
+ "3047080": {
+  "name": "FLEXIMAR",
+  "imo": "9956290",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "PM-19"
+  ],
+  "last_seen": "2026-12-13 16:32",
   "status": "BERTHED"
  }
 }

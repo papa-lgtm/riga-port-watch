@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-13 03:15
+# Berth codes seen — 2026-12-13 16:32
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -7,14 +7,14 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | DG-19 |  | RIX SAIL |
 | DG-20 |  | HAVBRIS, RIX WARRIOR |
 | DG-55 |  | HILDA B |
-| DG-56 |  | LONGEDEN |
+| DG-56 |  | LONGEDEN, OSTERBOTTEN |
 | EO-12 |  | HEBO-P101 |
 | EO-15 |  | X-PRESS GODAVARI |
-| JM-22 |  | CALAMAR, JAMTLAND |
+| JM-22 |  | CALAMAR |
 | JM-23 |  | SCOT ISLES |
 | JM-29 |  | LONGPEACE |
 | KR-25 |  | CELINA |
-| KRS-01 | YES | BENABELL G, SCOT ISLES |
+| KRS-01 | YES | SCOT ISLES |
 | KRS-02 | YES | HAVBRIS, NORSE ALTAMIRA |
 | KRS-04 | YES | FRANCISCA |
 | KS-32 |  | ENCOUNTER, JUDITH, SONDERBORG, X-PRESS GODAVARI |
@@ -27,16 +27,18 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | PD-75 | YES | HAVBRIS, RIX WARRIOR |
 | PD-791 | YES | FEGULUS, HEBO-P101 |
 | PD-K4 | YES | ASTRA |
-| PM-16 |  | KURLAND, NOREN |
+| PM-16 |  | KURLAND |
 | PM-19 |  | FLEXIMAR |
-| RD-3 |  | HUMBER SPRINTER, NOREN |
+| RD-3 |  | HUMBER SPRINTER |
 | RKR-4 | YES | ASTRA, POSEIDON I |
 | RKR-6 | YES | FEGULUS, HEBO-P101 |
 | RKR-7 | YES | ASTRA |
 | RKR-9 | YES | ASTRA, POSEIDON I |
-| VM-4 | YES | BENABELL G, SCOT ISLES |
+| SD-3 |  | RIX FLEVO |
+| SD-4 |  | MARJATTA |
+| VM-4 | YES | SCOT ISLES |
 | ZO-01 |  | CONTAINERSHIPS BOREALIS, ENCOUNTER |
-| ZO-02 |  | CMA CGM VISBY, NORSE ALTAMIRA |
+| ZO-02 |  | NORSE ALTAMIRA |
 | ZO-05 |  | HARUN, HELME, ROSEBURG |
 | ZO-07 |  | LONGPEACE |
 | ZO-10 |  | HARUN |

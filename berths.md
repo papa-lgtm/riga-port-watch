@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-12 10:48
+# Berth codes seen — 2026-12-13 03:15
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -6,35 +6,36 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 |---|---|---|
 | DG-19 |  | RIX SAIL |
 | DG-20 |  | HAVBRIS, RIX WARRIOR |
-| DG-55 |  | BALTIC AMELIE, HILDA B |
-| EO-10 |  | VALDAY |
+| DG-55 |  | HILDA B |
+| DG-56 |  | LONGEDEN |
 | EO-12 |  | HEBO-P101 |
 | EO-15 |  | X-PRESS GODAVARI |
-| JM-22 |  | JAMTLAND |
+| JM-22 |  | CALAMAR, JAMTLAND |
 | JM-23 |  | SCOT ISLES |
-| JM-29 |  | VALDAY |
+| JM-29 |  | LONGPEACE |
 | KR-25 |  | CELINA |
 | KRS-01 | YES | BENABELL G, SCOT ISLES |
 | KRS-02 | YES | HAVBRIS, NORSE ALTAMIRA |
 | KRS-04 | YES | FRANCISCA |
-| KS-32 |  | ENCOUNTER, SONDERBORG, X-PRESS GODAVARI |
-| KS-34 |  | AILA, MSC ASLI II |
+| KS-32 |  | ENCOUNTER, JUDITH, SONDERBORG, X-PRESS GODAVARI |
+| KS-34 |  | MSC ASLI II |
 | MKR-1 | YES | KEIT |
 | MKR-2 | YES | HILDA B |
 | MKR-5 | YES | ASTRA |
-| MS-2 |  | ROYAL STAR |
+| MS-2 |  | NEMEA, ROYAL STAR |
 | PD-419 | YES | ASTRA |
 | PD-75 | YES | HAVBRIS, RIX WARRIOR |
 | PD-791 | YES | FEGULUS, HEBO-P101 |
 | PD-K4 | YES | ASTRA |
-| PM-16 |  | NOREN |
+| PM-16 |  | KURLAND, NOREN |
+| PM-19 |  | FLEXIMAR |
 | RD-3 |  | HUMBER SPRINTER, NOREN |
 | RKR-4 | YES | ASTRA, POSEIDON I |
 | RKR-6 | YES | FEGULUS, HEBO-P101 |
 | RKR-7 | YES | ASTRA |
 | RKR-9 | YES | ASTRA, POSEIDON I |
 | VM-4 | YES | BENABELL G, SCOT ISLES |
-| ZO-01 |  | AILA, CONTAINERSHIPS BOREALIS, ENCOUNTER |
+| ZO-01 |  | CONTAINERSHIPS BOREALIS, ENCOUNTER |
 | ZO-02 |  | CMA CGM VISBY, NORSE ALTAMIRA |
 | ZO-05 |  | HARUN, HELME, ROSEBURG |
 | ZO-07 |  | LONGPEACE |

@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-13 16:32
+# Berth codes seen — 2026-12-14 07:42
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -19,6 +19,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | KRS-04 | YES | FRANCISCA |
 | KS-32 |  | ENCOUNTER, JUDITH, SONDERBORG, X-PRESS GODAVARI |
 | KS-34 |  | MSC ASLI II |
+| MK-4 |  | BIRKA GOTLAND |
 | MKR-1 | YES | KEIT |
 | MKR-2 | YES | HILDA B |
 | MKR-5 | YES | ASTRA |

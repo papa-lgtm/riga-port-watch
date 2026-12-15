@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-14 07:42",
+  "last_seen": "2026-12-15 04:03",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-12-14 07:42",
+  "last_seen": "2026-12-15 04:03",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-14 07:42",
+  "last_seen": "2026-12-15 04:03",
   "status": "BERTHED"
  },
  "3046630": {
@@ -62,7 +62,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-14 07:42",
+  "last_seen": "2026-12-15 04:03",
   "status": "BERTHED"
  },
  "3046898": {
@@ -75,7 +75,7 @@
    "KRS-02",
    "PD-75"
   ],
-  "last_seen": "2026-12-14 07:42",
+  "last_seen": "2026-12-15 04:03",
   "status": "BERTHED"
  },
  "3046950": {
@@ -160,28 +160,6 @@
   "last_seen": "2026-12-02 06:36",
   "status": "BERTHED"
  },
- "3046983": {
-  "name": "PONEM",
-  "imo": "9167332",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "MKR-2"
-  ],
-  "last_seen": "2026-11-30 17:39",
-  "status": "BERTHED"
- },
- "3046948": {
-  "name": "X-PRESS GODAVARI",
-  "imo": "9353735",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "EO-15"
-  ],
-  "last_seen": "2026-11-30 17:39",
-  "status": "BERTHED"
- },
  "3046980": {
   "name": "WECO HOLLI",
   "imo": "9929699",
@@ -249,17 +227,6 @@
   "last_seen": "2026-12-02 06:36",
   "status": "BERTHED"
  },
- "3046977": {
-  "name": "LE COMMANDANT CHARCOT",
-  "imo": "9846249",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KRS-06"
-  ],
-  "last_seen": "2026-11-30 17:39",
-  "status": "BERTHED"
- },
  "3046982": {
   "name": "IMAVERE",
   "imo": "9612325",
@@ -269,17 +236,6 @@
    "VM-4"
   ],
   "last_seen": "2026-12-02 06:36",
-  "status": "BERTHED"
- },
- "3046978": {
-  "name": "KETTER",
-  "imo": "9195860",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "RD-3"
-  ],
-  "last_seen": "2026-11-30 17:39",
   "status": "BERTHED"
  },
  "3046973": {
@@ -768,7 +724,7 @@
    "KRS-02",
    "ZO-02"
   ],
-  "last_seen": "2026-12-14 07:42",
+  "last_seen": "2026-12-15 04:03",
   "status": "BERTHED"
  },
  "3047018": {
@@ -835,7 +791,7 @@
    "DG-20",
    "PD-75"
   ],
-  "last_seen": "2026-12-14 07:42",
+  "last_seen": "2026-12-15 04:03",
   "status": "BERTHED"
  },
  "3047051": {
@@ -982,7 +938,7 @@
   "berths_seen": [
    "DG-19"
   ],
-  "last_seen": "2026-12-14 07:42",
+  "last_seen": "2026-12-15 04:03",
   "status": "BERTHED"
  },
  "3047058": {
@@ -1062,7 +1018,7 @@
   "berths_seen": [
    "ZO-12"
   ],
-  "last_seen": "2026-12-14 07:42",
+  "last_seen": "2026-12-15 04:03",
   "status": "BERTHED"
  },
  "3047067": {
@@ -1158,12 +1114,14 @@
  "3047077": {
   "name": "HUMBER SPRINTER",
   "imo": "9467172",
-  "flagged_repair": false,
+  "flagged_repair": true,
   "flagged_long_stay": false,
   "berths_seen": [
-   "RD-3"
+   "RD-3",
+   "RKR-8",
+   "SD-4"
   ],
-  "last_seen": "2026-12-14 07:42",
+  "last_seen": "2026-12-15 04:03",
   "status": "BERTHED"
  },
  "3047081": {
@@ -1174,7 +1132,7 @@
   "berths_seen": [
    "PM-16"
   ],
-  "last_seen": "2026-12-14 07:42",
+  "last_seen": "2026-12-15 04:03",
   "status": "BERTHED"
  },
  "3047082": {
@@ -1197,7 +1155,7 @@
    "ZO-05",
    "ZO-10"
   ],
-  "last_seen": "2026-12-14 07:42",
+  "last_seen": "2026-12-15 04:03",
   "status": "BERTHED"
  },
  "3047076": {
@@ -1210,7 +1168,7 @@
    "KRS-01",
    "VM-4"
   ],
-  "last_seen": "2026-12-14 07:42",
+  "last_seen": "2026-12-15 04:03",
   "status": "BERTHED"
  },
  "3047041": {
@@ -1221,18 +1179,19 @@
   "berths_seen": [
    "KS-32"
   ],
-  "last_seen": "2026-12-14 07:42",
+  "last_seen": "2026-12-15 04:03",
   "status": "BERTHED"
  },
  "3047063": {
   "name": "CELINA",
   "imo": "9019200",
-  "flagged_repair": false,
+  "flagged_repair": true,
   "flagged_long_stay": false,
   "berths_seen": [
-   "KR-25"
+   "KR-25",
+   "RKR-7"
   ],
-  "last_seen": "2026-12-14 07:42",
+  "last_seen": "2026-12-15 04:03",
   "status": "BERTHED"
  },
  "3047068": {
@@ -1243,7 +1202,7 @@
   "berths_seen": [
    "MKR-1"
   ],
-  "last_seen": "2026-12-14 07:42",
+  "last_seen": "2026-12-15 04:03",
   "status": "BERTHED"
  },
  "3047074": {
@@ -1255,6 +1214,50 @@
    "ZO-18"
   ],
   "last_seen": "2026-12-14 07:42",
+  "status": "BERTHED"
+ },
+ "3047087": {
+  "name": "OSTERBOTTEN",
+  "imo": "9247120",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "DG-56"
+  ],
+  "last_seen": "2026-12-15 04:03",
+  "status": "BERTHED"
+ },
+ "3047085": {
+  "name": "RIX FLEVO",
+  "imo": "9139335",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "SD-3"
+  ],
+  "last_seen": "2026-12-15 04:03",
+  "status": "BERTHED"
+ },
+ "3047086": {
+  "name": "MARJATTA",
+  "imo": "9345374",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "SD-4"
+  ],
+  "last_seen": "2026-12-15 04:03",
+  "status": "BERTHED"
+ },
+ "3047072": {
+  "name": "MSC ASLI II",
+  "imo": "9162631",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KS-34"
+  ],
+  "last_seen": "2026-12-15 04:03",
   "status": "BERTHED"
  }
 }

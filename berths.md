@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-14 07:42
+# Berth codes seen — 2026-12-15 04:03
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -6,22 +6,20 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 |---|---|---|
 | DG-19 |  | RIX SAIL |
 | DG-20 |  | HAVBRIS, RIX WARRIOR |
-| DG-55 |  | HILDA B |
-| DG-56 |  | LONGEDEN, OSTERBOTTEN |
+| DG-55 |  | SWEDICA HAV |
+| DG-56 |  | OSTERBOTTEN |
+| EO-10 |  | RIX SPRING |
 | EO-12 |  | HEBO-P101 |
 | EO-15 |  | X-PRESS GODAVARI |
-| JM-22 |  | CALAMAR |
-| JM-23 |  | SCOT ISLES |
-| JM-29 |  | LONGPEACE |
-| KR-25 |  | CELINA |
+| JM-22 |  | CS HAMBURG |
+| JM-23 |  | BALTIC EXPRESS, SCOT ISLES |
+| KR-25 |  | CELINA, FEDERAL TRIDENT |
 | KRS-01 | YES | SCOT ISLES |
 | KRS-02 | YES | HAVBRIS, NORSE ALTAMIRA |
-| KRS-04 | YES | FRANCISCA |
 | KS-32 |  | ENCOUNTER, JUDITH, SONDERBORG, X-PRESS GODAVARI |
 | KS-34 |  | MSC ASLI II |
-| MK-4 |  | BIRKA GOTLAND |
 | MKR-1 | YES | KEIT |
-| MKR-2 | YES | HILDA B |
+| MKR-2 | YES | SWEDICA HAV |
 | MKR-5 | YES | ASTRA |
 | MS-2 |  | NEMEA, ROYAL STAR |
 | PD-419 | YES | ASTRA |
@@ -29,19 +27,18 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | PD-791 | YES | FEGULUS, HEBO-P101 |
 | PD-K4 | YES | ASTRA |
 | PM-16 |  | KURLAND |
-| PM-19 |  | FLEXIMAR |
-| RD-3 |  | HUMBER SPRINTER |
+| RD-3 |  | HUMBER SPRINTER, LADY ANNE BEAU |
 | RKR-4 | YES | ASTRA, POSEIDON I |
 | RKR-6 | YES | FEGULUS, HEBO-P101 |
-| RKR-7 | YES | ASTRA |
+| RKR-7 | YES | ASTRA, CELINA |
+| RKR-8 | YES | HUMBER SPRINTER |
 | RKR-9 | YES | ASTRA, POSEIDON I |
 | SD-3 |  | RIX FLEVO |
-| SD-4 |  | MARJATTA |
+| SD-4 |  | HUMBER SPRINTER, MARJATTA |
 | VM-4 | YES | SCOT ISLES |
 | ZO-01 |  | CONTAINERSHIPS BOREALIS, ENCOUNTER |
 | ZO-02 |  | NORSE ALTAMIRA |
-| ZO-05 |  | HARUN, HELME, ROSEBURG |
-| ZO-07 |  | LONGPEACE |
+| ZO-05 |  | HARUN, ROSEBURG |
 | ZO-10 |  | HARUN |
 | ZO-12 |  | JOHANNA G |
-| ZO-18 |  | AMULETH |
+| ZO-18 |  | TERN DAL |

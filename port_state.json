@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-15 23:47",
+  "last_seen": "2026-12-16 11:52",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-12-15 23:47",
+  "last_seen": "2026-12-16 11:52",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-15 23:47",
+  "last_seen": "2026-12-16 11:52",
   "status": "BERTHED"
  },
  "3046630": {
@@ -62,7 +62,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-15 23:47",
+  "last_seen": "2026-12-16 11:52",
   "status": "BERTHED"
  },
  "3046898": {
@@ -75,7 +75,7 @@
    "KRS-02",
    "PD-75"
   ],
-  "last_seen": "2026-12-15 23:47",
+  "last_seen": "2026-12-16 11:52",
   "status": "BERTHED"
  },
  "3046950": {
@@ -90,18 +90,6 @@
    "VM-4"
   ],
   "last_seen": "2026-12-06 00:20",
-  "status": "BERTHED"
- },
- "3046962": {
-  "name": "STELLAMAR",
-  "imo": "9951836",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "PM-19",
-   "SD-3"
-  ],
-  "last_seen": "2026-12-02 06:36",
   "status": "BERTHED"
  },
  "3046964": {
@@ -126,18 +114,6 @@
   "last_seen": "2026-12-03 07:10",
   "status": "BERTHED"
  },
- "3046969": {
-  "name": "CELTIC PIONEER",
-  "imo": "9312717",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "DG-55",
-   "RKR-8"
-  ],
-  "last_seen": "2026-12-02 06:36",
-  "status": "BERTHED"
- },
  "3046980": {
   "name": "WECO HOLLI",
   "imo": "9929699",
@@ -147,39 +123,6 @@
    "JM-22"
   ],
   "last_seen": "2026-12-06 23:55",
-  "status": "BERTHED"
- },
- "3046952": {
-  "name": "ANNABA",
-  "imo": "9306201",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KS-32"
-  ],
-  "last_seen": "2026-12-02 06:36",
-  "status": "BERTHED"
- },
- "3046965": {
-  "name": "MARJATTA",
-  "imo": "9345374",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "SD-4"
-  ],
-  "last_seen": "2026-12-02 06:36",
-  "status": "BERTHED"
- },
- "3046982": {
-  "name": "IMAVERE",
-  "imo": "9612325",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "VM-4"
-  ],
-  "last_seen": "2026-12-02 06:36",
   "status": "BERTHED"
  },
  "3046973": {
@@ -204,51 +147,6 @@
    "EO-10"
   ],
   "last_seen": "2026-12-04 08:01",
-  "status": "BERTHED"
- },
- "3046967": {
-  "name": "ECO GHIBLI",
-  "imo": "1020655",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "EO-15",
-   "ZO-01"
-  ],
-  "last_seen": "2026-12-02 06:36",
-  "status": "MOVING"
- },
- "3046990": {
-  "name": "SPANACO RELIABILITY",
-  "imo": "9373515",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KRS-02"
-  ],
-  "last_seen": "2026-12-02 06:36",
-  "status": "BERTHED"
- },
- "3046992": {
-  "name": "ICE",
-  "imo": "8412699",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "JM-25A"
-  ],
-  "last_seen": "2026-12-02 06:36",
-  "status": "BERTHED"
- },
- "3046986": {
-  "name": "FRISIAN SEA",
-  "imo": "9534547",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "DG-01"
-  ],
-  "last_seen": "2026-12-02 06:36",
   "status": "BERTHED"
  },
  "3046999": {
@@ -668,7 +566,7 @@
    "KRS-02",
    "ZO-02"
   ],
-  "last_seen": "2026-12-15 23:47",
+  "last_seen": "2026-12-16 11:52",
   "status": "BERTHED"
  },
  "3047018": {
@@ -735,7 +633,7 @@
    "DG-20",
    "PD-75"
   ],
-  "last_seen": "2026-12-15 23:47",
+  "last_seen": "2026-12-16 11:52",
   "status": "BERTHED"
  },
  "3047051": {
@@ -882,7 +780,7 @@
   "berths_seen": [
    "DG-19"
   ],
-  "last_seen": "2026-12-15 23:47",
+  "last_seen": "2026-12-16 11:52",
   "status": "BERTHED"
  },
  "3047058": {
@@ -962,7 +860,7 @@
   "berths_seen": [
    "ZO-12"
   ],
-  "last_seen": "2026-12-15 23:47",
+  "last_seen": "2026-12-16 11:52",
   "status": "BERTHED"
  },
  "3047067": {
@@ -1100,7 +998,7 @@
    "ZO-05",
    "ZO-10"
   ],
-  "last_seen": "2026-12-15 23:47",
+  "last_seen": "2026-12-16 11:52",
   "status": "BERTHED"
  },
  "3047076": {
@@ -1124,7 +1022,7 @@
   "berths_seen": [
    "KS-32"
   ],
-  "last_seen": "2026-12-15 23:47",
+  "last_seen": "2026-12-16 11:52",
   "status": "BERTHED"
  },
  "3047063": {
@@ -1136,7 +1034,7 @@
    "KR-25",
    "RKR-7"
   ],
-  "last_seen": "2026-12-15 23:47",
+  "last_seen": "2026-12-16 11:52",
   "status": "BERTHED"
  },
  "3047068": {
@@ -1191,7 +1089,7 @@
   "berths_seen": [
    "SD-4"
   ],
-  "last_seen": "2026-12-15 23:47",
+  "last_seen": "2026-12-16 11:52",
   "status": "BERTHED"
  },
  "3047072": {
@@ -1202,7 +1100,7 @@
   "berths_seen": [
    "KS-34"
   ],
-  "last_seen": "2026-12-15 23:47",
+  "last_seen": "2026-12-16 11:52",
   "status": "BERTHED"
  },
  "3047092": {
@@ -1213,7 +1111,7 @@
   "berths_seen": [
    "JM-23"
   ],
-  "last_seen": "2026-12-15 23:47",
+  "last_seen": "2026-12-16 11:52",
   "status": "BERTHED"
  },
  "3047084": {
@@ -1224,7 +1122,7 @@
   "berths_seen": [
    "MS-2"
   ],
-  "last_seen": "2026-12-15 23:47",
+  "last_seen": "2026-12-16 11:52",
   "status": "BERTHED"
  },
  "3047090": {
@@ -1235,7 +1133,7 @@
   "berths_seen": [
    "JM-22"
   ],
-  "last_seen": "2026-12-15 23:47",
+  "last_seen": "2026-12-16 11:52",
   "status": "BERTHED"
  },
  "3047096": {
@@ -1246,7 +1144,7 @@
   "berths_seen": [
    "ZO-18"
   ],
-  "last_seen": "2026-12-15 23:47",
+  "last_seen": "2026-12-16 11:52",
   "status": "BERTHED"
  },
  "3047091": {
@@ -1257,7 +1155,18 @@
   "berths_seen": [
    "EO-10"
   ],
-  "last_seen": "2026-12-15 23:47",
+  "last_seen": "2026-12-16 11:52",
+  "status": "BERTHED"
+ },
+ "3047094": {
+  "name": "LADY ANNE BEAU",
+  "imo": "9760407",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "RD-3"
+  ],
+  "last_seen": "2026-12-16 11:52",
   "status": "BERTHED"
  }
 }

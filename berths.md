@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-16 21:56
+# Berth codes seen — 2026-12-17 03:26
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -11,14 +11,13 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | EO-12 |  | HEBO-P101 |
 | EO-14 |  | SUPERNOVA B |
 | EO-15 |  | SAMSKIP EXPRESS, X-PRESS GODAVARI |
-| JM-23 |  | BALTIC EXPRESS |
 | KR-25 |  | CELINA, FEDERAL TRIDENT |
 | KRS-01 | YES | WESTBORG |
-| KRS-02 | YES | FREDERIK, HAVBRIS, NORSE ALTAMIRA |
+| KRS-02 | YES | FREDERIK, HAVBRIS |
 | KRS-03 | YES | NAVIGATOR LUGA |
 | KRS-06 | YES | LE COMMANDANT CHARCOT |
 | KS-32 |  | ELBWIND, ENCOUNTER, EXPERT, SONDERBORG, X-PRESS GODAVARI |
-| KS-34 |  | EXPERT, MSC ASLI II |
+| KS-34 |  | EXPERT |
 | MKR-2 | YES | SWEDICA HAV |
 | MKR-5 | YES | ASTRA |
 | MS-2 |  | NEMEA, ROYAL STAR |
@@ -34,7 +33,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | RKR-9 | YES | ASTRA, POSEIDON I |
 | SD-4 |  | MARJATTA |
 | ZO-01 |  | CONTAINERSHIPS BOREALIS, ENCOUNTER |
-| ZO-02 |  | ELBWIND, NORSE ALTAMIRA |
+| ZO-02 |  | ELBWIND |
 | ZO-05 |  | HARUN, ROSEBURG |
 | ZO-10 |  | HARUN |
 | ZO-12 |  | JOHANNA G |

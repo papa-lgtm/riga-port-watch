@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-17 17:51
+# Berth codes seen — 2026-12-17 22:37
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -12,9 +12,9 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | EO-10 |  | RIX SPRING |
 | EO-12 |  | HEBO-P101 |
 | EO-14 |  | SUPERNOVA B |
-| EO-15 |  | SAMSKIP EXPRESS, X-PRESS GODAVARI |
+| EO-15 |  | ANNE D, SAMSKIP EXPRESS, X-PRESS GODAVARI |
 | JM-22 |  | HELGOLAND |
-| KR-25 |  | CELINA, FEDERAL TRIDENT |
+| KR-25 |  | FEDERAL TRIDENT |
 | KRS-01 | YES | ULVIK, WESTBORG |
 | KRS-02 | YES | FREDERIK, HAVBRIS, WESTBORG |
 | KRS-03 | YES | NAVIGATOR LUGA |
@@ -33,7 +33,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | RD-3 |  | ERNST HAGEDORN |
 | RKR-4 | YES | ASTRA, POSEIDON I |
 | RKR-6 | YES | FEGULUS, HEBO-P101 |
-| RKR-7 | YES | ASTRA, CELINA, ZAANBORG |
+| RKR-7 | YES | ASTRA, ZAANBORG |
 | RKR-8 | YES | CELTIC RAIDER |
 | RKR-9 | YES | ASTRA, POSEIDON I |
 | SD-3 |  | CARELIE |
@@ -41,5 +41,6 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | ZO-01 |  | ENCOUNTER, SINAR BUKITTINGGI |
 | ZO-02 |  | ELBWIND |
 | ZO-05 |  | HARUN, ROSEBURG |
+| ZO-07 |  | HARUN |
 | ZO-10 |  | HARUN |
 | ZO-12 |  | JOHANNA G |

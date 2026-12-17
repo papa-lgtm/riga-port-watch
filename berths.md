@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-17 10:33
+# Berth codes seen — 2026-12-17 17:51
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -6,18 +6,23 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 |---|---|---|
 | DG-19 |  | RIX SAIL |
 | DG-20 |  | HAVBRIS, RIX WARRIOR |
-| DG-55 |  | SWEDICA HAV |
+| DG-55 |  | CELTIC RAIDER, SWEDICA HAV |
+| DG-56 |  | MANGEN |
+| EO-07 |  | OCEAN7 CARLOTTA |
 | EO-10 |  | RIX SPRING |
 | EO-12 |  | HEBO-P101 |
 | EO-14 |  | SUPERNOVA B |
 | EO-15 |  | SAMSKIP EXPRESS, X-PRESS GODAVARI |
+| JM-22 |  | HELGOLAND |
 | KR-25 |  | CELINA, FEDERAL TRIDENT |
-| KRS-01 | YES | WESTBORG |
-| KRS-02 | YES | FREDERIK, HAVBRIS |
+| KRS-01 | YES | ULVIK, WESTBORG |
+| KRS-02 | YES | FREDERIK, HAVBRIS, WESTBORG |
 | KRS-03 | YES | NAVIGATOR LUGA |
 | KRS-06 | YES | LE COMMANDANT CHARCOT |
 | KS-32 |  | ELBWIND, ENCOUNTER, EXPERT, SONDERBORG, X-PRESS GODAVARI |
-| MKR-2 | YES | SWEDICA HAV |
+| KS-34 |  | ELBWIND, MSC ZLATA R. |
+| MKR-1 | YES | SWEDICA HAV |
+| MKR-2 | YES | CELTIC RAIDER, SWEDICA HAV |
 | MKR-5 | YES | ASTRA |
 | MS-2 |  | NEMEA, ROYAL STAR |
 | PD-419 | YES | ASTRA |
@@ -25,12 +30,15 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | PD-791 | YES | FEGULUS, HEBO-P101 |
 | PD-K4 | YES | ASTRA |
 | RD-1 |  | GT FORSETI |
-| RD-3 |  | ERNST HAGEDORN, LADY ANNE BEAU |
+| RD-3 |  | ERNST HAGEDORN |
 | RKR-4 | YES | ASTRA, POSEIDON I |
 | RKR-6 | YES | FEGULUS, HEBO-P101 |
 | RKR-7 | YES | ASTRA, CELINA, ZAANBORG |
+| RKR-8 | YES | CELTIC RAIDER |
 | RKR-9 | YES | ASTRA, POSEIDON I |
-| ZO-01 |  | ENCOUNTER |
+| SD-3 |  | CARELIE |
+| VM-4 | YES | KAISA |
+| ZO-01 |  | ENCOUNTER, SINAR BUKITTINGGI |
 | ZO-02 |  | ELBWIND |
 | ZO-05 |  | HARUN, ROSEBURG |
 | ZO-10 |  | HARUN |

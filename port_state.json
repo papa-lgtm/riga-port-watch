@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-17 03:26",
+  "last_seen": "2026-12-17 10:33",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-12-17 03:26",
+  "last_seen": "2026-12-17 10:33",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-17 03:26",
+  "last_seen": "2026-12-17 10:33",
   "status": "BERTHED"
  },
  "3046630": {
@@ -62,7 +62,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-17 03:26",
+  "last_seen": "2026-12-17 10:33",
   "status": "BERTHED"
  },
  "3046898": {
@@ -75,7 +75,7 @@
    "KRS-02",
    "PD-75"
   ],
-  "last_seen": "2026-12-17 03:26",
+  "last_seen": "2026-12-17 10:33",
   "status": "BERTHED"
  },
  "3046950": {
@@ -101,17 +101,6 @@
    "KRS-03"
   ],
   "last_seen": "2026-12-09 18:56",
-  "status": "BERTHED"
- },
- "3046970": {
-  "name": "PARKGRACHT",
-  "imo": "9424546",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "EO-07"
-  ],
-  "last_seen": "2026-12-03 07:10",
   "status": "BERTHED"
  },
  "3046980": {
@@ -161,17 +150,6 @@
   "last_seen": "2026-12-05 16:27",
   "status": "MOVING"
  },
- "3046996": {
-  "name": "MERITA",
-  "imo": "8422034",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "ZO-03"
-  ],
-  "last_seen": "2026-12-03 07:10",
-  "status": "BERTHED"
- },
  "3047007": {
   "name": "KARITA",
   "imo": "9436783",
@@ -181,28 +159,6 @@
    "RD-3"
   ],
   "last_seen": "2026-12-04 08:01",
-  "status": "BERTHED"
- },
- "3047006": {
-  "name": "MIRROR",
-  "imo": "9328041",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "EO-15"
-  ],
-  "last_seen": "2026-12-03 07:10",
-  "status": "BERTHED"
- },
- "3046998": {
-  "name": "WESTBORG",
-  "imo": "9196187",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KRS-02"
-  ],
-  "last_seen": "2026-12-03 07:10",
   "status": "BERTHED"
  },
  "3046995": {
@@ -633,7 +589,7 @@
    "DG-20",
    "PD-75"
   ],
-  "last_seen": "2026-12-17 03:26",
+  "last_seen": "2026-12-17 10:33",
   "status": "BERTHED"
  },
  "3047051": {
@@ -780,7 +736,7 @@
   "berths_seen": [
    "DG-19"
   ],
-  "last_seen": "2026-12-17 03:26",
+  "last_seen": "2026-12-17 10:33",
   "status": "BERTHED"
  },
  "3047058": {
@@ -860,7 +816,7 @@
   "berths_seen": [
    "ZO-12"
   ],
-  "last_seen": "2026-12-17 03:26",
+  "last_seen": "2026-12-17 10:33",
   "status": "BERTHED"
  },
  "3047067": {
@@ -998,7 +954,7 @@
    "ZO-05",
    "ZO-10"
   ],
-  "last_seen": "2026-12-17 03:26",
+  "last_seen": "2026-12-17 10:33",
   "status": "BERTHED"
  },
  "3047076": {
@@ -1034,7 +990,7 @@
    "KR-25",
    "RKR-7"
   ],
-  "last_seen": "2026-12-17 03:26",
+  "last_seen": "2026-12-17 10:33",
   "status": "BERTHED"
  },
  "3047068": {
@@ -1122,7 +1078,7 @@
   "berths_seen": [
    "MS-2"
   ],
-  "last_seen": "2026-12-17 03:26",
+  "last_seen": "2026-12-17 10:33",
   "status": "BERTHED"
  },
  "3047090": {
@@ -1155,7 +1111,7 @@
   "berths_seen": [
    "EO-10"
   ],
-  "last_seen": "2026-12-17 03:26",
+  "last_seen": "2026-12-17 10:33",
   "status": "BERTHED"
  },
  "3047094": {
@@ -1166,7 +1122,7 @@
   "berths_seen": [
    "RD-3"
   ],
-  "last_seen": "2026-12-17 03:26",
+  "last_seen": "2026-12-17 10:33",
   "status": "BERTHED"
  },
  "3047069": {
@@ -1189,7 +1145,52 @@
    "KS-32",
    "ZO-02"
   ],
-  "last_seen": "2026-12-17 03:26",
+  "last_seen": "2026-12-17 10:33",
+  "status": "BERTHED"
+ },
+ "3047095": {
+  "name": "SWEDICA HAV",
+  "imo": "8605478",
+  "flagged_repair": true,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "DG-55",
+   "MKR-2"
+  ],
+  "last_seen": "2026-12-17 10:33",
+  "status": "BERTHED"
+ },
+ "3047088": {
+  "name": "EXPERT",
+  "imo": "9412529",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KS-32"
+  ],
+  "last_seen": "2026-12-17 10:33",
+  "status": "BERTHED"
+ },
+ "3047073": {
+  "name": "ROSEBURG",
+  "imo": "8817370",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "ZO-05"
+  ],
+  "last_seen": "2026-12-17 10:33",
+  "status": "BERTHED"
+ },
+ "3047093": {
+  "name": "FEDERAL TRIDENT",
+  "imo": "9658977",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KR-25"
+  ],
+  "last_seen": "2026-12-17 10:33",
   "status": "BERTHED"
  }
 }

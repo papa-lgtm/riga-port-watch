@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-17 03:26
+# Berth codes seen — 2026-12-17 10:33
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -17,7 +17,6 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | KRS-03 | YES | NAVIGATOR LUGA |
 | KRS-06 | YES | LE COMMANDANT CHARCOT |
 | KS-32 |  | ELBWIND, ENCOUNTER, EXPERT, SONDERBORG, X-PRESS GODAVARI |
-| KS-34 |  | EXPERT |
 | MKR-2 | YES | SWEDICA HAV |
 | MKR-5 | YES | ASTRA |
 | MS-2 |  | NEMEA, ROYAL STAR |
@@ -29,12 +28,10 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | RD-3 |  | ERNST HAGEDORN, LADY ANNE BEAU |
 | RKR-4 | YES | ASTRA, POSEIDON I |
 | RKR-6 | YES | FEGULUS, HEBO-P101 |
-| RKR-7 | YES | ASTRA, CELINA |
+| RKR-7 | YES | ASTRA, CELINA, ZAANBORG |
 | RKR-9 | YES | ASTRA, POSEIDON I |
-| SD-4 |  | MARJATTA |
-| ZO-01 |  | CONTAINERSHIPS BOREALIS, ENCOUNTER |
+| ZO-01 |  | ENCOUNTER |
 | ZO-02 |  | ELBWIND |
 | ZO-05 |  | HARUN, ROSEBURG |
 | ZO-10 |  | HARUN |
 | ZO-12 |  | JOHANNA G |
-| ZO-18 |  | TERN DAL |

@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-18 15:58
+# Berth codes seen — 2026-12-18 20:59
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -15,6 +15,8 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | EO-14 |  | SUPERNOVA B |
 | EO-15 |  | ANNE D, X-PRESS GODAVARI |
 | JM-22 |  | ALAND, HELGOLAND |
+| JM-23 |  | ALAND |
+| KR-21 |  | OXELOSUND |
 | KR-25 |  | AQUAPISCES, FEDERAL TRIDENT |
 | KRS-01 | YES | ULVIK |
 | KRS-02 | YES | FREDERIK, HAVBRIS |
@@ -23,7 +25,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | KS-30 |  | AQUAPISCES |
 | KS-32 |  | ENCOUNTER, SONDERBORG, X-PRESS GODAVARI |
 | KS-34 |  | MSC ZLATA R. |
-| MKR-1 | YES | SWEDICA HAV |
+| MKR-1 | YES | SWEDICA HAV, WILSON LOVIISA |
 | MKR-2 | YES | CELTIC RAIDER, SWEDICA HAV |
 | MKR-5 | YES | ASTRA |
 | MS-2 |  | NEMEA, ROYAL STAR |
@@ -34,16 +36,17 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | PM-16 |  | LADY MONIQUE |
 | PM-21 |  | LONGVANN |
 | RD-1 |  | GT DELPHIN, GT FORSETI |
-| RD-3 |  | ERNST HAGEDORN |
+| RD-3 |  | WILSON LOVIISA |
 | RKR-4 | YES | ASTRA, POSEIDON I |
 | RKR-6 | YES | FEGULUS, HEBO-P101 |
 | RKR-7 | YES | ASTRA, ZAANBORG |
-| RKR-8 | YES | CELTIC RAIDER |
+| RKR-8 | YES | CELTIC RAIDER, WILSON LOVIISA |
 | RKR-9 | YES | ASTRA, POSEIDON I |
 | SD-3 |  | CARELIE |
 | VM-4 | YES | KAISA |
 | ZO-01 |  | ENCOUNTER, SINAR BUKITTINGGI |
-| ZO-05 |  | HARUN, HELME |
-| ZO-07 |  | CALAMAR, HARUN |
-| ZO-10 |  | HARUN, PERFECT |
-| ZO-12 |  | AQUAPISCES, JOHANNA G, PERFECT |
+| ZO-02 |  | LAUNKALNE |
+| ZO-05 |  | HELME |
+| ZO-07 |  | CALAMAR |
+| ZO-10 |  | PERFECT |
+| ZO-12 |  | AQUAPISCES, PERFECT |

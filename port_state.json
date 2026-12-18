@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-18 15:58",
+  "last_seen": "2026-12-18 20:59",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-12-18 15:58",
+  "last_seen": "2026-12-18 20:59",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-18 15:58",
+  "last_seen": "2026-12-18 20:59",
   "status": "BERTHED"
  },
  "3046630": {
@@ -62,7 +62,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-18 15:58",
+  "last_seen": "2026-12-18 20:59",
   "status": "BERTHED"
  },
  "3046898": {
@@ -75,7 +75,7 @@
    "KRS-02",
    "PD-75"
   ],
-  "last_seen": "2026-12-18 15:58",
+  "last_seen": "2026-12-18 20:59",
   "status": "BERTHED"
  },
  "3046950": {
@@ -150,17 +150,6 @@
   "last_seen": "2026-12-07 17:37",
   "status": "MOVING"
  },
- "3047008": {
-  "name": "BALTIC GERMANY",
-  "imo": "1112329",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "RKR-7"
-  ],
-  "last_seen": "2026-12-04 16:59",
-  "status": "MOVING"
- },
  "3047001": {
   "name": "CUMBRIA",
   "imo": "9713480",
@@ -172,18 +161,6 @@
   ],
   "last_seen": "2026-12-09 18:56",
   "status": "MOVING"
- },
- "3047005": {
-  "name": "LAUNKALNE",
-  "imo": "9504114",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "ZO-02",
-   "ZO-06"
-  ],
-  "last_seen": "2026-12-04 16:59",
-  "status": "BERTHED"
  },
  "3047009": {
   "name": "FEDERAL MAYUMI",
@@ -510,7 +487,7 @@
    "DG-20",
    "PD-75"
   ],
-  "last_seen": "2026-12-18 15:58",
+  "last_seen": "2026-12-18 20:59",
   "status": "BERTHED"
  },
  "3047051": {
@@ -657,7 +634,7 @@
   "berths_seen": [
    "DG-19"
   ],
-  "last_seen": "2026-12-18 15:58",
+  "last_seen": "2026-12-18 20:59",
   "status": "BERTHED"
  },
  "3047058": {
@@ -1000,7 +977,7 @@
   "berths_seen": [
    "MS-2"
   ],
-  "last_seen": "2026-12-18 15:58",
+  "last_seen": "2026-12-18 20:59",
   "status": "BERTHED"
  },
  "3047090": {
@@ -1033,7 +1010,7 @@
   "berths_seen": [
    "EO-10"
   ],
-  "last_seen": "2026-12-18 15:58",
+  "last_seen": "2026-12-18 20:59",
   "status": "BERTHED"
  },
  "3047094": {
@@ -1081,7 +1058,7 @@
    "MKR-1",
    "MKR-2"
   ],
-  "last_seen": "2026-12-18 15:58",
+  "last_seen": "2026-12-18 20:59",
   "status": "BERTHED"
  },
  "3047088": {
@@ -1114,7 +1091,7 @@
   "berths_seen": [
    "KR-25"
   ],
-  "last_seen": "2026-12-18 15:58",
+  "last_seen": "2026-12-18 20:59",
   "status": "BERTHED"
  },
  "3047102": {
@@ -1148,7 +1125,7 @@
   "berths_seen": [
    "RD-1"
   ],
-  "last_seen": "2026-12-18 15:58",
+  "last_seen": "2026-12-18 20:59",
   "status": "BERTHED"
  },
  "3047103": {
@@ -1159,7 +1136,7 @@
   "berths_seen": [
    "KRS-02"
   ],
-  "last_seen": "2026-12-18 15:58",
+  "last_seen": "2026-12-18 20:59",
   "status": "BERTHED"
  },
  "3047101": {
@@ -1170,8 +1147,8 @@
   "berths_seen": [
    "KRS-06"
   ],
-  "last_seen": "2026-12-18 15:58",
-  "status": "BERTHED"
+  "last_seen": "2026-12-18 20:59",
+  "status": "MOVING"
  },
  "3047111": {
   "name": "ULVIK",
@@ -1181,7 +1158,7 @@
   "berths_seen": [
    "KRS-01"
   ],
-  "last_seen": "2026-12-18 15:58",
+  "last_seen": "2026-12-18 20:59",
   "status": "BERTHED"
  },
  "3047106": {
@@ -1192,7 +1169,7 @@
   "berths_seen": [
    "KRS-03"
   ],
-  "last_seen": "2026-12-18 15:58",
+  "last_seen": "2026-12-18 20:59",
   "status": "BERTHED"
  },
  "3047146": {
@@ -1203,7 +1180,7 @@
   "berths_seen": [
    "JM-22"
   ],
-  "last_seen": "2026-12-18 15:58",
+  "last_seen": "2026-12-18 20:59",
   "status": "BERTHED"
  },
  "3047110": {
@@ -1214,7 +1191,7 @@
   "berths_seen": [
    "DG-56"
   ],
-  "last_seen": "2026-12-18 15:58",
+  "last_seen": "2026-12-18 20:59",
   "status": "BERTHED"
  },
  "3047100": {
@@ -1226,6 +1203,63 @@
    "RD-3"
   ],
   "last_seen": "2026-12-18 15:58",
+  "status": "BERTHED"
+ },
+ "3047148": {
+  "name": "KAISA",
+  "imo": "9333462",
+  "flagged_repair": true,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "VM-4"
+  ],
+  "last_seen": "2026-12-18 20:59",
+  "status": "BERTHED"
+ },
+ "3047113": {
+  "name": "CELTIC RAIDER",
+  "imo": "9361330",
+  "flagged_repair": true,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "DG-55",
+   "MKR-2",
+   "RKR-8"
+  ],
+  "last_seen": "2026-12-18 20:59",
+  "status": "BERTHED"
+ },
+ "3047109": {
+  "name": "OXELOSUND",
+  "imo": "8835853",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KR-21"
+  ],
+  "last_seen": "2026-12-18 20:59",
+  "status": "BERTHED"
+ },
+ "3047104": {
+  "name": "SUPERNOVA B",
+  "imo": "9610212",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "EO-14"
+  ],
+  "last_seen": "2026-12-18 20:59",
+  "status": "BERTHED"
+ },
+ "3047107": {
+  "name": "ZAANBORG",
+  "imo": "9224154",
+  "flagged_repair": true,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "RKR-7"
+  ],
+  "last_seen": "2026-12-18 20:59",
   "status": "BERTHED"
  }
 }

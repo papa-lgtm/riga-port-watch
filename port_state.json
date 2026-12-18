@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-18 08:42",
+  "last_seen": "2026-12-18 15:58",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-12-18 08:42",
+  "last_seen": "2026-12-18 15:58",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-18 08:42",
+  "last_seen": "2026-12-18 15:58",
   "status": "BERTHED"
  },
  "3046630": {
@@ -62,7 +62,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-18 08:42",
+  "last_seen": "2026-12-18 15:58",
   "status": "BERTHED"
  },
  "3046898": {
@@ -75,7 +75,7 @@
    "KRS-02",
    "PD-75"
   ],
-  "last_seen": "2026-12-18 08:42",
+  "last_seen": "2026-12-18 15:58",
   "status": "BERTHED"
  },
  "3046950": {
@@ -510,7 +510,7 @@
    "DG-20",
    "PD-75"
   ],
-  "last_seen": "2026-12-18 08:42",
+  "last_seen": "2026-12-18 15:58",
   "status": "BERTHED"
  },
  "3047051": {
@@ -657,7 +657,7 @@
   "berths_seen": [
    "DG-19"
   ],
-  "last_seen": "2026-12-18 08:42",
+  "last_seen": "2026-12-18 15:58",
   "status": "BERTHED"
  },
  "3047058": {
@@ -737,7 +737,7 @@
   "berths_seen": [
    "ZO-12"
   ],
-  "last_seen": "2026-12-18 08:42",
+  "last_seen": "2026-12-18 15:58",
   "status": "BERTHED"
  },
  "3047067": {
@@ -876,7 +876,7 @@
    "ZO-07",
    "ZO-10"
   ],
-  "last_seen": "2026-12-18 08:42",
+  "last_seen": "2026-12-18 15:58",
   "status": "BERTHED"
  },
  "3047076": {
@@ -1000,7 +1000,7 @@
   "berths_seen": [
    "MS-2"
   ],
-  "last_seen": "2026-12-18 08:42",
+  "last_seen": "2026-12-18 15:58",
   "status": "BERTHED"
  },
  "3047090": {
@@ -1033,7 +1033,7 @@
   "berths_seen": [
    "EO-10"
   ],
-  "last_seen": "2026-12-18 08:42",
+  "last_seen": "2026-12-18 15:58",
   "status": "BERTHED"
  },
  "3047094": {
@@ -1081,7 +1081,7 @@
    "MKR-1",
    "MKR-2"
   ],
-  "last_seen": "2026-12-18 08:42",
+  "last_seen": "2026-12-18 15:58",
   "status": "BERTHED"
  },
  "3047088": {
@@ -1114,7 +1114,7 @@
   "berths_seen": [
    "KR-25"
   ],
-  "last_seen": "2026-12-18 08:42",
+  "last_seen": "2026-12-18 15:58",
   "status": "BERTHED"
  },
  "3047102": {
@@ -1148,7 +1148,7 @@
   "berths_seen": [
    "RD-1"
   ],
-  "last_seen": "2026-12-18 08:42",
+  "last_seen": "2026-12-18 15:58",
   "status": "BERTHED"
  },
  "3047103": {
@@ -1159,7 +1159,7 @@
   "berths_seen": [
    "KRS-02"
   ],
-  "last_seen": "2026-12-18 08:42",
+  "last_seen": "2026-12-18 15:58",
   "status": "BERTHED"
  },
  "3047101": {
@@ -1170,7 +1170,7 @@
   "berths_seen": [
    "KRS-06"
   ],
-  "last_seen": "2026-12-18 08:42",
+  "last_seen": "2026-12-18 15:58",
   "status": "BERTHED"
  },
  "3047111": {
@@ -1181,7 +1181,51 @@
   "berths_seen": [
    "KRS-01"
   ],
-  "last_seen": "2026-12-18 08:42",
+  "last_seen": "2026-12-18 15:58",
+  "status": "BERTHED"
+ },
+ "3047106": {
+  "name": "NAVIGATOR LUGA",
+  "imo": "9761164",
+  "flagged_repair": true,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KRS-03"
+  ],
+  "last_seen": "2026-12-18 15:58",
+  "status": "BERTHED"
+ },
+ "3047146": {
+  "name": "HELGOLAND",
+  "imo": "9973250",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "JM-22"
+  ],
+  "last_seen": "2026-12-18 15:58",
+  "status": "BERTHED"
+ },
+ "3047110": {
+  "name": "MANGEN",
+  "imo": "9923308",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "DG-56"
+  ],
+  "last_seen": "2026-12-18 15:58",
+  "status": "BERTHED"
+ },
+ "3047100": {
+  "name": "ERNST HAGEDORN",
+  "imo": "9137301",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "RD-3"
+  ],
+  "last_seen": "2026-12-18 15:58",
   "status": "BERTHED"
  }
 }

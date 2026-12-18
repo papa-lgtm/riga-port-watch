@@ -1,9 +1,10 @@
-# Berth codes seen — 2026-12-18 08:42
+# Berth codes seen — 2026-12-18 15:58
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
 | Berth | Treated as repair | Vessels seen there |
 |---|---|---|
+| DG-01 |  | FRISIAN SEA |
 | DG-19 |  | RIX SAIL |
 | DG-20 |  | HAVBRIS, RIX WARRIOR |
 | DG-55 |  | CELTIC RAIDER, SWEDICA HAV |
@@ -12,15 +13,16 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | EO-10 |  | RIX SPRING |
 | EO-12 |  | HEBO-P101 |
 | EO-14 |  | SUPERNOVA B |
-| EO-15 |  | ANNE D, SAMSKIP EXPRESS, X-PRESS GODAVARI |
+| EO-15 |  | ANNE D, X-PRESS GODAVARI |
 | JM-22 |  | ALAND, HELGOLAND |
-| KR-25 |  | FEDERAL TRIDENT |
-| KRS-01 | YES | ULVIK, WESTBORG |
-| KRS-02 | YES | FREDERIK, HAVBRIS, WESTBORG |
+| KR-25 |  | AQUAPISCES, FEDERAL TRIDENT |
+| KRS-01 | YES | ULVIK |
+| KRS-02 | YES | FREDERIK, HAVBRIS |
 | KRS-03 | YES | NAVIGATOR LUGA |
 | KRS-06 | YES | LE COMMANDANT CHARCOT |
-| KS-32 |  | ELBWIND, ENCOUNTER, EXPERT, SONDERBORG, X-PRESS GODAVARI |
-| KS-34 |  | ELBWIND, MSC ZLATA R. |
+| KS-30 |  | AQUAPISCES |
+| KS-32 |  | ENCOUNTER, SONDERBORG, X-PRESS GODAVARI |
+| KS-34 |  | MSC ZLATA R. |
 | MKR-1 | YES | SWEDICA HAV |
 | MKR-2 | YES | CELTIC RAIDER, SWEDICA HAV |
 | MKR-5 | YES | ASTRA |
@@ -29,7 +31,9 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | PD-75 | YES | HAVBRIS, RIX WARRIOR |
 | PD-791 | YES | FEGULUS, HEBO-P101 |
 | PD-K4 | YES | ASTRA |
-| RD-1 |  | GT FORSETI |
+| PM-16 |  | LADY MONIQUE |
+| PM-21 |  | LONGVANN |
+| RD-1 |  | GT DELPHIN, GT FORSETI |
 | RD-3 |  | ERNST HAGEDORN |
 | RKR-4 | YES | ASTRA, POSEIDON I |
 | RKR-6 | YES | FEGULUS, HEBO-P101 |
@@ -39,8 +43,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | SD-3 |  | CARELIE |
 | VM-4 | YES | KAISA |
 | ZO-01 |  | ENCOUNTER, SINAR BUKITTINGGI |
-| ZO-02 |  | ELBWIND |
-| ZO-05 |  | HARUN |
-| ZO-07 |  | HARUN |
+| ZO-05 |  | HARUN, HELME |
+| ZO-07 |  | CALAMAR, HARUN |
 | ZO-10 |  | HARUN, PERFECT |
-| ZO-12 |  | JOHANNA G |
+| ZO-12 |  | AQUAPISCES, JOHANNA G, PERFECT |

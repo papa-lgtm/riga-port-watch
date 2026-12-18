@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-18 02:44",
+  "last_seen": "2026-12-18 08:42",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-12-18 02:44",
+  "last_seen": "2026-12-18 08:42",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-18 02:44",
+  "last_seen": "2026-12-18 08:42",
   "status": "BERTHED"
  },
  "3046630": {
@@ -62,7 +62,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-18 02:44",
+  "last_seen": "2026-12-18 08:42",
   "status": "BERTHED"
  },
  "3046898": {
@@ -75,7 +75,7 @@
    "KRS-02",
    "PD-75"
   ],
-  "last_seen": "2026-12-18 02:44",
+  "last_seen": "2026-12-18 08:42",
   "status": "BERTHED"
  },
  "3046950": {
@@ -127,17 +127,6 @@
   "last_seen": "2026-12-07 17:37",
   "status": "MOVING"
  },
- "3046985": {
-  "name": "RIX EIRA",
-  "imo": "9057226",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "EO-10"
-  ],
-  "last_seen": "2026-12-04 08:01",
-  "status": "BERTHED"
- },
  "3046999": {
   "name": "LADY AMI",
   "imo": "9624861",
@@ -149,40 +138,6 @@
   ],
   "last_seen": "2026-12-05 16:27",
   "status": "MOVING"
- },
- "3047007": {
-  "name": "KARITA",
-  "imo": "9436783",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "RD-3"
-  ],
-  "last_seen": "2026-12-04 08:01",
-  "status": "BERTHED"
- },
- "3046995": {
-  "name": "MSC MASHA 3",
-  "imo": "9188219",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KS-34"
-  ],
-  "last_seen": "2026-12-04 08:01",
-  "status": "BERTHED"
- },
- "3046993": {
-  "name": "UNDEN",
-  "imo": "9961910",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KRS-01",
-   "PM-16"
-  ],
-  "last_seen": "2026-12-04 08:01",
-  "status": "BERTHED"
  },
  "3046991": {
   "name": "MBC DAISY",
@@ -205,40 +160,6 @@
   ],
   "last_seen": "2026-12-04 16:59",
   "status": "MOVING"
- },
- "3046988": {
-  "name": "CMA CGM RUNDALE",
-  "imo": "9961300",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "ZO-01",
-   "ZO-02"
-  ],
-  "last_seen": "2026-12-04 08:01",
-  "status": "BERTHED"
- },
- "3046997": {
-  "name": "SAMSKIP EXPRESS",
-  "imo": "9323479",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "EO-15"
-  ],
-  "last_seen": "2026-12-04 08:01",
-  "status": "BERTHED"
- },
- "3046949": {
-  "name": "SONDERBORG",
-  "imo": "9454242",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KS-32"
-  ],
-  "last_seen": "2026-12-04 08:01",
-  "status": "BERTHED"
  },
  "3047001": {
   "name": "CUMBRIA",
@@ -584,12 +505,12 @@
   "name": "RIX WARRIOR",
   "imo": "9129134",
   "flagged_repair": true,
-  "flagged_long_stay": false,
+  "flagged_long_stay": true,
   "berths_seen": [
    "DG-20",
    "PD-75"
   ],
-  "last_seen": "2026-12-18 02:44",
+  "last_seen": "2026-12-18 08:42",
   "status": "BERTHED"
  },
  "3047051": {
@@ -736,7 +657,7 @@
   "berths_seen": [
    "DG-19"
   ],
-  "last_seen": "2026-12-18 02:44",
+  "last_seen": "2026-12-18 08:42",
   "status": "BERTHED"
  },
  "3047058": {
@@ -816,7 +737,7 @@
   "berths_seen": [
    "ZO-12"
   ],
-  "last_seen": "2026-12-18 02:44",
+  "last_seen": "2026-12-18 08:42",
   "status": "BERTHED"
  },
  "3047067": {
@@ -955,7 +876,7 @@
    "ZO-07",
    "ZO-10"
   ],
-  "last_seen": "2026-12-18 02:44",
+  "last_seen": "2026-12-18 08:42",
   "status": "BERTHED"
  },
  "3047076": {
@@ -1079,7 +1000,7 @@
   "berths_seen": [
    "MS-2"
   ],
-  "last_seen": "2026-12-18 02:44",
+  "last_seen": "2026-12-18 08:42",
   "status": "BERTHED"
  },
  "3047090": {
@@ -1112,7 +1033,7 @@
   "berths_seen": [
    "EO-10"
   ],
-  "last_seen": "2026-12-18 02:44",
+  "last_seen": "2026-12-18 08:42",
   "status": "BERTHED"
  },
  "3047094": {
@@ -1147,7 +1068,7 @@
    "KS-34",
    "ZO-02"
   ],
-  "last_seen": "2026-12-18 02:44",
+  "last_seen": "2026-12-18 08:42",
   "status": "BERTHED"
  },
  "3047095": {
@@ -1160,7 +1081,7 @@
    "MKR-1",
    "MKR-2"
   ],
-  "last_seen": "2026-12-18 02:44",
+  "last_seen": "2026-12-18 08:42",
   "status": "BERTHED"
  },
  "3047088": {
@@ -1171,7 +1092,7 @@
   "berths_seen": [
    "KS-32"
   ],
-  "last_seen": "2026-12-18 02:44",
+  "last_seen": "2026-12-18 08:42",
   "status": "BERTHED"
  },
  "3047073": {
@@ -1193,7 +1114,7 @@
   "berths_seen": [
    "KR-25"
   ],
-  "last_seen": "2026-12-18 02:44",
+  "last_seen": "2026-12-18 08:42",
   "status": "BERTHED"
  },
  "3047102": {
@@ -1205,7 +1126,7 @@
    "KRS-01",
    "KRS-02"
   ],
-  "last_seen": "2026-12-18 02:44",
+  "last_seen": "2026-12-18 08:42",
   "status": "BERTHED"
  },
  "3047099": {
@@ -1216,8 +1137,8 @@
   "berths_seen": [
    "EO-15"
   ],
-  "last_seen": "2026-12-18 02:44",
-  "status": "BERTHED"
+  "last_seen": "2026-12-18 08:42",
+  "status": "MOVING"
  },
  "3047097": {
   "name": "GT FORSETI",
@@ -1227,7 +1148,7 @@
   "berths_seen": [
    "RD-1"
   ],
-  "last_seen": "2026-12-18 02:44",
+  "last_seen": "2026-12-18 08:42",
   "status": "BERTHED"
  },
  "3047103": {
@@ -1238,7 +1159,29 @@
   "berths_seen": [
    "KRS-02"
   ],
-  "last_seen": "2026-12-18 02:44",
+  "last_seen": "2026-12-18 08:42",
+  "status": "BERTHED"
+ },
+ "3047101": {
+  "name": "LE COMMANDANT CHARCOT",
+  "imo": "9846249",
+  "flagged_repair": true,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KRS-06"
+  ],
+  "last_seen": "2026-12-18 08:42",
+  "status": "BERTHED"
+ },
+ "3047111": {
+  "name": "ULVIK",
+  "imo": "9943932",
+  "flagged_repair": true,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KRS-01"
+  ],
+  "last_seen": "2026-12-18 08:42",
   "status": "BERTHED"
  }
 }

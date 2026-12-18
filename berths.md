@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-18 02:44
+# Berth codes seen — 2026-12-18 08:42
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -42,5 +42,5 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | ZO-02 |  | ELBWIND |
 | ZO-05 |  | HARUN |
 | ZO-07 |  | HARUN |
-| ZO-10 |  | HARUN |
+| ZO-10 |  | HARUN, PERFECT |
 | ZO-12 |  | JOHANNA G |

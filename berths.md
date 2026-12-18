@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-18 20:59
+# Berth codes seen — 2026-12-19 00:51
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -21,7 +21,6 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | KRS-01 | YES | ULVIK |
 | KRS-02 | YES | FREDERIK, HAVBRIS |
 | KRS-03 | YES | NAVIGATOR LUGA |
-| KRS-06 | YES | LE COMMANDANT CHARCOT |
 | KS-30 |  | AQUAPISCES |
 | KS-32 |  | ENCOUNTER, SONDERBORG, X-PRESS GODAVARI |
 | KS-34 |  | MSC ZLATA R. |

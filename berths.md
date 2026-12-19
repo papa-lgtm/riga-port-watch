@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-19 04:16
+# Berth codes seen — 2026-12-19 10:09
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -13,13 +13,12 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | EO-10 |  | RIX SPRING |
 | EO-12 |  | HEBO-P101 |
 | EO-14 |  | SUPERNOVA B |
-| EO-15 |  | ANNE D, X-PRESS GODAVARI |
+| EO-15 |  | X-PRESS GODAVARI |
 | JM-22 |  | ALAND, HELGOLAND |
 | JM-23 |  | ALAND |
 | KR-21 |  | OXELOSUND |
 | KR-25 |  | AQUAPISCES, FEDERAL TRIDENT |
-| KRS-01 | YES | ULVIK |
-| KRS-02 | YES | FREDERIK, HAVBRIS |
+| KRS-02 | YES | HAVBRIS |
 | KRS-03 | YES | NAVIGATOR LUGA |
 | KS-30 |  | AQUAPISCES |
 | KS-32 |  | ENCOUNTER, SONDERBORG, X-PRESS GODAVARI |
@@ -34,7 +33,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | PD-K4 | YES | ASTRA |
 | PM-16 |  | LADY MONIQUE |
 | PM-21 |  | LONGVANN |
-| RD-1 |  | GT DELPHIN, GT FORSETI |
+| RD-1 |  | GT DELPHIN |
 | RD-3 |  | WILSON LOVIISA |
 | RKR-4 | YES | ASTRA, POSEIDON I |
 | RKR-6 | YES | FEGULUS, HEBO-P101 |

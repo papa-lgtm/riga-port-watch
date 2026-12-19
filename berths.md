@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-19 10:09
+# Berth codes seen — 2026-12-19 16:17
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -7,14 +7,14 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | DG-01 |  | FRISIAN SEA |
 | DG-19 |  | RIX SAIL |
 | DG-20 |  | HAVBRIS, RIX WARRIOR |
-| DG-55 |  | CELTIC RAIDER, SWEDICA HAV |
-| DG-56 |  | MANGEN |
+| DG-55 |  | CELTIC RAIDER, KOLLAND, SWEDICA HAV |
+| DG-56 |  | ADRIATA, MANGEN |
 | EO-07 |  | OCEAN7 CARLOTTA |
 | EO-10 |  | RIX SPRING |
 | EO-12 |  | HEBO-P101 |
 | EO-14 |  | SUPERNOVA B |
 | EO-15 |  | X-PRESS GODAVARI |
-| JM-22 |  | ALAND, HELGOLAND |
+| JM-22 |  | ADRIATA, ALAND, HELGOLAND |
 | JM-23 |  | ALAND |
 | KR-21 |  | OXELOSUND |
 | KR-25 |  | AQUAPISCES, FEDERAL TRIDENT |
@@ -41,7 +41,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | RKR-8 | YES | CELTIC RAIDER, WILSON LOVIISA |
 | RKR-9 | YES | ASTRA, POSEIDON I |
 | SD-3 |  | CARELIE |
-| VM-4 | YES | KAISA |
+| VM-4 | YES | KAISA, TARZAN |
 | ZO-01 |  | ENCOUNTER, SINAR BUKITTINGGI |
 | ZO-02 |  | LAUNKALNE |
 | ZO-05 |  | HELME |

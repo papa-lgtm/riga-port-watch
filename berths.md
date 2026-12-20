@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-20 08:32
+# Berth codes seen — 2026-12-20 15:30
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -17,13 +17,13 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | JM-22 |  | ADRIATA |
 | KR-25 |  | AQUAPISCES, FEDERAL TRIDENT |
 | KRS-01 | YES | LONGVIND |
-| KRS-02 | YES | HAVBRIS |
+| KRS-02 | YES | HAVBRIS, LONGVIND |
 | KRS-03 | YES | NAVIGATOR LUGA |
 | KS-30 |  | AQUAPISCES |
 | KS-32 |  | ENCOUNTER, SONDERBORG, X-PRESS GODAVARI |
-| KS-34 |  | MSC ZLATA R. |
+| KS-34 |  | ANNABA, MSC ZLATA R. |
 | MKR-1 | YES | WILSON LOVIISA |
-| MKR-2 | YES | CELTIC RAIDER |
+| MKR-2 | YES | CELTIC RAIDER, WILSON LOVIISA |
 | MKR-5 | YES | ASTRA |
 | MS-2 |  | NEMEA, ROYAL STAR |
 | PD-419 | YES | ASTRA |
@@ -41,9 +41,8 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | RKR-9 | YES | ASTRA, POSEIDON I |
 | SD-3 |  | CARELIE |
 | VM-4 | YES | TARZAN |
-| ZO-01 |  | ENCOUNTER, SINAR BUKITTINGGI |
+| ZO-01 |  | ELBMOON, ENCOUNTER, SINAR BUKITTINGGI |
 | ZO-02 |  | HELME, LAUNKALNE |
 | ZO-05 |  | HELME, LAUNKALNE |
-| ZO-07 |  | CALAMAR |
 | ZO-10 |  | PERFECT |
 | ZO-12 |  | AQUAPISCES, PERFECT |

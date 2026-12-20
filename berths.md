@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-20 00:16
+# Berth codes seen — 2026-12-20 03:09
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -8,7 +8,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | DG-19 |  | RIX SAIL |
 | DG-20 |  | HAVBRIS, RIX WARRIOR |
 | DG-55 |  | CELTIC RAIDER, KOLLAND |
-| DG-56 |  | ADRIATA, LONGVIND, MANGEN |
+| DG-56 |  | ADRIATA, LONGVIND |
 | EO-07 |  | OCEAN7 CARLOTTA |
 | EO-10 |  | RIX SPRING |
 | EO-12 |  | HEBO-P101 |

@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-20 15:30",
+  "last_seen": "2026-12-20 20:33",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-12-20 15:30",
+  "last_seen": "2026-12-20 20:33",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-20 15:30",
+  "last_seen": "2026-12-20 20:33",
   "status": "BERTHED"
  },
  "3046742": {
@@ -49,7 +49,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-20 15:30",
+  "last_seen": "2026-12-20 20:33",
   "status": "BERTHED"
  },
  "3046898": {
@@ -62,7 +62,7 @@
    "KRS-02",
    "PD-75"
   ],
-  "last_seen": "2026-12-20 15:30",
+  "last_seen": "2026-12-20 20:33",
   "status": "BERTHED"
  },
  "3046964": {
@@ -132,29 +132,6 @@
    "ZO-02"
   ],
   "last_seen": "2026-12-07 05:33",
-  "status": "BERTHED"
- },
- "3047019": {
-  "name": "BREB TIMBER",
-  "imo": "9319430",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "DG-55",
-   "KRS-02"
-  ],
-  "last_seen": "2026-12-06 15:38",
-  "status": "MOVING"
- },
- "3047023": {
-  "name": "KATTEGAT",
-  "imo": "9432866",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "ZO-18"
-  ],
-  "last_seen": "2026-12-06 15:38",
   "status": "BERTHED"
  },
  "3047015": {
@@ -346,7 +323,7 @@
    "DG-20",
    "PD-75"
   ],
-  "last_seen": "2026-12-20 15:30",
+  "last_seen": "2026-12-20 20:33",
   "status": "BERTHED"
  },
  "3047051": {
@@ -493,7 +470,7 @@
   "berths_seen": [
    "DG-19"
   ],
-  "last_seen": "2026-12-20 15:30",
+  "last_seen": "2026-12-20 20:33",
   "status": "BERTHED"
  },
  "3047058": {
@@ -836,7 +813,7 @@
   "berths_seen": [
    "MS-2"
   ],
-  "last_seen": "2026-12-20 15:30",
+  "last_seen": "2026-12-20 20:33",
   "status": "BERTHED"
  },
  "3047090": {
@@ -950,7 +927,7 @@
   "berths_seen": [
    "KR-25"
   ],
-  "last_seen": "2026-12-20 15:30",
+  "last_seen": "2026-12-20 20:33",
   "status": "BERTHED"
  },
  "3047102": {
@@ -1028,7 +1005,7 @@
   "berths_seen": [
    "KRS-03"
   ],
-  "last_seen": "2026-12-20 15:30",
+  "last_seen": "2026-12-20 20:33",
   "status": "BERTHED"
  },
  "3047146": {
@@ -1085,7 +1062,7 @@
    "MKR-2",
    "RKR-8"
   ],
-  "last_seen": "2026-12-20 15:30",
+  "last_seen": "2026-12-20 20:33",
   "status": "BERTHED"
  },
  "3047109": {
@@ -1107,7 +1084,7 @@
   "berths_seen": [
    "EO-14"
   ],
-  "last_seen": "2026-12-20 15:30",
+  "last_seen": "2026-12-20 20:33",
   "status": "BERTHED"
  },
  "3047107": {
@@ -1163,7 +1140,7 @@
   "berths_seen": [
    "KS-34"
   ],
-  "last_seen": "2026-12-20 15:30",
+  "last_seen": "2026-12-20 20:33",
   "status": "BERTHED"
  },
  "3047157": {
@@ -1174,7 +1151,7 @@
   "berths_seen": [
    "PM-16"
   ],
-  "last_seen": "2026-12-20 15:30",
+  "last_seen": "2026-12-20 20:33",
   "status": "BERTHED"
  },
  "3047112": {
@@ -1185,7 +1162,7 @@
   "berths_seen": [
    "SD-3"
   ],
-  "last_seen": "2026-12-20 15:30",
+  "last_seen": "2026-12-20 20:33",
   "status": "BERTHED"
  },
  "3047160": {
@@ -1197,7 +1174,7 @@
    "ZO-02",
    "ZO-05"
   ],
-  "last_seen": "2026-12-20 15:30",
+  "last_seen": "2026-12-20 20:33",
   "status": "BERTHED"
  },
  "3047161": {
@@ -1211,7 +1188,7 @@
    "RD-3",
    "RKR-8"
   ],
-  "last_seen": "2026-12-20 15:30",
+  "last_seen": "2026-12-20 20:33",
   "status": "BERTHED"
  },
  "3047152": {
@@ -1223,7 +1200,7 @@
    "ZO-10",
    "ZO-12"
   ],
-  "last_seen": "2026-12-20 15:30",
+  "last_seen": "2026-12-20 20:33",
   "status": "BERTHED"
  },
  "3047158": {
@@ -1234,7 +1211,7 @@
   "berths_seen": [
    "RD-1"
   ],
-  "last_seen": "2026-12-20 15:30",
+  "last_seen": "2026-12-20 20:33",
   "status": "BERTHED"
  },
  "3047159": {
@@ -1246,7 +1223,32 @@
    "ZO-02",
    "ZO-05"
   ],
-  "last_seen": "2026-12-20 15:30",
+  "last_seen": "2026-12-20 20:33",
+  "status": "BERTHED"
+ },
+ "3047165": {
+  "name": "LONGVIND",
+  "imo": "9547336",
+  "flagged_repair": true,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "DG-56",
+   "KRS-01",
+   "KRS-02"
+  ],
+  "last_seen": "2026-12-20 20:33",
+  "status": "BERTHED"
+ },
+ "3047070": {
+  "name": "ENCOUNTER",
+  "imo": "9255775",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KS-32",
+   "ZO-01"
+  ],
+  "last_seen": "2026-12-20 20:33",
   "status": "BERTHED"
  }
 }

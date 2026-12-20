@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-20 15:30
+# Berth codes seen — 2026-12-20 20:33
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -10,20 +10,20 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | DG-55 |  | CELTIC RAIDER, KOLLAND |
 | DG-56 |  | ADRIATA, LONGVIND |
 | EO-07 |  | OCEAN7 CARLOTTA |
-| EO-10 |  | RIX SPRING |
 | EO-12 |  | HEBO-P101 |
 | EO-14 |  | SUPERNOVA B |
 | EO-15 |  | X-PRESS GODAVARI |
 | JM-22 |  | ADRIATA |
+| JM-23 |  | SCOT LEADER |
 | KR-25 |  | AQUAPISCES, FEDERAL TRIDENT |
-| KRS-01 | YES | LONGVIND |
+| KRS-01 | YES | LONGVIND, SCOT LEADER |
 | KRS-02 | YES | HAVBRIS, LONGVIND |
 | KRS-03 | YES | NAVIGATOR LUGA |
 | KS-30 |  | AQUAPISCES |
 | KS-32 |  | ENCOUNTER, SONDERBORG, X-PRESS GODAVARI |
 | KS-34 |  | ANNABA, MSC ZLATA R. |
 | MKR-1 | YES | WILSON LOVIISA |
-| MKR-2 | YES | CELTIC RAIDER, WILSON LOVIISA |
+| MKR-2 | YES | CELTIC RAIDER, SCOT LEADER, WILSON LOVIISA |
 | MKR-5 | YES | ASTRA |
 | MS-2 |  | NEMEA, ROYAL STAR |
 | PD-419 | YES | ASTRA |
@@ -36,7 +36,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | RD-3 |  | WILSON LOVIISA |
 | RKR-4 | YES | ASTRA, POSEIDON I |
 | RKR-6 | YES | FEGULUS, HEBO-P101 |
-| RKR-7 | YES | ASTRA, ZAANBORG |
+| RKR-7 | YES | ASTRA |
 | RKR-8 | YES | CELTIC RAIDER, WILSON LOVIISA |
 | RKR-9 | YES | ASTRA, POSEIDON I |
 | SD-3 |  | CARELIE |

@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-20 03:09",
+  "last_seen": "2026-12-20 08:32",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-12-20 03:09",
+  "last_seen": "2026-12-20 08:32",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-20 03:09",
+  "last_seen": "2026-12-20 08:32",
   "status": "BERTHED"
  },
  "3046742": {
@@ -49,7 +49,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-20 03:09",
+  "last_seen": "2026-12-20 08:32",
   "status": "BERTHED"
  },
  "3046898": {
@@ -62,7 +62,7 @@
    "KRS-02",
    "PD-75"
   ],
-  "last_seen": "2026-12-20 03:09",
+  "last_seen": "2026-12-20 08:32",
   "status": "BERTHED"
  },
  "3046964": {
@@ -145,39 +145,6 @@
   ],
   "last_seen": "2026-12-06 15:38",
   "status": "MOVING"
- },
- "3047014": {
-  "name": "KAARI",
-  "imo": "9434761",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "ZO-05"
-  ],
-  "last_seen": "2026-12-06 05:59",
-  "status": "BERTHED"
- },
- "3047003": {
-  "name": "DP WORLD LIMASSOL",
-  "imo": "9432232",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KS-32"
-  ],
-  "last_seen": "2026-12-06 05:59",
-  "status": "BERTHED"
- },
- "3047010": {
-  "name": "LANGENESS",
-  "imo": "9944778",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "ZO-01"
-  ],
-  "last_seen": "2026-12-06 05:59",
-  "status": "BERTHED"
  },
  "3047023": {
   "name": "KATTEGAT",
@@ -379,7 +346,7 @@
    "DG-20",
    "PD-75"
   ],
-  "last_seen": "2026-12-20 03:09",
+  "last_seen": "2026-12-20 08:32",
   "status": "BERTHED"
  },
  "3047051": {
@@ -526,7 +493,7 @@
   "berths_seen": [
    "DG-19"
   ],
-  "last_seen": "2026-12-20 03:09",
+  "last_seen": "2026-12-20 08:32",
   "status": "BERTHED"
  },
  "3047058": {
@@ -869,7 +836,7 @@
   "berths_seen": [
    "MS-2"
   ],
-  "last_seen": "2026-12-20 03:09",
+  "last_seen": "2026-12-20 08:32",
   "status": "BERTHED"
  },
  "3047090": {
@@ -902,7 +869,7 @@
   "berths_seen": [
    "EO-10"
   ],
-  "last_seen": "2026-12-20 03:09",
+  "last_seen": "2026-12-20 08:32",
   "status": "BERTHED"
  },
  "3047094": {
@@ -983,7 +950,7 @@
   "berths_seen": [
    "KR-25"
   ],
-  "last_seen": "2026-12-20 03:09",
+  "last_seen": "2026-12-20 08:32",
   "status": "BERTHED"
  },
  "3047102": {
@@ -1061,7 +1028,7 @@
   "berths_seen": [
    "KRS-03"
   ],
-  "last_seen": "2026-12-20 03:09",
+  "last_seen": "2026-12-20 08:32",
   "status": "BERTHED"
  },
  "3047146": {
@@ -1118,7 +1085,7 @@
    "MKR-2",
    "RKR-8"
   ],
-  "last_seen": "2026-12-20 03:09",
+  "last_seen": "2026-12-20 08:32",
   "status": "BERTHED"
  },
  "3047109": {
@@ -1140,7 +1107,7 @@
   "berths_seen": [
    "EO-14"
   ],
-  "last_seen": "2026-12-20 03:09",
+  "last_seen": "2026-12-20 08:32",
   "status": "BERTHED"
  },
  "3047107": {
@@ -1151,7 +1118,7 @@
   "berths_seen": [
    "RKR-7"
   ],
-  "last_seen": "2026-12-20 03:09",
+  "last_seen": "2026-12-20 08:32",
   "status": "BERTHED"
  },
  "3047150": {
@@ -1185,8 +1152,8 @@
   "berths_seen": [
    "ZO-07"
   ],
-  "last_seen": "2026-12-20 03:09",
-  "status": "BERTHED"
+  "last_seen": "2026-12-20 08:32",
+  "status": "MOVING"
  },
  "3047114": {
   "name": "MSC ZLATA R.",
@@ -1196,7 +1163,7 @@
   "berths_seen": [
    "KS-34"
   ],
-  "last_seen": "2026-12-20 03:09",
+  "last_seen": "2026-12-20 08:32",
   "status": "BERTHED"
  },
  "3047157": {
@@ -1207,7 +1174,18 @@
   "berths_seen": [
    "PM-16"
   ],
-  "last_seen": "2026-12-20 03:09",
+  "last_seen": "2026-12-20 08:32",
+  "status": "BERTHED"
+ },
+ "3047112": {
+  "name": "CARELIE",
+  "imo": "9341744",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "SD-3"
+  ],
+  "last_seen": "2026-12-20 08:32",
   "status": "BERTHED"
  }
 }

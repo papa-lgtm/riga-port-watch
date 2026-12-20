@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-20 03:09
+# Berth codes seen — 2026-12-20 08:32
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -14,8 +14,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | EO-12 |  | HEBO-P101 |
 | EO-14 |  | SUPERNOVA B |
 | EO-15 |  | X-PRESS GODAVARI |
-| JM-22 |  | ADRIATA, ALAND |
-| JM-23 |  | ALAND |
+| JM-22 |  | ADRIATA |
 | KR-25 |  | AQUAPISCES, FEDERAL TRIDENT |
 | KRS-01 | YES | LONGVIND |
 | KRS-02 | YES | HAVBRIS |

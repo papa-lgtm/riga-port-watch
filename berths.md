@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-21 12:49
+# Berth codes seen — 2026-12-21 22:18
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -8,7 +8,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | DG-19 |  | RIX SAIL |
 | DG-20 |  | HAVBRIS, RIX WARRIOR |
 | DG-55 |  | CELTIC RAIDER, KOLLAND |
-| DG-56 |  | ADRIATA, LONGVIND |
+| DG-56 |  | ADRIATA, LONGVIND, RIX SPRING |
 | EO-07 |  | OCEAN7 CARLOTTA |
 | EO-12 |  | HEBO-P101 |
 | EO-14 |  | SUPERNOVA B |
@@ -16,7 +16,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | JM-22 |  | ADRIATA, GROSSE FREIHEIT, LAPPLAND |
 | JM-23 |  | SCOT LEADER |
 | KR-25 |  | AQUAPISCES, FEDERAL TRIDENT |
-| KRS-01 | YES | LONGVIND, SCOT LEADER |
+| KRS-01 | YES | KETTER, LONGVIND, SCOT LEADER |
 | KRS-02 | YES | HAVBRIS, LONGVIND |
 | KRS-03 | YES | NAVIGATOR LUGA |
 | KS-30 |  | AQUAPISCES |
@@ -24,6 +24,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | KS-34 |  | ANNABA |
 | MKR-1 | YES | GT DELPHIN, WILSON LOVIISA |
 | MKR-2 | YES | CELTIC RAIDER, SCOT LEADER, WILSON LOVIISA |
+| MKR-3 | YES | MISJE SAKURA |
 | MKR-5 | YES | ASTRA |
 | MS-2 |  | NEMEA, ROYAL STAR |
 | PD-419 | YES | ASTRA |
@@ -40,8 +41,8 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | RKR-9 | YES | ASTRA, POSEIDON I |
 | SD-3 |  | CARELIE |
 | VM-4 | YES | TARZAN |
-| ZO-01 |  | ELBMOON, ENCOUNTER, SINAR BUKITTINGGI |
-| ZO-02 |  | LAUNKALNE |
-| ZO-05 |  | LAUNKALNE |
+| ZO-01 |  | CONTAINERSHIPS AURORA, ENCOUNTER, SINAR BUKITTINGGI |
+| ZO-02 |  | ENCOUNTER |
+| ZO-07 |  | HIIUMAA |
 | ZO-10 |  | PERFECT |
 | ZO-12 |  | AQUAPISCES, PERFECT |

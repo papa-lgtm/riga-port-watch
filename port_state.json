@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-21 04:17",
+  "last_seen": "2026-12-21 12:49",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-12-21 04:17",
+  "last_seen": "2026-12-21 12:49",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-21 04:17",
+  "last_seen": "2026-12-21 12:49",
   "status": "BERTHED"
  },
  "3046742": {
@@ -49,7 +49,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-21 04:17",
+  "last_seen": "2026-12-21 12:49",
   "status": "BERTHED"
  },
  "3046898": {
@@ -62,7 +62,7 @@
    "KRS-02",
    "PD-75"
   ],
-  "last_seen": "2026-12-21 04:17",
+  "last_seen": "2026-12-21 12:49",
   "status": "BERTHED"
  },
  "3046964": {
@@ -111,28 +111,6 @@
   ],
   "last_seen": "2026-12-09 18:56",
   "status": "MOVING"
- },
- "3047009": {
-  "name": "FEDERAL MAYUMI",
-  "imo": "9529578",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "ZO-02"
-  ],
-  "last_seen": "2026-12-07 05:33",
-  "status": "BERTHED"
- },
- "3047015": {
-  "name": "HANSA CHRISTIANSOE",
-  "imo": "1031587",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "VM-4"
-  ],
-  "last_seen": "2026-12-07 05:33",
-  "status": "BERTHED"
  },
  "3047026": {
   "name": "EEVA VG",
@@ -312,7 +290,7 @@
    "DG-20",
    "PD-75"
   ],
-  "last_seen": "2026-12-21 04:17",
+  "last_seen": "2026-12-21 12:49",
   "status": "BERTHED"
  },
  "3047051": {
@@ -459,7 +437,7 @@
   "berths_seen": [
    "DG-19"
   ],
-  "last_seen": "2026-12-21 04:17",
+  "last_seen": "2026-12-21 12:49",
   "status": "BERTHED"
  },
  "3047058": {
@@ -802,7 +780,7 @@
   "berths_seen": [
    "MS-2"
   ],
-  "last_seen": "2026-12-21 04:17",
+  "last_seen": "2026-12-21 12:49",
   "status": "BERTHED"
  },
  "3047090": {
@@ -916,7 +894,7 @@
   "berths_seen": [
    "KR-25"
   ],
-  "last_seen": "2026-12-21 04:17",
+  "last_seen": "2026-12-21 12:49",
   "status": "BERTHED"
  },
  "3047102": {
@@ -994,7 +972,7 @@
   "berths_seen": [
    "KRS-03"
   ],
-  "last_seen": "2026-12-21 04:17",
+  "last_seen": "2026-12-21 12:49",
   "status": "BERTHED"
  },
  "3047146": {
@@ -1051,7 +1029,7 @@
    "MKR-2",
    "RKR-8"
   ],
-  "last_seen": "2026-12-21 04:17",
+  "last_seen": "2026-12-21 12:49",
   "status": "BERTHED"
  },
  "3047109": {
@@ -1073,7 +1051,7 @@
   "berths_seen": [
    "EO-14"
   ],
-  "last_seen": "2026-12-21 04:17",
+  "last_seen": "2026-12-21 12:49",
   "status": "BERTHED"
  },
  "3047107": {
@@ -1151,7 +1129,7 @@
   "berths_seen": [
    "SD-3"
   ],
-  "last_seen": "2026-12-21 04:17",
+  "last_seen": "2026-12-21 12:49",
   "status": "BERTHED"
  },
  "3047160": {
@@ -1163,7 +1141,7 @@
    "ZO-02",
    "ZO-05"
   ],
-  "last_seen": "2026-12-21 04:17",
+  "last_seen": "2026-12-21 12:49",
   "status": "BERTHED"
  },
  "3047161": {
@@ -1177,7 +1155,7 @@
    "RD-3",
    "RKR-8"
   ],
-  "last_seen": "2026-12-21 04:17",
+  "last_seen": "2026-12-21 12:49",
   "status": "BERTHED"
  },
  "3047152": {
@@ -1189,18 +1167,19 @@
    "ZO-10",
    "ZO-12"
   ],
-  "last_seen": "2026-12-21 04:17",
+  "last_seen": "2026-12-21 12:49",
   "status": "BERTHED"
  },
  "3047158": {
   "name": "GT DELPHIN",
   "imo": "9401245",
-  "flagged_repair": false,
+  "flagged_repair": true,
   "flagged_long_stay": false,
   "berths_seen": [
+   "MKR-1",
    "RD-1"
   ],
-  "last_seen": "2026-12-21 04:17",
+  "last_seen": "2026-12-21 12:49",
   "status": "BERTHED"
  },
  "3047159": {
@@ -1225,7 +1204,7 @@
    "KRS-01",
    "KRS-02"
   ],
-  "last_seen": "2026-12-21 04:17",
+  "last_seen": "2026-12-21 12:49",
   "status": "BERTHED"
  },
  "3047070": {
@@ -1237,7 +1216,74 @@
    "KS-32",
    "ZO-01"
   ],
-  "last_seen": "2026-12-21 04:17",
+  "last_seen": "2026-12-21 12:49",
+  "status": "MOVING"
+ },
+ "3047162": {
+  "name": "ADRIATA",
+  "imo": "9005376",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "DG-56",
+   "JM-22"
+  ],
+  "last_seen": "2026-12-21 12:49",
+  "status": "BERTHED"
+ },
+ "3047105": {
+  "name": "ELBMOON",
+  "imo": "9359258",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "ZO-01"
+  ],
+  "last_seen": "2026-12-21 12:49",
+  "status": "BERTHED"
+ },
+ "3047098": {
+  "name": "ANNABA",
+  "imo": "9306201",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KS-34"
+  ],
+  "last_seen": "2026-12-21 12:49",
+  "status": "BERTHED"
+ },
+ "3047163": {
+  "name": "TARZAN",
+  "imo": "9128336",
+  "flagged_repair": true,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "VM-4"
+  ],
+  "last_seen": "2026-12-21 12:49",
+  "status": "BERTHED"
+ },
+ "3047153": {
+  "name": "FRISIAN SEA",
+  "imo": "9534547",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "DG-01"
+  ],
+  "last_seen": "2026-12-21 12:49",
+  "status": "BERTHED"
+ },
+ "3047154": {
+  "name": "LONGVANN",
+  "imo": "9548304",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "PM-21"
+  ],
+  "last_seen": "2026-12-21 12:49",
   "status": "BERTHED"
  }
 }

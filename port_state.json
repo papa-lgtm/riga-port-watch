@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-22 04:43",
+  "last_seen": "2026-12-22 12:25",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-12-22 04:43",
+  "last_seen": "2026-12-22 12:25",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-22 04:43",
+  "last_seen": "2026-12-22 12:25",
   "status": "BERTHED"
  },
  "3046742": {
@@ -49,7 +49,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-22 04:43",
+  "last_seen": "2026-12-22 12:25",
   "status": "BERTHED"
  },
  "3046898": {
@@ -62,7 +62,7 @@
    "KRS-02",
    "PD-75"
   ],
-  "last_seen": "2026-12-22 04:43",
+  "last_seen": "2026-12-22 12:25",
   "status": "BERTHED"
  },
  "3046964": {
@@ -109,40 +109,6 @@
    "RKR-7"
   ],
   "last_seen": "2026-12-09 18:56",
-  "status": "BERTHED"
- },
- "3047004": {
-  "name": "ELBMOON",
-  "imo": "9359258",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "ZO-01"
-  ],
-  "last_seen": "2026-12-08 07:07",
-  "status": "BERTHED"
- },
- "3047017": {
-  "name": "KAILI",
-  "imo": "9114737",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "RD-1",
-   "RD-2"
-  ],
-  "last_seen": "2026-12-08 07:07",
-  "status": "BERTHED"
- },
- "3047025": {
-  "name": "LONGEON",
-  "imo": "9988102",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "JM-22"
-  ],
-  "last_seen": "2026-12-08 07:07",
   "status": "BERTHED"
  },
  "3047027": {
@@ -222,7 +188,7 @@
    "DG-20",
    "PD-75"
   ],
-  "last_seen": "2026-12-22 04:43",
+  "last_seen": "2026-12-22 12:25",
   "status": "BERTHED"
  },
  "3047051": {
@@ -369,7 +335,7 @@
   "berths_seen": [
    "DG-19"
   ],
-  "last_seen": "2026-12-22 04:43",
+  "last_seen": "2026-12-22 12:25",
   "status": "BERTHED"
  },
  "3047058": {
@@ -712,7 +678,7 @@
   "berths_seen": [
    "MS-2"
   ],
-  "last_seen": "2026-12-22 04:43",
+  "last_seen": "2026-12-22 12:25",
   "status": "BERTHED"
  },
  "3047090": {
@@ -826,7 +792,7 @@
   "berths_seen": [
    "KR-25"
   ],
-  "last_seen": "2026-12-22 04:43",
+  "last_seen": "2026-12-22 12:25",
   "status": "BERTHED"
  },
  "3047102": {
@@ -983,7 +949,7 @@
   "berths_seen": [
    "EO-14"
   ],
-  "last_seen": "2026-12-22 04:43",
+  "last_seen": "2026-12-22 12:25",
   "status": "BERTHED"
  },
  "3047107": {
@@ -1111,7 +1077,7 @@
    "MKR-1",
    "RD-1"
   ],
-  "last_seen": "2026-12-22 04:43",
+  "last_seen": "2026-12-22 12:25",
   "status": "BERTHED"
  },
  "3047159": {
@@ -1136,7 +1102,7 @@
    "KRS-01",
    "KRS-02"
   ],
-  "last_seen": "2026-12-22 04:43",
+  "last_seen": "2026-12-22 12:25",
   "status": "BERTHED"
  },
  "3047070": {
@@ -1183,7 +1149,7 @@
   "berths_seen": [
    "KS-34"
   ],
-  "last_seen": "2026-12-22 04:43",
+  "last_seen": "2026-12-22 12:25",
   "status": "BERTHED"
  },
  "3047163": {
@@ -1194,7 +1160,7 @@
   "berths_seen": [
    "VM-4"
   ],
-  "last_seen": "2026-12-22 04:43",
+  "last_seen": "2026-12-22 12:25",
   "status": "BERTHED"
  },
  "3047153": {
@@ -1229,7 +1195,7 @@
    "KS-30",
    "ZO-12"
   ],
-  "last_seen": "2026-12-22 04:43",
+  "last_seen": "2026-12-22 12:25",
   "status": "BERTHED"
  },
  "3047166": {
@@ -1242,7 +1208,52 @@
    "KRS-01",
    "MKR-2"
   ],
-  "last_seen": "2026-12-22 04:43",
+  "last_seen": "2026-12-22 12:25",
+  "status": "BERTHED"
+ },
+ "3047164": {
+  "name": "KOLLAND",
+  "imo": "1049223",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "DG-55"
+  ],
+  "last_seen": "2026-12-22 12:25",
+  "status": "BERTHED"
+ },
+ "3047147": {
+  "name": "SINAR BUKITTINGGI",
+  "imo": "9942299",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "ZO-01"
+  ],
+  "last_seen": "2026-12-22 12:25",
+  "status": "BERTHED"
+ },
+ "3047170": {
+  "name": "LAPPLAND",
+  "imo": "9505132",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "JM-22"
+  ],
+  "last_seen": "2026-12-22 12:25",
+  "status": "BERTHED"
+ },
+ "3047066": {
+  "name": "X-PRESS GODAVARI",
+  "imo": "9353735",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "EO-15",
+   "KS-32"
+  ],
+  "last_seen": "2026-12-22 12:25",
   "status": "BERTHED"
  }
 }

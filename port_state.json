@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-22 12:25",
+  "last_seen": "2026-12-22 19:59",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-12-22 12:25",
+  "last_seen": "2026-12-22 19:59",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-22 12:25",
+  "last_seen": "2026-12-22 19:59",
   "status": "BERTHED"
  },
  "3046742": {
@@ -62,7 +62,7 @@
    "KRS-02",
    "PD-75"
   ],
-  "last_seen": "2026-12-22 12:25",
+  "last_seen": "2026-12-22 19:59",
   "status": "BERTHED"
  },
  "3046964": {
@@ -146,28 +146,6 @@
   "last_seen": "2026-12-09 04:42",
   "status": "BERTHED"
  },
- "3047024": {
-  "name": "MSC MANDY III",
-  "imo": "8918966",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KS-34"
-  ],
-  "last_seen": "2026-12-08 18:50",
-  "status": "BERTHED"
- },
- "3047030": {
-  "name": "TARZAN",
-  "imo": "9128336",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "VM-4"
-  ],
-  "last_seen": "2026-12-08 18:50",
-  "status": "BERTHED"
- },
  "3047028": {
   "name": "CS HAMBURG",
   "imo": "1124918",
@@ -188,7 +166,7 @@
    "DG-20",
    "PD-75"
   ],
-  "last_seen": "2026-12-22 12:25",
+  "last_seen": "2026-12-22 19:59",
   "status": "BERTHED"
  },
  "3047051": {
@@ -335,7 +313,7 @@
   "berths_seen": [
    "DG-19"
   ],
-  "last_seen": "2026-12-22 12:25",
+  "last_seen": "2026-12-22 19:59",
   "status": "BERTHED"
  },
  "3047058": {
@@ -678,7 +656,7 @@
   "berths_seen": [
    "MS-2"
   ],
-  "last_seen": "2026-12-22 12:25",
+  "last_seen": "2026-12-22 19:59",
   "status": "BERTHED"
  },
  "3047090": {
@@ -792,7 +770,7 @@
   "berths_seen": [
    "KR-25"
   ],
-  "last_seen": "2026-12-22 12:25",
+  "last_seen": "2026-12-22 19:59",
   "status": "BERTHED"
  },
  "3047102": {
@@ -949,7 +927,7 @@
   "berths_seen": [
    "EO-14"
   ],
-  "last_seen": "2026-12-22 12:25",
+  "last_seen": "2026-12-22 19:59",
   "status": "BERTHED"
  },
  "3047107": {
@@ -1077,7 +1055,7 @@
    "MKR-1",
    "RD-1"
   ],
-  "last_seen": "2026-12-22 12:25",
+  "last_seen": "2026-12-22 19:59",
   "status": "BERTHED"
  },
  "3047159": {
@@ -1102,7 +1080,7 @@
    "KRS-01",
    "KRS-02"
   ],
-  "last_seen": "2026-12-22 12:25",
+  "last_seen": "2026-12-22 19:59",
   "status": "BERTHED"
  },
  "3047070": {
@@ -1149,8 +1127,8 @@
   "berths_seen": [
    "KS-34"
   ],
-  "last_seen": "2026-12-22 12:25",
-  "status": "BERTHED"
+  "last_seen": "2026-12-22 19:59",
+  "status": "MOVING"
  },
  "3047163": {
   "name": "TARZAN",
@@ -1195,7 +1173,7 @@
    "KS-30",
    "ZO-12"
   ],
-  "last_seen": "2026-12-22 12:25",
+  "last_seen": "2026-12-22 19:59",
   "status": "BERTHED"
  },
  "3047166": {
@@ -1206,9 +1184,10 @@
   "berths_seen": [
    "JM-23",
    "KRS-01",
+   "KRS-02",
    "MKR-2"
   ],
-  "last_seen": "2026-12-22 12:25",
+  "last_seen": "2026-12-22 19:59",
   "status": "BERTHED"
  },
  "3047164": {
@@ -1219,7 +1198,7 @@
   "berths_seen": [
    "DG-55"
   ],
-  "last_seen": "2026-12-22 12:25",
+  "last_seen": "2026-12-22 19:59",
   "status": "BERTHED"
  },
  "3047147": {
@@ -1241,7 +1220,7 @@
   "berths_seen": [
    "JM-22"
   ],
-  "last_seen": "2026-12-22 12:25",
+  "last_seen": "2026-12-22 19:59",
   "status": "BERTHED"
  },
  "3047066": {
@@ -1253,7 +1232,51 @@
    "EO-15",
    "KS-32"
   ],
-  "last_seen": "2026-12-22 12:25",
+  "last_seen": "2026-12-22 19:59",
+  "status": "MOVING"
+ },
+ "3047149": {
+  "name": "OCEAN7 CARLOTTA",
+  "imo": "9810343",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "EO-07"
+  ],
+  "last_seen": "2026-12-22 19:59",
+  "status": "BERTHED"
+ },
+ "3047171": {
+  "name": "HIIUMAA",
+  "imo": "9973286",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "ZO-07"
+  ],
+  "last_seen": "2026-12-22 19:59",
+  "status": "BERTHED"
+ },
+ "3047173": {
+  "name": "KETTER",
+  "imo": "9195860",
+  "flagged_repair": true,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KRS-01"
+  ],
+  "last_seen": "2026-12-22 19:59",
+  "status": "BERTHED"
+ },
+ "3047175": {
+  "name": "RIX SPRING",
+  "imo": "9137296",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "DG-56"
+  ],
+  "last_seen": "2026-12-22 19:59",
   "status": "BERTHED"
  }
 }

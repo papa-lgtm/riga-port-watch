@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-22 19:59
+# Berth codes seen — 2026-12-23 01:15
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -19,7 +19,6 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | KRS-02 | YES | HAVBRIS, LONGVIND, SCOT LEADER |
 | KS-30 |  | AMIS DOLPHIN, AQUAPISCES |
 | KS-32 |  | ELBTEAM, SONDERBORG, X-PRESS GODAVARI |
-| KS-34 |  | ANNABA |
 | MKR-1 | YES | GT DELPHIN |
 | MKR-2 | YES | SCOT LEADER |
 | MKR-3 | YES | MISJE SAKURA |
@@ -29,15 +28,17 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | PD-75 | YES | HAVBRIS, RIX WARRIOR |
 | PD-791 | YES | HEBO-P101 |
 | PD-K4 | YES | ASTRA |
+| PM-16 |  | LADY MENNA |
 | PM-19 |  | HUMBER RUNNER |
 | RD-1 |  | GT DELPHIN |
 | RKR-4 | YES | ASTRA, POSEIDON I |
 | RKR-6 | YES | HEBO-P101 |
 | RKR-7 | YES | ASTRA |
 | RKR-9 | YES | ASTRA, POSEIDON I |
+| VM-4 | YES | SCOT LEADER |
 | ZO-01 |  | CONTAINERSHIPS AURORA, ELBTEAM, ESPERANCE |
 | ZO-02 |  | IMAVERE |
-| ZO-05 |  | LONGVIKING |
+| ZO-05 |  | ESTLAND, LONGVIKING |
 | ZO-06 |  | ESTLAND |
 | ZO-07 |  | HIIUMAA, LONGVIKING |
 | ZO-12 |  | AMIS DOLPHIN, AQUAPISCES |

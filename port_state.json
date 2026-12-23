@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-23 13:36",
+  "last_seen": "2026-12-23 21:05",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-12-23 13:36",
+  "last_seen": "2026-12-23 21:05",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-23 13:36",
+  "last_seen": "2026-12-23 21:05",
   "status": "BERTHED"
  },
  "3046742": {
@@ -65,29 +65,6 @@
   "last_seen": "2026-12-23 05:24",
   "status": "BERTHED"
  },
- "3046964": {
-  "name": "GUADALUPE EXPLORER",
-  "imo": "9926934",
-  "flagged_repair": true,
-  "flagged_long_stay": true,
-  "berths_seen": [
-   "KRS-03"
-  ],
-  "last_seen": "2026-12-09 18:56",
-  "status": "BERTHED"
- },
- "3047001": {
-  "name": "CUMBRIA",
-  "imo": "9713480",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KR-25",
-   "ZO-12"
-  ],
-  "last_seen": "2026-12-09 18:56",
-  "status": "MOVING"
- },
  "3047021": {
   "name": "KLEER",
   "imo": "9393840",
@@ -98,17 +75,6 @@
    "SD-3"
   ],
   "last_seen": "2026-12-10 08:54",
-  "status": "BERTHED"
- },
- "3047029": {
-  "name": "MARIE",
-  "imo": "9252929",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "RKR-7"
-  ],
-  "last_seen": "2026-12-09 18:56",
   "status": "BERTHED"
  },
  "3047027": {
@@ -144,7 +110,7 @@
    "DG-20",
    "PD-75"
   ],
-  "last_seen": "2026-12-23 13:36",
+  "last_seen": "2026-12-23 21:05",
   "status": "BERTHED"
  },
  "3047040": {
@@ -189,17 +155,6 @@
    "PM-16"
   ],
   "last_seen": "2026-12-10 08:54",
-  "status": "BERTHED"
- },
- "3047034": {
-  "name": "LE COMMANDANT CHARCOT",
-  "imo": "9846249",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KRS-06"
-  ],
-  "last_seen": "2026-12-09 18:56",
   "status": "BERTHED"
  },
  "3047032": {
@@ -280,7 +235,7 @@
   "berths_seen": [
    "DG-19"
   ],
-  "last_seen": "2026-12-23 13:36",
+  "last_seen": "2026-12-23 21:05",
   "status": "BERTHED"
  },
  "3047058": {
@@ -623,7 +578,7 @@
   "berths_seen": [
    "MS-2"
   ],
-  "last_seen": "2026-12-23 13:36",
+  "last_seen": "2026-12-23 21:05",
   "status": "BERTHED"
  },
  "3047090": {
@@ -737,7 +692,7 @@
   "berths_seen": [
    "KR-25"
   ],
-  "last_seen": "2026-12-23 13:36",
+  "last_seen": "2026-12-23 21:05",
   "status": "BERTHED"
  },
  "3047102": {
@@ -1140,7 +1095,7 @@
    "KS-30",
    "ZO-12"
   ],
-  "last_seen": "2026-12-23 13:36",
+  "last_seen": "2026-12-23 21:05",
   "status": "BERTHED"
  },
  "3047166": {
@@ -1155,7 +1110,7 @@
    "MKR-2",
    "VM-4"
   ],
-  "last_seen": "2026-12-23 13:36",
+  "last_seen": "2026-12-23 21:05",
   "status": "BERTHED"
  },
  "3047164": {
@@ -1211,7 +1166,7 @@
   "berths_seen": [
    "EO-07"
   ],
-  "last_seen": "2026-12-23 13:36",
+  "last_seen": "2026-12-23 21:05",
   "status": "BERTHED"
  },
  "3047171": {
@@ -1234,7 +1189,7 @@
    "DG-56",
    "KRS-01"
   ],
-  "last_seen": "2026-12-23 13:36",
+  "last_seen": "2026-12-23 21:05",
   "status": "RAID"
  },
  "3047175": {
@@ -1246,7 +1201,7 @@
    "DG-55",
    "DG-56"
   ],
-  "last_seen": "2026-12-23 13:36",
+  "last_seen": "2026-12-23 21:05",
   "status": "BERTHED"
  },
  "3047208": {
@@ -1258,7 +1213,7 @@
    "ZO-05",
    "ZO-06"
   ],
-  "last_seen": "2026-12-23 13:36",
+  "last_seen": "2026-12-23 21:05",
   "status": "BERTHED"
  },
  "3047209": {
@@ -1270,6 +1225,63 @@
    "PM-19"
   ],
   "last_seen": "2026-12-23 13:36",
+  "status": "BERTHED"
+ },
+ "3047218": {
+  "name": "ELBSTROM",
+  "imo": "9369007",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "EO-14"
+  ],
+  "last_seen": "2026-12-23 21:05",
+  "status": "BERTHED"
+ },
+ "3047213": {
+  "name": "VIRUMAA",
+  "imo": "1097426",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "JM-22",
+   "JM-23"
+  ],
+  "last_seen": "2026-12-23 21:05",
+  "status": "BERTHED"
+ },
+ "3047169": {
+  "name": "GROSSE FREIHEIT",
+  "imo": "9507142",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "JM-22"
+  ],
+  "last_seen": "2026-12-23 21:05",
+  "status": "BERTHED"
+ },
+ "3047174": {
+  "name": "CONTAINERSHIPS AURORA",
+  "imo": "9814014",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "ZO-01"
+  ],
+  "last_seen": "2026-12-23 21:05",
+  "status": "BERTHED"
+ },
+ "3047214": {
+  "name": "BALTIC SKIPPER",
+  "imo": "9138185",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "DG-55A",
+   "DG-56"
+  ],
+  "last_seen": "2026-12-23 21:05",
   "status": "BERTHED"
  }
 }

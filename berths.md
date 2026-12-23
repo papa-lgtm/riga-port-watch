@@ -1,30 +1,32 @@
-# Berth codes seen — 2026-12-23 05:24
+# Berth codes seen — 2026-12-23 13:36
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
 | Berth | Treated as repair | Vessels seen there |
 |---|---|---|
 | DG-19 |  | RIX SAIL |
-| DG-20 |  | HAVBRIS, RIX WARRIOR |
-| DG-56 |  | BALTIC SKIPPER, LONGVIND, RIX SPRING |
+| DG-20 |  | RIX WARRIOR |
+| DG-55 |  | RIX SPRING |
+| DG-55A |  | BALTIC SKIPPER |
+| DG-56 |  | BALTIC SKIPPER, KETTER, LONGVIND, RIX SPRING |
 | EO-07 |  | OCEAN7 CARLOTTA |
 | EO-12 |  | HEBO-P101 |
 | EO-14 |  | ELBSTROM, SUPERNOVA B |
-| EO-15 |  | NOVA |
+| EO-15 |  | NOVA, X-PRESS GODAVARI |
 | JM-22 |  | GROSSE FREIHEIT, VIRUMAA |
-| JM-23 |  | SCOT LEADER |
+| JM-23 |  | SCOT LEADER, VIRUMAA |
 | KR-25 |  | AQUAPISCES, FEDERAL TRIDENT |
 | KRS-01 | YES | KETTER, LONGVIND, SCOT LEADER |
-| KRS-02 | YES | HAVBRIS, LONGVIND, SCOT LEADER |
+| KRS-02 | YES | LONGVIND, SCOT LEADER |
 | KS-30 |  | AMIS DOLPHIN, AQUAPISCES |
 | KS-32 |  | ELBTEAM, SONDERBORG |
 | MKR-1 | YES | GT DELPHIN |
-| MKR-2 | YES | SCOT LEADER |
+| MKR-2 | YES | MADICKEN, SCOT LEADER |
 | MKR-3 | YES | MISJE SAKURA |
 | MKR-5 | YES | ASTRA |
 | MS-2 |  | NEMEA, ROYAL STAR |
 | PD-419 | YES | ASTRA |
-| PD-75 | YES | HAVBRIS, RIX WARRIOR |
+| PD-75 | YES | RIX WARRIOR |
 | PD-791 | YES | HEBO-P101 |
 | PD-K4 | YES | ASTRA |
 | PM-16 |  | LADY MENNA |
@@ -34,6 +36,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | RKR-6 | YES | HEBO-P101 |
 | RKR-7 | YES | ASTRA |
 | RKR-9 | YES | ASTRA, POSEIDON I |
+| SD-3 |  | GT AURIGA |
 | VM-4 | YES | SCOT LEADER |
 | ZO-01 |  | CONTAINERSHIPS AURORA, ELBTEAM, ESPERANCE |
 | ZO-02 |  | IMAVERE |

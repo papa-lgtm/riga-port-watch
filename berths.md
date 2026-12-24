@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-24 01:44
+# Berth codes seen — 2026-12-24 08:19
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -22,7 +22,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | MKR-2 | YES | MADICKEN |
 | MKR-3 | YES | MISJE SAKURA |
 | MKR-5 | YES | ASTRA |
-| MS-2 |  | NEMEA, ROYAL STAR |
+| MS-2 |  | ROYAL STAR |
 | PD-419 | YES | ASTRA |
 | PD-75 | YES | RIX WARRIOR |
 | PD-791 | YES | HEBO-P101 |
@@ -35,7 +35,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | RKR-9 | YES | ASTRA, POSEIDON I |
 | SD-3 |  | GT AURIGA, WILSON SKY |
 | VM-4 | YES | KATJA |
-| ZO-01 |  | CONTAINERSHIPS AURORA, ELBTEAM, ELBWAVE, ESPERANCE |
+| ZO-01 |  | ELBTEAM, ELBWAVE, ESPERANCE |
 | ZO-02 |  | IMAVERE |
 | ZO-05 |  | LONGVIKING, MARFAAM |
 | ZO-07 |  | LONGVIKING, VARMLAND |

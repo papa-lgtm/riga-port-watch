@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-24 08:19",
+  "last_seen": "2026-12-24 16:54",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-12-24 08:19",
+  "last_seen": "2026-12-24 16:54",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-24 08:19",
+  "last_seen": "2026-12-24 16:54",
   "status": "BERTHED"
  },
  "3046742": {
@@ -63,18 +63,6 @@
    "PD-75"
   ],
   "last_seen": "2026-12-23 05:24",
-  "status": "BERTHED"
- },
- "3047021": {
-  "name": "KLEER",
-  "imo": "9393840",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "RD-3",
-   "SD-3"
-  ],
-  "last_seen": "2026-12-10 08:54",
   "status": "BERTHED"
  },
  "3047027": {
@@ -110,7 +98,7 @@
    "DG-20",
    "PD-75"
   ],
-  "last_seen": "2026-12-24 08:19",
+  "last_seen": "2026-12-24 16:54",
   "status": "BERTHED"
  },
  "3047040": {
@@ -135,28 +123,6 @@
   "last_seen": "2026-12-11 18:29",
   "status": "MOVING"
  },
- "3047044": {
-  "name": "LONGEARTH",
-  "imo": "9988114",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "MS-10"
-  ],
-  "last_seen": "2026-12-10 08:54",
-  "status": "BERTHED"
- },
- "3047043": {
-  "name": "LADY MENNA",
-  "imo": "9904340",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "PM-16"
-  ],
-  "last_seen": "2026-12-10 08:54",
-  "status": "BERTHED"
- },
  "3047032": {
   "name": "ELBWAVE",
   "imo": "9504035",
@@ -167,17 +133,6 @@
    "ZO-01"
   ],
   "last_seen": "2026-12-11 18:29",
-  "status": "BERTHED"
- },
- "3047055": {
-  "name": "POLAR ROCK",
-  "imo": "9985344",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "PM-19"
-  ],
-  "last_seen": "2026-12-10 08:54",
   "status": "BERTHED"
  },
  "3047049": {
@@ -192,17 +147,6 @@
    "SD-4"
   ],
   "last_seen": "2026-12-11 02:18",
-  "status": "BERTHED"
- },
- "3047053": {
-  "name": "ELBSTROM",
-  "imo": "9369007",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "EO-15"
-  ],
-  "last_seen": "2026-12-10 08:54",
   "status": "BERTHED"
  },
  "3047059": {
@@ -235,7 +179,7 @@
   "berths_seen": [
    "DG-19"
   ],
-  "last_seen": "2026-12-24 08:19",
+  "last_seen": "2026-12-24 16:54",
   "status": "BERTHED"
  },
  "3047058": {
@@ -692,7 +636,7 @@
   "berths_seen": [
    "KR-25"
   ],
-  "last_seen": "2026-12-24 08:19",
+  "last_seen": "2026-12-24 16:54",
   "status": "BERTHED"
  },
  "3047102": {
@@ -1095,7 +1039,7 @@
    "KS-30",
    "ZO-12"
   ],
-  "last_seen": "2026-12-24 08:19",
+  "last_seen": "2026-12-24 16:54",
   "status": "BERTHED"
  },
  "3047166": {
@@ -1166,7 +1110,7 @@
   "berths_seen": [
    "EO-07"
   ],
-  "last_seen": "2026-12-24 08:19",
+  "last_seen": "2026-12-24 16:54",
   "status": "BERTHED"
  },
  "3047171": {
@@ -1189,7 +1133,7 @@
    "DG-56",
    "KRS-01"
   ],
-  "last_seen": "2026-12-24 08:19",
+  "last_seen": "2026-12-24 16:54",
   "status": "RAID"
  },
  "3047175": {
@@ -1235,7 +1179,7 @@
   "berths_seen": [
    "EO-14"
   ],
-  "last_seen": "2026-12-24 08:19",
+  "last_seen": "2026-12-24 16:54",
   "status": "BERTHED"
  },
  "3047213": {
@@ -1247,7 +1191,7 @@
    "JM-22",
    "JM-23"
   ],
-  "last_seen": "2026-12-24 08:19",
+  "last_seen": "2026-12-24 16:54",
   "status": "BERTHED"
  },
  "3047169": {
@@ -1292,7 +1236,40 @@
   "berths_seen": [
    "MKR-2"
   ],
-  "last_seen": "2026-12-24 08:19",
+  "last_seen": "2026-12-24 16:54",
+  "status": "BERTHED"
+ },
+ "3047253": {
+  "name": "GT AURIGA",
+  "imo": "9041318",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "SD-3"
+  ],
+  "last_seen": "2026-12-24 16:54",
+  "status": "BERTHED"
+ },
+ "3047078": {
+  "name": "ROYAL STAR",
+  "imo": "9223813",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "MS-2"
+  ],
+  "last_seen": "2026-12-24 16:54",
+  "status": "BERTHED"
+ },
+ "3047172": {
+  "name": "MISJE SAKURA",
+  "imo": "1049742",
+  "flagged_repair": true,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "MKR-3"
+  ],
+  "last_seen": "2026-12-24 16:54",
   "status": "BERTHED"
  }
 }

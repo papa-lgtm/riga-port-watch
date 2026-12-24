@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-24 08:19
+# Berth codes seen — 2026-12-24 16:54
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -11,17 +11,18 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | EO-12 |  | HEBO-P101 |
 | EO-14 |  | ELBSTROM |
 | EO-15 |  | NOVA, X-PRESS GODAVARI |
-| JM-22 |  | GROSSE FREIHEIT, VIRUMAA |
+| JM-22 |  | BELFOREST, VIRUMAA |
 | JM-23 |  | VIRUMAA |
 | KR-25 |  | AQUAPISCES, FEDERAL TRIDENT |
 | KRS-01 | YES | KETTER |
 | KS-30 |  | AMIS DOLPHIN, AQUAPISCES |
-| KS-32 |  | ELBTEAM, ELBWAVE, SONDERBORG |
-| KS-34 |  | MSC ASLI II |
+| KS-32 |  | DP WORLD LIMASSOL, ELBTEAM, ELBWAVE, SONDERBORG |
+| KS-34 |  | ELBTEAM, MSC ASLI II, MSC MASHA 3 |
 | MK-4 |  | AIDAPRIMA |
 | MKR-2 | YES | MADICKEN |
 | MKR-3 | YES | MISJE SAKURA |
 | MKR-5 | YES | ASTRA |
+| MS-12 |  | LORALAND |
 | MS-2 |  | ROYAL STAR |
 | PD-419 | YES | ASTRA |
 | PD-75 | YES | RIX WARRIOR |
@@ -30,13 +31,13 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | PM-16 |  | LADY MENNA |
 | RKR-4 | YES | ASTRA, POSEIDON I |
 | RKR-6 | YES | HEBO-P101 |
-| RKR-7 | YES | ASTRA |
+| RKR-7 | YES | ASTRA, RIX GULF |
 | RKR-8 | YES | HUMBER SPRINTER |
 | RKR-9 | YES | ASTRA, POSEIDON I |
 | SD-3 |  | GT AURIGA, WILSON SKY |
 | VM-4 | YES | KATJA |
-| ZO-01 |  | ELBTEAM, ELBWAVE, ESPERANCE |
+| ZO-01 |  | CONTAINERSHIPS BOREALIS, ELBTEAM, ELBWAVE, ESPERANCE |
 | ZO-02 |  | IMAVERE |
 | ZO-05 |  | LONGVIKING, MARFAAM |
 | ZO-07 |  | LONGVIKING, VARMLAND |
-| ZO-12 |  | AMIS DOLPHIN, AQUAPISCES |
+| ZO-12 |  | AMIS DOLPHIN, AQUAPISCES, SOPHIA |

@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-25 11:08
+# Berth codes seen — 2026-12-25 18:39
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -10,11 +10,10 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | DG-56 |  | GRIFTBOR, KETTER |
 | EO-07 |  | OCEAN7 CARLOTTA |
 | EO-12 |  | HEBO-P101 |
-| EO-14 |  | ELBSTROM |
 | EO-15 |  | X-PRESS GODAVARI |
 | JM-22 |  | BELFOREST |
 | JM-29 |  | BALTIC EXPRESS |
-| KR-25 |  | AQUAPISCES, FEDERAL TRIDENT |
+| KR-25 |  | AQUAPISCES, FEDERAL TRIDENT, TRENT NAVIGATOR |
 | KRS-01 | YES | KETTER |
 | KS-30 |  | AMIS DOLPHIN, AQUAPISCES |
 | KS-32 |  | DP WORLD LIMASSOL, ELBTEAM, ELBWAVE, SONDERBORG |
@@ -30,10 +29,11 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | PD-791 | YES | HEBO-P101 |
 | PD-K4 | YES | ASTRA |
 | PM-16 |  | LADY MENNA |
+| RD-3 |  | THESEUS |
 | RKR-4 | YES | ASTRA, POSEIDON I |
 | RKR-6 | YES | HEBO-P101 |
 | RKR-7 | YES | ASTRA, RIX GULF |
-| RKR-8 | YES | HUMBER SPRINTER |
+| RKR-8 | YES | HUMBER SPRINTER, THESEUS |
 | RKR-9 | YES | ASTRA, POSEIDON I |
 | SD-3 |  | GT AURIGA, WILSON SKY |
 | SD-4 |  | BALTIC EXPRESS |

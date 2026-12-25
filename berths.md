@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-25 03:25
+# Berth codes seen — 2026-12-25 11:08
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -11,8 +11,9 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | EO-07 |  | OCEAN7 CARLOTTA |
 | EO-12 |  | HEBO-P101 |
 | EO-14 |  | ELBSTROM |
-| EO-15 |  | NOVA, X-PRESS GODAVARI |
+| EO-15 |  | X-PRESS GODAVARI |
 | JM-22 |  | BELFOREST |
+| JM-29 |  | BALTIC EXPRESS |
 | KR-25 |  | AQUAPISCES, FEDERAL TRIDENT |
 | KRS-01 | YES | KETTER |
 | KS-30 |  | AMIS DOLPHIN, AQUAPISCES |
@@ -35,9 +36,10 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | RKR-8 | YES | HUMBER SPRINTER |
 | RKR-9 | YES | ASTRA, POSEIDON I |
 | SD-3 |  | GT AURIGA, WILSON SKY |
+| SD-4 |  | BALTIC EXPRESS |
 | VM-4 | YES | KATJA |
 | ZO-01 |  | CONTAINERSHIPS BOREALIS, ELBTEAM, ELBWAVE, ESPERANCE |
 | ZO-02 |  | IMAVERE |
-| ZO-05 |  | LONGVIKING, MARFAAM |
+| ZO-05 |  | HELME, LONGVIKING, MARFAAM |
 | ZO-07 |  | LONGVIKING, VARMLAND |
 | ZO-12 |  | AMIS DOLPHIN, AQUAPISCES, SOPHIA |

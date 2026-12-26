@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-26 18:29
+# Berth codes seen — 2026-12-26 22:57
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -40,7 +40,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | VM-4 | YES | ECO TITAN, KATJA |
 | ZO-01 |  | CONTAINERSHIPS BOREALIS, ESPERANCE |
 | ZO-02 |  | IMAVERE |
-| ZO-05 |  | HELME, MARFAAM |
+| ZO-05 |  | HELME, LAUNKALNE, MARFAAM |
 | ZO-07 |  | VARMLAND |
 | ZO-12 |  | AMIS DOLPHIN, AQUAPISCES |
 | ZO-18 |  | STEN BERGEN |

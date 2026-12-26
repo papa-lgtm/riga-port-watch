@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-25 23:58
+# Berth codes seen — 2026-12-26 04:23
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -13,7 +13,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | EO-15 |  | X-PRESS GODAVARI |
 | JM-22 |  | BELFOREST |
 | JM-29 |  | BALTIC EXPRESS |
-| KR-25 |  | AQUAPISCES, FEDERAL TRIDENT, TRENT NAVIGATOR |
+| KR-25 |  | AQUAPISCES, TRENT NAVIGATOR |
 | KS-30 |  | AMIS DOLPHIN, AQUAPISCES |
 | KS-32 |  | DP WORLD LIMASSOL, ELBTEAM, SONDERBORG |
 | KS-34 |  | ELBTEAM, MSC ASLI II, MSC MASHA 3 |
@@ -39,6 +39,6 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | VM-4 | YES | KATJA |
 | ZO-01 |  | CONTAINERSHIPS BOREALIS, ELBTEAM, ESPERANCE |
 | ZO-02 |  | IMAVERE |
-| ZO-05 |  | HELME, LONGVIKING, MARFAAM |
-| ZO-07 |  | LONGVIKING, VARMLAND |
+| ZO-05 |  | HELME, MARFAAM |
+| ZO-07 |  | VARMLAND |
 | ZO-12 |  | AMIS DOLPHIN, AQUAPISCES, SOPHIA |

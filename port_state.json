@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-26 04:23",
+  "last_seen": "2026-12-26 12:14",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-12-26 04:23",
+  "last_seen": "2026-12-26 12:14",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-26 04:23",
+  "last_seen": "2026-12-26 12:14",
   "status": "BERTHED"
  },
  "3046742": {
@@ -65,18 +65,6 @@
   "last_seen": "2026-12-23 05:24",
   "status": "BERTHED"
  },
- "3047027": {
-  "name": "VALDAY",
-  "imo": "9142576",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "EO-10",
-   "JM-29"
-  ],
-  "last_seen": "2026-12-12 10:48",
-  "status": "BERTHED"
- },
  "3047022": {
   "name": "NORSE ALTAMIRA",
   "imo": "9943566",
@@ -98,7 +86,7 @@
    "DG-20",
    "PD-75"
   ],
-  "last_seen": "2026-12-26 04:23",
+  "last_seen": "2026-12-26 12:14",
   "status": "BERTHED"
  },
  "3047056": {
@@ -109,7 +97,7 @@
   "berths_seen": [
    "DG-19"
   ],
-  "last_seen": "2026-12-26 04:23",
+  "last_seen": "2026-12-26 12:14",
   "status": "BERTHED"
  },
  "3047058": {
@@ -181,18 +169,6 @@
   ],
   "last_seen": "2026-12-14 07:42",
   "status": "BERTHED"
- },
- "3047045": {
-  "name": "AILA",
-  "imo": "9354337",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KS-34",
-   "ZO-01"
-  ],
-  "last_seen": "2026-12-12 10:48",
-  "status": "MOVING"
  },
  "3047046": {
   "name": "CMA CGM VISBY",
@@ -936,7 +912,7 @@
    "KS-30",
    "ZO-12"
   ],
-  "last_seen": "2026-12-26 04:23",
+  "last_seen": "2026-12-26 12:14",
   "status": "BERTHED"
  },
  "3047166": {
@@ -1007,7 +983,7 @@
   "berths_seen": [
    "EO-07"
   ],
-  "last_seen": "2026-12-26 04:23",
+  "last_seen": "2026-12-26 12:14",
   "status": "BERTHED"
  },
  "3047171": {
@@ -1133,7 +1109,7 @@
   "berths_seen": [
    "MKR-2"
   ],
-  "last_seen": "2026-12-26 04:23",
+  "last_seen": "2026-12-26 12:14",
   "status": "BERTHED"
  },
  "3047253": {
@@ -1144,7 +1120,7 @@
   "berths_seen": [
    "SD-3"
   ],
-  "last_seen": "2026-12-26 04:23",
+  "last_seen": "2026-12-26 12:14",
   "status": "BERTHED"
  },
  "3047078": {
@@ -1155,7 +1131,7 @@
   "berths_seen": [
    "MS-2"
   ],
-  "last_seen": "2026-12-26 04:23",
+  "last_seen": "2026-12-26 12:14",
   "status": "BERTHED"
  },
  "3047172": {
@@ -1166,7 +1142,7 @@
   "berths_seen": [
    "MKR-3"
   ],
-  "last_seen": "2026-12-26 04:23",
+  "last_seen": "2026-12-26 12:14",
   "status": "BERTHED"
  },
  "3047167": {
@@ -1211,7 +1187,7 @@
   "berths_seen": [
    "MS-12"
   ],
-  "last_seen": "2026-12-26 04:23",
+  "last_seen": "2026-12-26 12:14",
   "status": "BERTHED"
  },
  "3047260": {
@@ -1222,7 +1198,7 @@
   "berths_seen": [
    "MK-4"
   ],
-  "last_seen": "2026-12-26 04:23",
+  "last_seen": "2026-12-26 12:14",
   "status": "BERTHED"
  },
  "3047210": {
@@ -1235,7 +1211,7 @@
    "KS-34",
    "ZO-01"
   ],
-  "last_seen": "2026-12-26 04:23",
+  "last_seen": "2026-12-26 12:14",
   "status": "BERTHED"
  },
  "3047216": {
@@ -1258,7 +1234,7 @@
   "berths_seen": [
    "DG-56"
   ],
-  "last_seen": "2026-12-26 04:23",
+  "last_seen": "2026-12-26 12:14",
   "status": "BERTHED"
  },
  "3047269": {
@@ -1269,7 +1245,7 @@
   "berths_seen": [
    "DG-55"
   ],
-  "last_seen": "2026-12-26 04:23",
+  "last_seen": "2026-12-26 12:14",
   "status": "BERTHED"
  },
  "3047219": {
@@ -1280,7 +1256,7 @@
   "berths_seen": [
    "ZO-02"
   ],
-  "last_seen": "2026-12-26 04:23",
+  "last_seen": "2026-12-26 12:14",
   "status": "BERTHED"
  },
  "3047265": {
@@ -1291,7 +1267,7 @@
   "berths_seen": [
    "KS-34"
   ],
-  "last_seen": "2026-12-26 04:23",
+  "last_seen": "2026-12-26 12:14",
   "status": "BERTHED"
  },
  "3047168": {
@@ -1302,7 +1278,40 @@
   "berths_seen": [
    "KS-32"
   ],
-  "last_seen": "2026-12-26 04:23",
+  "last_seen": "2026-12-26 12:14",
+  "status": "BERTHED"
+ },
+ "3047270": {
+  "name": "HELME",
+  "imo": "9504140",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "ZO-05"
+  ],
+  "last_seen": "2026-12-26 12:14",
+  "status": "BERTHED"
+ },
+ "3047268": {
+  "name": "BELFOREST",
+  "imo": "9698185",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "JM-22"
+  ],
+  "last_seen": "2026-12-26 12:14",
+  "status": "BERTHED"
+ },
+ "3047273": {
+  "name": "TRENT NAVIGATOR",
+  "imo": "9631369",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KR-25"
+  ],
+  "last_seen": "2026-12-26 12:14",
   "status": "BERTHED"
  }
 }

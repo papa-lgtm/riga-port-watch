@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-26 04:23
+# Berth codes seen — 2026-12-26 12:14
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -6,7 +6,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 |---|---|---|
 | DG-19 |  | RIX SAIL |
 | DG-20 |  | RIX WARRIOR |
-| DG-55 |  | PONEM |
+| DG-55 |  | DELAMAR, PONEM |
 | DG-56 |  | GRIFTBOR |
 | EO-07 |  | OCEAN7 CARLOTTA |
 | EO-12 |  | HEBO-P101 |
@@ -15,7 +15,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | JM-29 |  | BALTIC EXPRESS |
 | KR-25 |  | AQUAPISCES, TRENT NAVIGATOR |
 | KS-30 |  | AMIS DOLPHIN, AQUAPISCES |
-| KS-32 |  | DP WORLD LIMASSOL, ELBTEAM, SONDERBORG |
+| KS-32 |  | DP WORLD LIMASSOL, SONDERBORG |
 | KS-34 |  | ELBTEAM, MSC ASLI II, MSC MASHA 3 |
 | MK-4 |  | AIDAPRIMA |
 | MKR-2 | YES | MADICKEN |
@@ -36,9 +36,10 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | RKR-9 | YES | ASTRA, POSEIDON I |
 | SD-3 |  | GT AURIGA, WILSON SKY |
 | SD-4 |  | BALTIC EXPRESS |
-| VM-4 | YES | KATJA |
+| VM-4 | YES | ECO TITAN, KATJA |
 | ZO-01 |  | CONTAINERSHIPS BOREALIS, ELBTEAM, ESPERANCE |
 | ZO-02 |  | IMAVERE |
 | ZO-05 |  | HELME, MARFAAM |
 | ZO-07 |  | VARMLAND |
-| ZO-12 |  | AMIS DOLPHIN, AQUAPISCES, SOPHIA |
+| ZO-12 |  | AMIS DOLPHIN, AQUAPISCES |
+| ZO-18 |  | STEN BERGEN |

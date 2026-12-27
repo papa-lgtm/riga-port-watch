@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-27 02:54",
+  "last_seen": "2026-12-27 09:21",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-12-27 02:54",
+  "last_seen": "2026-12-27 09:21",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-27 02:54",
+  "last_seen": "2026-12-27 09:21",
   "status": "BERTHED"
  },
  "3046742": {
@@ -86,7 +86,7 @@
    "DG-20",
    "PD-75"
   ],
-  "last_seen": "2026-12-27 02:54",
+  "last_seen": "2026-12-27 09:21",
   "status": "BERTHED"
  },
  "3047056": {
@@ -97,19 +97,7 @@
   "berths_seen": [
    "DG-19"
   ],
-  "last_seen": "2026-12-27 02:54",
-  "status": "BERTHED"
- },
- "3047058": {
-  "name": "NOREN",
-  "imo": "9968255",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "PM-16",
-   "RD-3"
-  ],
-  "last_seen": "2026-12-13 03:15",
+  "last_seen": "2026-12-27 09:21",
   "status": "BERTHED"
  },
  "3047057": {
@@ -124,18 +112,6 @@
   "last_seen": "2026-12-14 07:42",
   "status": "BERTHED"
  },
- "3047060": {
-  "name": "BENABELL G",
-  "imo": "9864772",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KRS-01",
-   "VM-4"
-  ],
-  "last_seen": "2026-12-13 03:15",
-  "status": "BERTHED"
- },
  "3047052": {
   "name": "JOHANNA G",
   "imo": "9285940",
@@ -145,17 +121,6 @@
    "ZO-12"
   ],
   "last_seen": "2026-12-18 15:58",
-  "status": "BERTHED"
- },
- "3047067": {
-  "name": "JAMTLAND",
-  "imo": "9277319",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "JM-22"
-  ],
-  "last_seen": "2026-12-13 03:15",
   "status": "BERTHED"
  },
  "3047064": {
@@ -168,17 +133,6 @@
    "MKR-2"
   ],
   "last_seen": "2026-12-14 07:42",
-  "status": "BERTHED"
- },
- "3047046": {
-  "name": "CMA CGM VISBY",
-  "imo": "9961324",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "ZO-02"
-  ],
-  "last_seen": "2026-12-13 03:15",
   "status": "BERTHED"
  },
  "3047042": {
@@ -912,7 +866,7 @@
    "KS-30",
    "ZO-12"
   ],
-  "last_seen": "2026-12-27 02:54",
+  "last_seen": "2026-12-27 09:21",
   "status": "BERTHED"
  },
  "3047166": {
@@ -983,7 +937,7 @@
   "berths_seen": [
    "EO-07"
   ],
-  "last_seen": "2026-12-27 02:54",
+  "last_seen": "2026-12-27 09:21",
   "status": "BERTHED"
  },
  "3047171": {
@@ -1109,7 +1063,7 @@
   "berths_seen": [
    "MKR-2"
   ],
-  "last_seen": "2026-12-27 02:54",
+  "last_seen": "2026-12-27 09:21",
   "status": "BERTHED"
  },
  "3047253": {
@@ -1131,7 +1085,7 @@
   "berths_seen": [
    "MS-2"
   ],
-  "last_seen": "2026-12-27 02:54",
+  "last_seen": "2026-12-27 09:21",
   "status": "BERTHED"
  },
  "3047172": {
@@ -1142,7 +1096,7 @@
   "berths_seen": [
    "MKR-3"
   ],
-  "last_seen": "2026-12-27 02:54",
+  "last_seen": "2026-12-27 09:21",
   "status": "BERTHED"
  },
  "3047167": {
@@ -1187,7 +1141,7 @@
   "berths_seen": [
    "MS-12"
   ],
-  "last_seen": "2026-12-27 02:54",
+  "last_seen": "2026-12-27 09:21",
   "status": "BERTHED"
  },
  "3047260": {
@@ -1234,7 +1188,7 @@
   "berths_seen": [
    "DG-56"
   ],
-  "last_seen": "2026-12-27 02:54",
+  "last_seen": "2026-12-27 09:21",
   "status": "BERTHED"
  },
  "3047269": {
@@ -1245,7 +1199,7 @@
   "berths_seen": [
    "DG-55"
   ],
-  "last_seen": "2026-12-27 02:54",
+  "last_seen": "2026-12-27 09:21",
   "status": "BERTHED"
  },
  "3047219": {
@@ -1256,7 +1210,7 @@
   "berths_seen": [
    "ZO-02"
   ],
-  "last_seen": "2026-12-27 02:54",
+  "last_seen": "2026-12-27 09:21",
   "status": "BERTHED"
  },
  "3047265": {
@@ -1267,7 +1221,7 @@
   "berths_seen": [
    "KS-34"
   ],
-  "last_seen": "2026-12-27 02:54",
+  "last_seen": "2026-12-27 09:21",
   "status": "BERTHED"
  },
  "3047168": {
@@ -1278,7 +1232,7 @@
   "berths_seen": [
    "KS-32"
   ],
-  "last_seen": "2026-12-27 02:54",
+  "last_seen": "2026-12-27 09:21",
   "status": "BERTHED"
  },
  "3047270": {
@@ -1289,7 +1243,7 @@
   "berths_seen": [
    "ZO-05"
   ],
-  "last_seen": "2026-12-27 02:54",
+  "last_seen": "2026-12-27 09:21",
   "status": "BERTHED"
  },
  "3047268": {
@@ -1300,7 +1254,7 @@
   "berths_seen": [
    "JM-22"
   ],
-  "last_seen": "2026-12-27 02:54",
+  "last_seen": "2026-12-27 09:21",
   "status": "BERTHED"
  },
  "3047273": {
@@ -1322,7 +1276,7 @@
   "berths_seen": [
    "ZO-18"
   ],
-  "last_seen": "2026-12-27 02:54",
+  "last_seen": "2026-12-27 09:21",
   "status": "BERTHED"
  },
  "3047266": {
@@ -1333,7 +1287,7 @@
   "berths_seen": [
    "RKR-7"
   ],
-  "last_seen": "2026-12-27 02:54",
+  "last_seen": "2026-12-27 09:21",
   "status": "BERTHED"
  },
  "3047256": {
@@ -1344,7 +1298,7 @@
   "berths_seen": [
    "SD-3"
   ],
-  "last_seen": "2026-12-27 02:54",
+  "last_seen": "2026-12-27 09:21",
   "status": "BERTHED"
  },
  "3047257": {
@@ -1355,7 +1309,7 @@
   "berths_seen": [
    "VM-4"
   ],
-  "last_seen": "2026-12-27 02:54",
+  "last_seen": "2026-12-27 09:21",
   "status": "BERTHED"
  },
  "3047277": {
@@ -1367,7 +1321,53 @@
    "KRS-04",
    "MS-2"
   ],
-  "last_seen": "2026-12-27 02:54",
+  "last_seen": "2026-12-27 09:21",
+  "status": "BERTHED"
+ },
+ "3047250": {
+  "name": "LADY MENNA",
+  "imo": "9904340",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "PM-16",
+   "PM-19"
+  ],
+  "last_seen": "2026-12-27 09:21",
+  "status": "BERTHED"
+ },
+ "3047272": {
+  "name": "THESEUS",
+  "imo": "9199256",
+  "flagged_repair": true,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "RD-3",
+   "RKR-8"
+  ],
+  "last_seen": "2026-12-27 09:21",
+  "status": "BERTHED"
+ },
+ "3047261": {
+  "name": "VARMLAND",
+  "imo": "9191943",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "ZO-07"
+  ],
+  "last_seen": "2026-12-27 09:21",
+  "status": "BERTHED"
+ },
+ "3047211": {
+  "name": "ESPERANCE",
+  "imo": "9491484",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "ZO-01"
+  ],
+  "last_seen": "2026-12-27 09:21",
   "status": "BERTHED"
  }
 }

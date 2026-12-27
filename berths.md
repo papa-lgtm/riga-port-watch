@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-27 02:54
+# Berth codes seen — 2026-12-27 09:21
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -13,7 +13,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | EO-15 |  | X-PRESS GODAVARI |
 | JM-22 |  | BELFOREST |
 | JM-29 |  | BALTIC EXPRESS |
-| KR-25 |  | AQUAPISCES, TRENT NAVIGATOR |
+| KR-25 |  | AQUAPISCES |
 | KRS-01 | YES | NORDIC HELENA |
 | KRS-02 | YES | AMALIA |
 | KRS-04 | YES | BCH BRAMBERG |
@@ -30,6 +30,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | PD-791 | YES | HEBO-P101 |
 | PD-K4 | YES | ASTRA |
 | PM-16 |  | LADY MENNA |
+| PM-19 |  | LADY MENNA |
 | RD-3 |  | THESEUS |
 | RKR-4 | YES | ASTRA, POSEIDON I |
 | RKR-6 | YES | HEBO-P101 |

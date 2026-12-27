@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-27 17:25
+# Berth codes seen — 2026-12-27 22:43
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -11,7 +11,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | EO-07 |  | OCEAN7 CARLOTTA |
 | EO-12 |  | HEBO-P101 |
 | EO-14 |  | NIOVI.GR |
-| EO-15 |  | X-PRESS GODAVARI |
+| EO-15 |  | MIRROR, X-PRESS GODAVARI |
 | JM-22 |  | BELFOREST |
 | JM-29 |  | BALTIC EXPRESS |
 | KR-25 |  | AQUAPISCES |
@@ -41,7 +41,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | RKR-9 | YES | ASTRA, POSEIDON I |
 | SD-3 |  | WILSON SKY |
 | SD-4 |  | BALTIC EXPRESS |
-| VM-4 | YES | ECO TITAN, KATJA |
+| VM-4 | YES | ECO TITAN |
 | ZO-01 |  | AILA, CONTAINERSHIPS BOREALIS |
 | ZO-02 |  | IMAVERE |
 | ZO-03 |  | MARFAAM |

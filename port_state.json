@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-28 11:55",
+  "last_seen": "2026-12-28 22:52",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-12-28 11:55",
+  "last_seen": "2026-12-28 22:52",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-28 11:55",
+  "last_seen": "2026-12-28 22:52",
   "status": "BERTHED"
  },
  "3046742": {
@@ -86,7 +86,7 @@
    "DG-20",
    "PD-75"
   ],
-  "last_seen": "2026-12-28 11:55",
+  "last_seen": "2026-12-28 22:52",
   "status": "BERTHED"
  },
  "3047056": {
@@ -97,7 +97,7 @@
   "berths_seen": [
    "DG-19"
   ],
-  "last_seen": "2026-12-28 11:55",
+  "last_seen": "2026-12-28 22:52",
   "status": "BERTHED"
  },
  "3047052": {
@@ -776,7 +776,7 @@
    "KS-30",
    "ZO-12"
   ],
-  "last_seen": "2026-12-28 11:55",
+  "last_seen": "2026-12-28 22:52",
   "status": "BERTHED"
  },
  "3047166": {
@@ -847,7 +847,7 @@
   "berths_seen": [
    "EO-07"
   ],
-  "last_seen": "2026-12-28 11:55",
+  "last_seen": "2026-12-28 22:52",
   "status": "BERTHED"
  },
  "3047171": {
@@ -971,9 +971,10 @@
   "flagged_repair": true,
   "flagged_long_stay": false,
   "berths_seen": [
-   "MKR-2"
+   "MKR-2",
+   "ZO-07"
   ],
-  "last_seen": "2026-12-28 11:55",
+  "last_seen": "2026-12-28 22:52",
   "status": "BERTHED"
  },
  "3047253": {
@@ -995,7 +996,7 @@
   "berths_seen": [
    "MS-2"
   ],
-  "last_seen": "2026-12-28 11:55",
+  "last_seen": "2026-12-28 22:52",
   "status": "BERTHED"
  },
  "3047172": {
@@ -1006,7 +1007,7 @@
   "berths_seen": [
    "MKR-3"
   ],
-  "last_seen": "2026-12-28 11:55",
+  "last_seen": "2026-12-28 22:52",
   "status": "BERTHED"
  },
  "3047167": {
@@ -1164,7 +1165,7 @@
   "berths_seen": [
    "JM-22"
   ],
-  "last_seen": "2026-12-28 11:55",
+  "last_seen": "2026-12-28 22:52",
   "status": "BERTHED"
  },
  "3047273": {
@@ -1231,7 +1232,7 @@
    "KRS-04",
    "MS-2"
   ],
-  "last_seen": "2026-12-28 11:55",
+  "last_seen": "2026-12-28 22:52",
   "status": "BERTHED"
  },
  "3047250": {
@@ -1255,7 +1256,7 @@
    "RD-3",
    "RKR-8"
   ],
-  "last_seen": "2026-12-28 11:55",
+  "last_seen": "2026-12-28 22:52",
   "status": "BERTHED"
  },
  "3047261": {
@@ -1288,7 +1289,7 @@
   "berths_seen": [
    "KRS-02"
   ],
-  "last_seen": "2026-12-28 11:55",
+  "last_seen": "2026-12-28 22:52",
   "status": "BERTHED"
  },
  "3047251": {
@@ -1300,7 +1301,7 @@
    "ZO-03",
    "ZO-05"
   ],
-  "last_seen": "2026-12-28 11:55",
+  "last_seen": "2026-12-28 22:52",
   "status": "BERTHED"
  },
  "3047280": {
@@ -1311,7 +1312,7 @@
   "berths_seen": [
    "RKR-7"
   ],
-  "last_seen": "2026-12-28 11:55",
+  "last_seen": "2026-12-28 22:52",
   "status": "BERTHED"
  },
  "3047283": {
@@ -1322,7 +1323,7 @@
   "berths_seen": [
    "EO-14"
   ],
-  "last_seen": "2026-12-28 11:55",
+  "last_seen": "2026-12-28 22:52",
   "status": "BERTHED"
  },
  "3047271": {
@@ -1334,7 +1335,7 @@
    "JM-29",
    "SD-4"
   ],
-  "last_seen": "2026-12-28 11:55",
+  "last_seen": "2026-12-28 22:52",
   "status": "BERTHED"
  },
  "3047274": {
@@ -1345,7 +1346,7 @@
   "berths_seen": [
    "VM-4"
   ],
-  "last_seen": "2026-12-28 11:55",
+  "last_seen": "2026-12-28 22:52",
   "status": "BERTHED"
  },
  "3047048": {
@@ -1367,7 +1368,52 @@
   "berths_seen": [
    "ZO-05"
   ],
-  "last_seen": "2026-12-28 11:55",
+  "last_seen": "2026-12-28 22:52",
+  "status": "BERTHED"
+ },
+ "3047282": {
+  "name": "NORDIC HELENA",
+  "imo": "9968140",
+  "flagged_repair": true,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KRS-01"
+  ],
+  "last_seen": "2026-12-28 22:52",
+  "status": "BERTHED"
+ },
+ "3047254": {
+  "name": "MSC ASLI II",
+  "imo": "9162631",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KS-34"
+  ],
+  "last_seen": "2026-12-28 22:52",
+  "status": "BERTHED"
+ },
+ "3047276": {
+  "name": "DELAMAR",
+  "imo": "9528500",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "DG-55"
+  ],
+  "last_seen": "2026-12-28 22:52",
+  "status": "BERTHED"
+ },
+ "3047215": {
+  "name": "AMIS DOLPHIN",
+  "imo": "9636371",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KS-30",
+   "ZO-12"
+  ],
+  "last_seen": "2026-12-28 22:52",
   "status": "BERTHED"
  }
 }

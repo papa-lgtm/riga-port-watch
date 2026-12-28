@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-28 03:18",
+  "last_seen": "2026-12-28 11:55",
   "status": "BERTHED"
  },
  "3034270": {
@@ -21,7 +21,7 @@
    "RKR-4",
    "RKR-9"
   ],
-  "last_seen": "2026-12-28 03:18",
+  "last_seen": "2026-12-28 11:55",
   "status": "BERTHED"
  },
  "3032756": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-28 03:18",
+  "last_seen": "2026-12-28 11:55",
   "status": "BERTHED"
  },
  "3046742": {
@@ -86,7 +86,7 @@
    "DG-20",
    "PD-75"
   ],
-  "last_seen": "2026-12-28 03:18",
+  "last_seen": "2026-12-28 11:55",
   "status": "BERTHED"
  },
  "3047056": {
@@ -97,19 +97,7 @@
   "berths_seen": [
    "DG-19"
   ],
-  "last_seen": "2026-12-28 03:18",
-  "status": "BERTHED"
- },
- "3047057": {
-  "name": "LONGPEACE",
-  "imo": "1081013",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "JM-29",
-   "ZO-07"
-  ],
-  "last_seen": "2026-12-14 07:42",
+  "last_seen": "2026-12-28 11:55",
   "status": "BERTHED"
  },
  "3047052": {
@@ -121,62 +109,6 @@
    "ZO-12"
   ],
   "last_seen": "2026-12-18 15:58",
-  "status": "BERTHED"
- },
- "3047064": {
-  "name": "HILDA B",
-  "imo": "9466233",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "DG-55",
-   "MKR-2"
-  ],
-  "last_seen": "2026-12-14 07:42",
-  "status": "BERTHED"
- },
- "3047042": {
-  "name": "FRANCISCA",
-  "imo": "9148166",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KRS-04"
-  ],
-  "last_seen": "2026-12-14 07:42",
-  "status": "BERTHED"
- },
- "3047083": {
-  "name": "LONGEDEN",
-  "imo": "9988126",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "DG-56"
-  ],
-  "last_seen": "2026-12-14 07:42",
-  "status": "BERTHED"
- },
- "3047065": {
-  "name": "HELME",
-  "imo": "9504140",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "ZO-05"
-  ],
-  "last_seen": "2026-12-14 07:42",
-  "status": "BERTHED"
- },
- "3047080": {
-  "name": "FLEXIMAR",
-  "imo": "9956290",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "PM-19"
-  ],
-  "last_seen": "2026-12-14 07:42",
   "status": "BERTHED"
  },
  "3047077": {
@@ -202,17 +134,6 @@
    "PM-16"
   ],
   "last_seen": "2026-12-15 23:47",
-  "status": "BERTHED"
- },
- "3047082": {
-  "name": "CALAMAR",
-  "imo": "9528512",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "JM-22"
-  ],
-  "last_seen": "2026-12-14 07:42",
   "status": "BERTHED"
  },
  "3047079": {
@@ -273,17 +194,6 @@
    "MKR-1"
   ],
   "last_seen": "2026-12-15 04:03",
-  "status": "BERTHED"
- },
- "3047074": {
-  "name": "AMULETH",
-  "imo": "9778002",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "ZO-18"
-  ],
-  "last_seen": "2026-12-14 07:42",
   "status": "BERTHED"
  },
  "3047087": {
@@ -866,7 +776,7 @@
    "KS-30",
    "ZO-12"
   ],
-  "last_seen": "2026-12-28 03:18",
+  "last_seen": "2026-12-28 11:55",
   "status": "BERTHED"
  },
  "3047166": {
@@ -937,7 +847,7 @@
   "berths_seen": [
    "EO-07"
   ],
-  "last_seen": "2026-12-28 03:18",
+  "last_seen": "2026-12-28 11:55",
   "status": "BERTHED"
  },
  "3047171": {
@@ -1063,7 +973,7 @@
   "berths_seen": [
    "MKR-2"
   ],
-  "last_seen": "2026-12-28 03:18",
+  "last_seen": "2026-12-28 11:55",
   "status": "BERTHED"
  },
  "3047253": {
@@ -1085,7 +995,7 @@
   "berths_seen": [
    "MS-2"
   ],
-  "last_seen": "2026-12-28 03:18",
+  "last_seen": "2026-12-28 11:55",
   "status": "BERTHED"
  },
  "3047172": {
@@ -1096,7 +1006,7 @@
   "berths_seen": [
    "MKR-3"
   ],
-  "last_seen": "2026-12-28 03:18",
+  "last_seen": "2026-12-28 11:55",
   "status": "BERTHED"
  },
  "3047167": {
@@ -1221,8 +1131,8 @@
   "berths_seen": [
    "KS-34"
   ],
-  "last_seen": "2026-12-28 03:18",
-  "status": "BERTHED"
+  "last_seen": "2026-12-28 11:55",
+  "status": "MOVING"
  },
  "3047168": {
   "name": "DP WORLD LIMASSOL",
@@ -1254,7 +1164,7 @@
   "berths_seen": [
    "JM-22"
   ],
-  "last_seen": "2026-12-28 03:18",
+  "last_seen": "2026-12-28 11:55",
   "status": "BERTHED"
  },
  "3047273": {
@@ -1287,7 +1197,7 @@
   "berths_seen": [
    "RKR-7"
   ],
-  "last_seen": "2026-12-28 03:18",
+  "last_seen": "2026-12-28 11:55",
   "status": "BERTHED"
  },
  "3047256": {
@@ -1298,7 +1208,7 @@
   "berths_seen": [
    "SD-3"
   ],
-  "last_seen": "2026-12-28 03:18",
+  "last_seen": "2026-12-28 11:55",
   "status": "BERTHED"
  },
  "3047257": {
@@ -1321,7 +1231,7 @@
    "KRS-04",
    "MS-2"
   ],
-  "last_seen": "2026-12-28 03:18",
+  "last_seen": "2026-12-28 11:55",
   "status": "BERTHED"
  },
  "3047250": {
@@ -1345,7 +1255,7 @@
    "RD-3",
    "RKR-8"
   ],
-  "last_seen": "2026-12-28 03:18",
+  "last_seen": "2026-12-28 11:55",
   "status": "BERTHED"
  },
  "3047261": {
@@ -1378,7 +1288,7 @@
   "berths_seen": [
    "KRS-02"
   ],
-  "last_seen": "2026-12-28 03:18",
+  "last_seen": "2026-12-28 11:55",
   "status": "BERTHED"
  },
  "3047251": {
@@ -1390,7 +1300,7 @@
    "ZO-03",
    "ZO-05"
   ],
-  "last_seen": "2026-12-28 03:18",
+  "last_seen": "2026-12-28 11:55",
   "status": "BERTHED"
  },
  "3047280": {
@@ -1401,7 +1311,7 @@
   "berths_seen": [
    "RKR-7"
   ],
-  "last_seen": "2026-12-28 03:18",
+  "last_seen": "2026-12-28 11:55",
   "status": "BERTHED"
  },
  "3047283": {
@@ -1412,7 +1322,7 @@
   "berths_seen": [
    "EO-14"
   ],
-  "last_seen": "2026-12-28 03:18",
+  "last_seen": "2026-12-28 11:55",
   "status": "BERTHED"
  },
  "3047271": {
@@ -1424,7 +1334,7 @@
    "JM-29",
    "SD-4"
   ],
-  "last_seen": "2026-12-28 03:18",
+  "last_seen": "2026-12-28 11:55",
   "status": "BERTHED"
  },
  "3047274": {
@@ -1435,7 +1345,7 @@
   "berths_seen": [
    "VM-4"
   ],
-  "last_seen": "2026-12-28 03:18",
+  "last_seen": "2026-12-28 11:55",
   "status": "BERTHED"
  },
  "3047048": {
@@ -1446,7 +1356,18 @@
   "berths_seen": [
    "KS-32"
   ],
-  "last_seen": "2026-12-28 03:18",
+  "last_seen": "2026-12-28 11:55",
+  "status": "BERTHED"
+ },
+ "3047281": {
+  "name": "LAUNKALNE",
+  "imo": "9504114",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "ZO-05"
+  ],
+  "last_seen": "2026-12-28 11:55",
   "status": "BERTHED"
  }
 }

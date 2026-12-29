@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-28 22:52
+# Berth codes seen — 2026-12-29 05:45
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -16,7 +16,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | JM-29 |  | BALTIC EXPRESS |
 | KR-25 |  | AQUAPISCES, ARETI.GR |
 | KRS-01 | YES | NORDIC HELENA |
-| KRS-02 | YES | AMALIA, BERING |
+| KRS-02 | YES | BERING |
 | KRS-04 | YES | BCH BRAMBERG |
 | KS-30 |  | AMIS DOLPHIN, AQUAPISCES |
 | KS-32 |  | AILA |

@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-30 11:29",
+  "last_seen": "2026-12-30 19:44",
   "status": "BERTHED"
  },
  "3034270": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-30 11:29",
+  "last_seen": "2026-12-30 19:44",
   "status": "BERTHED"
  },
  "3046742": {
@@ -86,7 +86,7 @@
    "DG-20",
    "PD-75"
   ],
-  "last_seen": "2026-12-30 11:29",
+  "last_seen": "2026-12-30 19:44",
   "status": "BERTHED"
  },
  "3047056": {
@@ -98,7 +98,7 @@
    "DG-19",
    "PD-75"
   ],
-  "last_seen": "2026-12-30 11:29",
+  "last_seen": "2026-12-30 19:44",
   "status": "BERTHED"
  },
  "3047052": {
@@ -123,17 +123,6 @@
    "ZO-10"
   ],
   "last_seen": "2026-12-18 15:58",
-  "status": "BERTHED"
- },
- "3047041": {
-  "name": "JUDITH",
-  "imo": "9359260",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KS-32"
-  ],
-  "last_seen": "2026-12-16 11:52",
   "status": "BERTHED"
  },
  "3047063": {
@@ -190,17 +179,6 @@
    "MS-2"
   ],
   "last_seen": "2026-12-24 01:44",
-  "status": "BERTHED"
- },
- "3047090": {
-  "name": "CS HAMBURG",
-  "imo": "1124918",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "JM-22"
-  ],
-  "last_seen": "2026-12-16 11:52",
   "status": "BERTHED"
  },
  "3047096": {
@@ -706,7 +684,7 @@
    "KS-30",
    "ZO-12"
   ],
-  "last_seen": "2026-12-30 11:29",
+  "last_seen": "2026-12-30 19:44",
   "status": "BERTHED"
  },
  "3047166": {
@@ -777,7 +755,7 @@
   "berths_seen": [
    "EO-07"
   ],
-  "last_seen": "2026-12-30 11:29",
+  "last_seen": "2026-12-30 19:44",
   "status": "BERTHED"
  },
  "3047171": {
@@ -938,7 +916,7 @@
    "MKR-3",
    "MS-12"
   ],
-  "last_seen": "2026-12-30 11:29",
+  "last_seen": "2026-12-30 19:44",
   "status": "BERTHED"
  },
  "3047167": {
@@ -1096,7 +1074,7 @@
   "berths_seen": [
    "JM-22"
   ],
-  "last_seen": "2026-12-30 11:29",
+  "last_seen": "2026-12-30 19:44",
   "status": "BERTHED"
  },
  "3047273": {
@@ -1163,7 +1141,7 @@
    "KRS-04",
    "MS-2"
   ],
-  "last_seen": "2026-12-30 11:29",
+  "last_seen": "2026-12-30 19:44",
   "status": "BERTHED"
  },
  "3047250": {
@@ -1312,7 +1290,7 @@
    "MKR-5",
    "PD-MTW"
   ],
-  "last_seen": "2026-12-30 11:29",
+  "last_seen": "2026-12-30 19:44",
   "status": "BERTHED"
  },
  "3047254": {
@@ -1346,7 +1324,7 @@
    "KS-30",
    "ZO-12"
   ],
-  "last_seen": "2026-12-30 11:29",
+  "last_seen": "2026-12-30 19:44",
   "status": "BERTHED"
  },
  "3047287": {
@@ -1402,7 +1380,7 @@
   "berths_seen": [
    "PM-21"
   ],
-  "last_seen": "2026-12-30 11:29",
+  "last_seen": "2026-12-30 19:44",
   "status": "BERTHED"
  },
  "3047258": {
@@ -1415,7 +1393,7 @@
    "MKR-1",
    "RKR-8"
   ],
-  "last_seen": "2026-12-30 11:29",
+  "last_seen": "2026-12-30 19:44",
   "status": "BERTHED"
  },
  "3047294": {
@@ -1437,7 +1415,41 @@
   "berths_seen": [
    "DG-56"
   ],
-  "last_seen": "2026-12-30 11:29",
+  "last_seen": "2026-12-30 19:44",
+  "status": "BERTHED"
+ },
+ "3047296": {
+  "name": "SAMSKIP EXPRESS",
+  "imo": "9323479",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "EO-15"
+  ],
+  "last_seen": "2026-12-30 19:44",
+  "status": "BERTHED"
+ },
+ "3047264": {
+  "name": "CONTAINERSHIPS BOREALIS",
+  "imo": "9866249",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "ZO-01"
+  ],
+  "last_seen": "2026-12-30 19:44",
+  "status": "BERTHED"
+ },
+ "3047291": {
+  "name": "MSC ZLATA R.",
+  "imo": "9227314",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "KS-33",
+   "KS-34"
+  ],
+  "last_seen": "2026-12-30 19:44",
   "status": "BERTHED"
  }
 }

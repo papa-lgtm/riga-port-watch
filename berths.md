@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-29 22:50
+# Berth codes seen — 2026-12-30 03:54
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -19,12 +19,12 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | KRS-04 | YES | BCH BRAMBERG |
 | KS-30 |  | AMIS DOLPHIN, AQUAPISCES |
 | KS-32 |  | AILA, ELBINSEL, SONDERBORG |
-| KS-34 |  | MSC ASLI II, MSC ZLATA R. |
-| MKR-1 | YES | JOMI |
-| MKR-2 | YES | MADICKEN |
+| KS-34 |  | MSC ZLATA R. |
+| MKR-1 | YES | HUMBER SPRINTER, JOMI |
 | MKR-3 | YES | MISJE SAKURA |
 | MKR-5 | YES | ASTRA |
-| MS-2 |  | BCH BRAMBERG, ROYAL STAR |
+| MS-12 |  | MISJE SAKURA |
+| MS-2 |  | BCH BRAMBERG |
 | PD-419 | YES | ASTRA |
 | PD-75 | YES | RIX SAIL, RIX WARRIOR |
 | PD-791 | YES | HEBO-P101 |
@@ -35,8 +35,6 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | RKR-7 | YES | ASTRA |
 | RKR-8 | YES | HUMBER SPRINTER |
 | RKR-9 | YES | ASTRA, POSEIDON I |
-| VM-4 | YES | ECO TITAN |
 | ZO-01 |  | AILA, CONTAINERSHIPS BOREALIS, LANGENESS, MIRROR |
 | ZO-05 |  | LAUNKALNE |
-| ZO-07 |  | MADICKEN |
 | ZO-12 |  | AMIS DOLPHIN, AQUAPISCES |

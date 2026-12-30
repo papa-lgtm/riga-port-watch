@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-30 19:44
+# Berth codes seen — 2026-12-31 01:43
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -12,13 +12,14 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | EO-15 |  | SAMSKIP EXPRESS |
 | JM-22 |  | BELFOREST |
 | KR-25 |  | AQUAPISCES, ARETI.GR |
-| KRS-01 | YES | HUMBER SPRINTER, NORDIC HELENA |
+| KRS-01 | YES | HUMBER SPRINTER, NORDIC HELENA, WESTBORG |
 | KRS-04 | YES | BCH BRAMBERG |
 | KS-30 |  | AMIS DOLPHIN, AQUAPISCES |
 | KS-32 |  | AILA, SONDERBORG |
 | KS-33 |  | MSC ZLATA R. |
 | KS-34 |  | MSC ZLATA R. |
 | MKR-1 | YES | HUMBER SPRINTER, JOMI |
+| MKR-2 | YES | SCOT ISLES |
 | MKR-3 | YES | MISJE SAKURA |
 | MKR-5 | YES | ASTRA, NORDIC HELENA |
 | MS-12 |  | MISJE SAKURA |
@@ -28,7 +29,6 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | PD-791 | YES | HEBO-P101 |
 | PD-K4 | YES | ASTRA |
 | PD-MTW | YES | NORDIC HELENA |
-| PM-21 |  | LONGVANN |
 | RKR-4 | YES | ASTRA |
 | RKR-6 | YES | HEBO-P101 |
 | RKR-7 | YES | ASTRA |

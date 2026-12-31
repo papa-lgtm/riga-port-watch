@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-31 08:43
+# Berth codes seen — 2026-12-31 17:24
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -9,20 +9,20 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | DG-56 |  | ASTRAMAR |
 | EO-07 |  | OCEAN7 CARLOTTA |
 | EO-12 |  | HEBO-P101 |
-| EO-15 |  | SAMSKIP EXPRESS |
 | JM-22 |  | BELFOREST |
 | KR-25 |  | AQUAPISCES, ARETI.GR |
 | KRS-01 | YES | NORDIC HELENA, WESTBORG |
 | KRS-04 | YES | BCH BRAMBERG |
 | KS-30 |  | AMIS DOLPHIN, AQUAPISCES |
-| KS-32 |  | AILA, SONDERBORG |
+| KS-32 |  | AILA, ELBWIND, SONDERBORG |
 | KS-33 |  | MSC ZLATA R. |
 | KS-34 |  | MSC ZLATA R. |
 | MKR-1 | YES | JOMI |
 | MKR-2 | YES | SCOT ISLES |
 | MKR-3 | YES | MISJE SAKURA |
 | MKR-5 | YES | ASTRA, NORDIC HELENA |
-| MS-12 |  | MISJE SAKURA |
+| MS-10 |  | ARKLOW GLEN |
+| MS-12 |  | ARKLOW GLEN, MISJE SAKURA |
 | MS-2 |  | BCH BRAMBERG |
 | PD-419 | YES | ASTRA |
 | PD-75 | YES | RIX SAIL, RIX WARRIOR |
@@ -34,4 +34,6 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | RKR-7 | YES | ASTRA |
 | RKR-9 | YES | ASTRA |
 | ZO-01 |  | AILA, LANGENESS |
+| ZO-05 |  | LONGVIKING |
+| ZO-06 |  | AMADEUS GOLD |
 | ZO-12 |  | AMIS DOLPHIN, AQUAPISCES |

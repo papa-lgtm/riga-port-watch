@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-31 17:24",
+  "last_seen": "2026-12-31 23:55",
   "status": "BERTHED"
  },
  "3034270": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-31 17:24",
+  "last_seen": "2026-12-31 23:55",
   "status": "BERTHED"
  },
  "3046742": {
@@ -74,7 +74,7 @@
    "DG-20",
    "PD-75"
   ],
-  "last_seen": "2026-12-31 17:24",
+  "last_seen": "2026-12-31 23:55",
   "status": "BERTHED"
  },
  "3047056": {
@@ -86,7 +86,7 @@
    "DG-19",
    "PD-75"
   ],
-  "last_seen": "2026-12-31 17:24",
+  "last_seen": "2026-12-31 23:55",
   "status": "BERTHED"
  },
  "3047052": {
@@ -111,18 +111,6 @@
    "ZO-10"
   ],
   "last_seen": "2026-12-18 15:58",
-  "status": "BERTHED"
- },
- "3047063": {
-  "name": "CELINA",
-  "imo": "9019200",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KR-25",
-   "RKR-7"
-  ],
-  "last_seen": "2026-12-17 17:51",
   "status": "BERTHED"
  },
  "3047084": {
@@ -182,17 +170,6 @@
    "KS-32"
   ],
   "last_seen": "2026-12-18 08:42",
-  "status": "BERTHED"
- },
- "3047073": {
-  "name": "ROSEBURG",
-  "imo": "8817370",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "ZO-05"
-  ],
-  "last_seen": "2026-12-17 22:37",
   "status": "BERTHED"
  },
  "3047093": {
@@ -600,13 +577,13 @@
   "name": "AQUAPISCES",
   "imo": "9757022",
   "flagged_repair": false,
-  "flagged_long_stay": false,
+  "flagged_long_stay": true,
   "berths_seen": [
    "KR-25",
    "KS-30",
    "ZO-12"
   ],
-  "last_seen": "2026-12-31 17:24",
+  "last_seen": "2026-12-31 23:55",
   "status": "BERTHED"
  },
  "3047166": {
@@ -677,7 +654,7 @@
   "berths_seen": [
    "EO-07"
   ],
-  "last_seen": "2026-12-31 17:24",
+  "last_seen": "2026-12-31 23:55",
   "status": "BERTHED"
  },
  "3047171": {
@@ -838,7 +815,7 @@
    "MKR-3",
    "MS-12"
   ],
-  "last_seen": "2026-12-31 17:24",
+  "last_seen": "2026-12-31 23:55",
   "status": "BERTHED"
  },
  "3047167": {
@@ -1063,7 +1040,7 @@
    "KRS-04",
    "MS-2"
   ],
-  "last_seen": "2026-12-31 17:24",
+  "last_seen": "2026-12-31 23:55",
   "status": "BERTHED"
  },
  "3047250": {
@@ -1212,7 +1189,7 @@
    "MKR-5",
    "PD-MTW"
   ],
-  "last_seen": "2026-12-31 17:24",
+  "last_seen": "2026-12-31 23:55",
   "status": "BERTHED"
  },
  "3047254": {
@@ -1246,7 +1223,7 @@
    "KS-30",
    "ZO-12"
   ],
-  "last_seen": "2026-12-31 17:24",
+  "last_seen": "2026-12-31 23:55",
   "status": "BERTHED"
  },
  "3047287": {
@@ -1337,7 +1314,7 @@
   "berths_seen": [
    "DG-56"
   ],
-  "last_seen": "2026-12-31 17:24",
+  "last_seen": "2026-12-31 23:55",
   "status": "BERTHED"
  },
  "3047296": {
@@ -1371,7 +1348,7 @@
    "KS-33",
    "KS-34"
   ],
-  "last_seen": "2026-12-31 17:24",
+  "last_seen": "2026-12-31 23:55",
   "status": "BERTHED"
  },
  "3047301": {
@@ -1382,7 +1359,7 @@
   "berths_seen": [
    "MKR-2"
   ],
-  "last_seen": "2026-12-31 17:24",
+  "last_seen": "2026-12-31 23:55",
   "status": "BERTHED"
  },
  "3047259": {
@@ -1393,7 +1370,7 @@
   "berths_seen": [
    "MKR-1"
   ],
-  "last_seen": "2026-12-31 17:24",
+  "last_seen": "2026-12-31 23:55",
   "status": "BERTHED"
  },
  "3047302": {
@@ -1404,7 +1381,18 @@
   "berths_seen": [
    "KRS-01"
   ],
-  "last_seen": "2026-12-31 17:24",
+  "last_seen": "2026-12-31 23:55",
+  "status": "BERTHED"
+ },
+ "3047310": {
+  "name": "DREAMLAND",
+  "imo": "9155872",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "MS-10"
+  ],
+  "last_seen": "2026-12-31 23:55",
   "status": "BERTHED"
  }
 }

@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2026-12-31 01:43",
+  "last_seen": "2026-12-31 08:43",
   "status": "BERTHED"
  },
  "3034270": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2026-12-31 01:43",
+  "last_seen": "2026-12-31 08:43",
   "status": "BERTHED"
  },
  "3046742": {
@@ -74,7 +74,7 @@
    "DG-20",
    "PD-75"
   ],
-  "last_seen": "2026-12-31 01:43",
+  "last_seen": "2026-12-31 08:43",
   "status": "BERTHED"
  },
  "3047056": {
@@ -86,7 +86,7 @@
    "DG-19",
    "PD-75"
   ],
-  "last_seen": "2026-12-31 01:43",
+  "last_seen": "2026-12-31 08:43",
   "status": "BERTHED"
  },
  "3047052": {
@@ -125,17 +125,6 @@
   "last_seen": "2026-12-17 17:51",
   "status": "BERTHED"
  },
- "3047086": {
-  "name": "MARJATTA",
-  "imo": "9345374",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "SD-4"
-  ],
-  "last_seen": "2026-12-17 03:26",
-  "status": "BERTHED"
- },
  "3047084": {
   "name": "NEMEA",
   "imo": "9711286",
@@ -146,17 +135,6 @@
   ],
   "last_seen": "2026-12-24 01:44",
   "status": "BERTHED"
- },
- "3047096": {
-  "name": "TERN DAL",
-  "imo": "9992153",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "ZO-18"
-  ],
-  "last_seen": "2026-12-17 03:26",
-  "status": "MOVING"
  },
  "3047091": {
   "name": "RIX SPRING",
@@ -178,17 +156,6 @@
    "RD-3"
   ],
   "last_seen": "2026-12-17 10:33",
-  "status": "BERTHED"
- },
- "3047069": {
-  "name": "CONTAINERSHIPS BOREALIS",
-  "imo": "9866249",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "ZO-01"
-  ],
-  "last_seen": "2026-12-17 03:26",
   "status": "BERTHED"
  },
  "3047071": {
@@ -650,7 +617,7 @@
    "KS-30",
    "ZO-12"
   ],
-  "last_seen": "2026-12-31 01:43",
+  "last_seen": "2026-12-31 08:43",
   "status": "BERTHED"
  },
  "3047166": {
@@ -721,7 +688,7 @@
   "berths_seen": [
    "EO-07"
   ],
-  "last_seen": "2026-12-31 01:43",
+  "last_seen": "2026-12-31 08:43",
   "status": "BERTHED"
  },
  "3047171": {
@@ -882,7 +849,7 @@
    "MKR-3",
    "MS-12"
   ],
-  "last_seen": "2026-12-31 01:43",
+  "last_seen": "2026-12-31 08:43",
   "status": "BERTHED"
  },
  "3047167": {
@@ -1040,7 +1007,7 @@
   "berths_seen": [
    "JM-22"
   ],
-  "last_seen": "2026-12-31 01:43",
+  "last_seen": "2026-12-31 08:43",
   "status": "BERTHED"
  },
  "3047273": {
@@ -1107,7 +1074,7 @@
    "KRS-04",
    "MS-2"
   ],
-  "last_seen": "2026-12-31 01:43",
+  "last_seen": "2026-12-31 08:43",
   "status": "BERTHED"
  },
  "3047250": {
@@ -1256,7 +1223,7 @@
    "MKR-5",
    "PD-MTW"
   ],
-  "last_seen": "2026-12-31 01:43",
+  "last_seen": "2026-12-31 08:43",
   "status": "BERTHED"
  },
  "3047254": {
@@ -1290,7 +1257,7 @@
    "KS-30",
    "ZO-12"
   ],
-  "last_seen": "2026-12-31 01:43",
+  "last_seen": "2026-12-31 08:43",
   "status": "BERTHED"
  },
  "3047287": {
@@ -1381,7 +1348,7 @@
   "berths_seen": [
    "DG-56"
   ],
-  "last_seen": "2026-12-31 01:43",
+  "last_seen": "2026-12-31 08:43",
   "status": "BERTHED"
  },
  "3047296": {
@@ -1392,7 +1359,7 @@
   "berths_seen": [
    "EO-15"
   ],
-  "last_seen": "2026-12-31 01:43",
+  "last_seen": "2026-12-31 08:43",
   "status": "BERTHED"
  },
  "3047264": {
@@ -1415,7 +1382,7 @@
    "KS-33",
    "KS-34"
   ],
-  "last_seen": "2026-12-31 01:43",
+  "last_seen": "2026-12-31 08:43",
   "status": "BERTHED"
  }
 }

@@ -1,4 +1,4 @@
-# Berth codes seen — 2026-12-31 23:55
+# Berth codes seen — 2027-01-01 04:49
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -9,6 +9,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | DG-56 |  | ASTRAMAR |
 | EO-07 |  | OCEAN7 CARLOTTA |
 | EO-12 |  | HEBO-P101 |
+| EO-15 |  | X-PRESS GODAVARI |
 | KR-25 |  | AQUAPISCES, ARETI.GR |
 | KRS-01 | YES | NORDIC HELENA, WESTBORG |
 | KRS-02 | YES | REA |
@@ -16,7 +17,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | KS-30 |  | AMIS DOLPHIN, AQUAPISCES, ESNA |
 | KS-32 |  | AILA, ELBWIND, SONDERBORG |
 | KS-33 |  | MSC ZLATA R. |
-| KS-34 |  | MSC ZLATA R. |
+| KS-34 |  | ELBSUMMER, MSC ZLATA R. |
 | MKR-1 | YES | JOMI |
 | MKR-2 | YES | SCOT ISLES |
 | MKR-3 | YES | MISJE SAKURA |
@@ -29,11 +30,13 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | PD-791 | YES | HEBO-P101 |
 | PD-K4 | YES | ASTRA |
 | PD-MTW | YES | NORDIC HELENA |
+| RD-3 |  | SCOT ISLES |
 | RKR-4 | YES | ASTRA |
 | RKR-6 | YES | HEBO-P101 |
 | RKR-7 | YES | ASTRA |
 | RKR-9 | YES | ASTRA |
-| ZO-01 |  | AILA, LANGENESS |
+| ZO-01 |  | AILA, CONTAINERSHIPS AURORA, ELBSUMMER, LANGENESS |
+| ZO-02 |  | ELISE |
 | ZO-05 |  | LONGVIKING |
 | ZO-06 |  | AMADEUS GOLD |
 | ZO-12 |  | AMIS DOLPHIN, AQUAPISCES, ESNA |

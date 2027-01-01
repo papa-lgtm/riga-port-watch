@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2027-01-01 04:49",
+  "last_seen": "2027-01-01 13:20",
   "status": "BERTHED"
  },
  "3034270": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2027-01-01 04:49",
+  "last_seen": "2027-01-01 13:20",
   "status": "BERTHED"
  },
  "3046742": {
@@ -74,7 +74,7 @@
    "DG-20",
    "PD-75"
   ],
-  "last_seen": "2027-01-01 04:49",
+  "last_seen": "2027-01-01 13:20",
   "status": "BERTHED"
  },
  "3047056": {
@@ -86,7 +86,7 @@
    "DG-19",
    "PD-75"
   ],
-  "last_seen": "2027-01-01 04:49",
+  "last_seen": "2027-01-01 13:20",
   "status": "BERTHED"
  },
  "3047052": {
@@ -135,19 +135,6 @@
   "last_seen": "2026-12-20 15:30",
   "status": "BERTHED"
  },
- "3047071": {
-  "name": "ELBWIND",
-  "imo": "9483334",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KS-32",
-   "KS-34",
-   "ZO-02"
-  ],
-  "last_seen": "2026-12-18 08:42",
-  "status": "BERTHED"
- },
  "3047095": {
   "name": "SWEDICA HAV",
   "imo": "8605478",
@@ -161,17 +148,6 @@
   "last_seen": "2026-12-19 21:08",
   "status": "MOVING"
  },
- "3047088": {
-  "name": "EXPERT",
-  "imo": "9412529",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KS-32"
-  ],
-  "last_seen": "2026-12-18 08:42",
-  "status": "BERTHED"
- },
  "3047093": {
   "name": "FEDERAL TRIDENT",
   "imo": "9658977",
@@ -182,29 +158,6 @@
   ],
   "last_seen": "2026-12-25 23:58",
   "status": "BERTHED"
- },
- "3047102": {
-  "name": "WESTBORG",
-  "imo": "9196187",
-  "flagged_repair": true,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "KRS-01",
-   "KRS-02"
-  ],
-  "last_seen": "2026-12-18 08:42",
-  "status": "BERTHED"
- },
- "3047099": {
-  "name": "SAMSKIP EXPRESS",
-  "imo": "9323479",
-  "flagged_repair": false,
-  "flagged_long_stay": false,
-  "berths_seen": [
-   "EO-15"
-  ],
-  "last_seen": "2026-12-18 08:42",
-  "status": "MOVING"
  },
  "3047097": {
   "name": "GT FORSETI",
@@ -583,7 +536,7 @@
    "KS-30",
    "ZO-12"
   ],
-  "last_seen": "2027-01-01 04:49",
+  "last_seen": "2027-01-01 13:20",
   "status": "BERTHED"
  },
  "3047166": {
@@ -654,7 +607,7 @@
   "berths_seen": [
    "EO-07"
   ],
-  "last_seen": "2027-01-01 04:49",
+  "last_seen": "2027-01-01 13:20",
   "status": "BERTHED"
  },
  "3047171": {
@@ -815,7 +768,7 @@
    "MKR-3",
    "MS-12"
   ],
-  "last_seen": "2027-01-01 04:49",
+  "last_seen": "2027-01-01 13:20",
   "status": "BERTHED"
  },
  "3047167": {
@@ -1040,7 +993,7 @@
    "KRS-04",
    "MS-2"
   ],
-  "last_seen": "2027-01-01 04:49",
+  "last_seen": "2027-01-01 13:20",
   "status": "BERTHED"
  },
  "3047250": {
@@ -1189,7 +1142,7 @@
    "MKR-5",
    "PD-MTW"
   ],
-  "last_seen": "2027-01-01 04:49",
+  "last_seen": "2027-01-01 13:20",
   "status": "BERTHED"
  },
  "3047254": {
@@ -1223,7 +1176,7 @@
    "KS-30",
    "ZO-12"
   ],
-  "last_seen": "2027-01-01 04:49",
+  "last_seen": "2027-01-01 13:20",
   "status": "BERTHED"
  },
  "3047287": {
@@ -1314,7 +1267,7 @@
   "berths_seen": [
    "DG-56"
   ],
-  "last_seen": "2027-01-01 04:49",
+  "last_seen": "2027-01-01 13:20",
   "status": "BERTHED"
  },
  "3047296": {
@@ -1360,7 +1313,7 @@
    "MKR-2",
    "RD-3"
   ],
-  "last_seen": "2027-01-01 04:49",
+  "last_seen": "2027-01-01 13:20",
   "status": "BERTHED"
  },
  "3047259": {
@@ -1371,7 +1324,7 @@
   "berths_seen": [
    "MKR-1"
   ],
-  "last_seen": "2027-01-01 04:49",
+  "last_seen": "2027-01-01 13:20",
   "status": "BERTHED"
  },
  "3047302": {
@@ -1382,7 +1335,7 @@
   "berths_seen": [
    "KRS-01"
   ],
-  "last_seen": "2027-01-01 04:49",
+  "last_seen": "2027-01-01 13:20",
   "status": "BERTHED"
  },
  "3047310": {
@@ -1393,7 +1346,7 @@
   "berths_seen": [
    "MS-10"
   ],
-  "last_seen": "2027-01-01 04:49",
+  "last_seen": "2027-01-01 13:20",
   "status": "BERTHED"
  }
 }

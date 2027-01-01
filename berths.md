@@ -1,11 +1,11 @@
-# Berth codes seen — 2027-01-01 04:49
+# Berth codes seen — 2027-01-01 13:20
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
 | Berth | Treated as repair | Vessels seen there |
 |---|---|---|
 | DG-19 |  | RIX SAIL |
-| DG-20 |  | RIX WARRIOR |
+| DG-20 |  | RIX WARRIOR, SILVA |
 | DG-56 |  | ASTRAMAR |
 | EO-07 |  | OCEAN7 CARLOTTA |
 | EO-12 |  | HEBO-P101 |
@@ -16,8 +16,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | KRS-04 | YES | BCH BRAMBERG |
 | KS-30 |  | AMIS DOLPHIN, AQUAPISCES, ESNA |
 | KS-32 |  | AILA, ELBWIND, SONDERBORG |
-| KS-33 |  | MSC ZLATA R. |
-| KS-34 |  | ELBSUMMER, MSC ZLATA R. |
+| KS-34 |  | ELBSUMMER |
 | MKR-1 | YES | JOMI |
 | MKR-2 | YES | SCOT ISLES |
 | MKR-3 | YES | MISJE SAKURA |
@@ -30,6 +29,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | PD-791 | YES | HEBO-P101 |
 | PD-K4 | YES | ASTRA |
 | PD-MTW | YES | NORDIC HELENA |
+| PM-16 |  | SILVA |
 | RD-3 |  | SCOT ISLES |
 | RKR-4 | YES | ASTRA |
 | RKR-6 | YES | HEBO-P101 |

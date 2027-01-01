@@ -1,4 +1,4 @@
-# Berth codes seen — 2027-01-01 13:20
+# Berth codes seen — 2027-01-01 21:58
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -37,6 +37,8 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | RKR-9 | YES | ASTRA |
 | ZO-01 |  | AILA, CONTAINERSHIPS AURORA, ELBSUMMER, LANGENESS |
 | ZO-02 |  | ELISE |
+| ZO-03 |  | AMADEUS GOLD |
 | ZO-05 |  | LONGVIKING |
 | ZO-06 |  | AMADEUS GOLD |
+| ZO-07 |  | AMADEUS GOLD |
 | ZO-12 |  | AMIS DOLPHIN, AQUAPISCES, ESNA |

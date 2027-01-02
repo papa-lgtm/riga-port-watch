@@ -1,4 +1,4 @@
-# Berth codes seen — 2027-01-02 03:15
+# Berth codes seen — 2027-01-02 09:52
 
 Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 
@@ -15,7 +15,7 @@ Prefixes currently treated as repair berths: PD-, RKR-, MKR-, KRS-, VM-
 | KRS-02 | YES | REA |
 | KRS-04 | YES | BCH BRAMBERG |
 | KS-30 |  | AMIS DOLPHIN, AQUAPISCES, ESNA |
-| KS-32 |  | AILA, ELBWIND, SONDERBORG |
+| KS-32 |  | AILA, SONDERBORG |
 | KS-34 |  | ELBSUMMER |
 | MKR-1 | YES | JOMI |
 | MKR-2 | YES | SCOT ISLES |

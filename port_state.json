@@ -9,7 +9,7 @@
    "PD-791",
    "RKR-6"
   ],
-  "last_seen": "2027-01-01 21:58",
+  "last_seen": "2027-01-02 03:15",
   "status": "BERTHED"
  },
  "3034270": {
@@ -37,7 +37,7 @@
    "RKR-7",
    "RKR-9"
   ],
-  "last_seen": "2027-01-01 21:58",
+  "last_seen": "2027-01-02 03:15",
   "status": "BERTHED"
  },
  "3046742": {
@@ -74,7 +74,7 @@
    "DG-20",
    "PD-75"
   ],
-  "last_seen": "2027-01-01 21:58",
+  "last_seen": "2027-01-02 03:15",
   "status": "BERTHED"
  },
  "3047056": {
@@ -86,7 +86,7 @@
    "DG-19",
    "PD-75"
   ],
-  "last_seen": "2027-01-01 21:58",
+  "last_seen": "2027-01-02 03:15",
   "status": "BERTHED"
  },
  "3047084": {
@@ -490,7 +490,7 @@
    "KS-30",
    "ZO-12"
   ],
-  "last_seen": "2027-01-01 21:58",
+  "last_seen": "2027-01-02 03:15",
   "status": "BERTHED"
  },
  "3047166": {
@@ -561,7 +561,7 @@
   "berths_seen": [
    "EO-07"
   ],
-  "last_seen": "2027-01-01 21:58",
+  "last_seen": "2027-01-02 03:15",
   "status": "BERTHED"
  },
  "3047171": {
@@ -722,7 +722,7 @@
    "MKR-3",
    "MS-12"
   ],
-  "last_seen": "2027-01-01 21:58",
+  "last_seen": "2027-01-02 03:15",
   "status": "BERTHED"
  },
  "3047167": {
@@ -947,7 +947,7 @@
    "KRS-04",
    "MS-2"
   ],
-  "last_seen": "2027-01-01 21:58",
+  "last_seen": "2027-01-02 03:15",
   "status": "BERTHED"
  },
  "3047250": {
@@ -1096,7 +1096,7 @@
    "MKR-5",
    "PD-MTW"
   ],
-  "last_seen": "2027-01-01 21:58",
+  "last_seen": "2027-01-02 03:15",
   "status": "BERTHED"
  },
  "3047254": {
@@ -1130,7 +1130,7 @@
    "KS-30",
    "ZO-12"
   ],
-  "last_seen": "2027-01-01 21:58",
+  "last_seen": "2027-01-02 03:15",
   "status": "BERTHED"
  },
  "3047287": {
@@ -1221,7 +1221,7 @@
   "berths_seen": [
    "DG-56"
   ],
-  "last_seen": "2027-01-01 21:58",
+  "last_seen": "2027-01-02 03:15",
   "status": "BERTHED"
  },
  "3047296": {
@@ -1267,7 +1267,7 @@
    "MKR-2",
    "RD-3"
   ],
-  "last_seen": "2027-01-01 21:58",
+  "last_seen": "2027-01-02 03:15",
   "status": "BERTHED"
  },
  "3047259": {
@@ -1278,7 +1278,7 @@
   "berths_seen": [
    "MKR-1"
   ],
-  "last_seen": "2027-01-01 21:58",
+  "last_seen": "2027-01-02 03:15",
   "status": "BERTHED"
  },
  "3047302": {
@@ -1289,7 +1289,7 @@
   "berths_seen": [
    "KRS-01"
   ],
-  "last_seen": "2027-01-01 21:58",
+  "last_seen": "2027-01-02 03:15",
   "status": "BERTHED"
  },
  "3047310": {
@@ -1300,7 +1300,7 @@
   "berths_seen": [
    "MS-10"
   ],
-  "last_seen": "2027-01-01 21:58",
+  "last_seen": "2027-01-02 03:15",
   "status": "BERTHED"
  },
  "3047288": {
@@ -1311,7 +1311,18 @@
   "berths_seen": [
    "KS-32"
   ],
-  "last_seen": "2027-01-01 21:58",
+  "last_seen": "2027-01-02 03:15",
+  "status": "BERTHED"
+ },
+ "3047306": {
+  "name": "LONGVIKING",
+  "imo": "9547324",
+  "flagged_repair": false,
+  "flagged_long_stay": false,
+  "berths_seen": [
+   "ZO-05"
+  ],
+  "last_seen": "2027-01-02 03:15",
   "status": "BERTHED"
  }
 }
